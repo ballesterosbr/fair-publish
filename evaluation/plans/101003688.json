@@ -1,0 +1,1125 @@
+{
+  "dmp": {
+    "title": "Data management plan (reconstructed) — EpiPose (European Commission 101003688)",
+    "description": "Reconstructed from https://cordis.europa.eu/projects/101003688 for the purpose of exercising a policy-enforced deposit pipeline. Plan-level values are sourced from the funder record; see build_plans.py for field-by-field provenance.",
+    "language": "eng",
+    "created": "2020-03-13T00:00:00Z",
+    "modified": "2023-04-12T00:00:00Z",
+    "ethical_issues_exist": "yes",
+    "dmp_id": {
+      "identifier": "https://github.com/ballesterosbr/fair-publish/blob/v0.1.0/evaluation/plans/101003688.json",
+      "type": "url"
+    },
+    "contact": {
+      "name": "Hens, Niel",
+      "mbox": "pi-101003688@example.org",
+      "contact_id": {
+        "identifier": "0000-0003-1881-0637",
+        "type": "orcid"
+      }
+    },
+    "project": [
+      {
+        "title": "Epidemic intelligence to minimize 2019-nCoV's public health, economic and social impact in Europe",
+        "start": "2020-03-13",
+        "end": "2023-04-12",
+        "funding": [
+          {
+            "funder_id": {
+              "identifier": "10.13039/501100000780",
+              "type": "fundref"
+            },
+            "grant_id": {
+              "identifier": "101003688",
+              "type": "other"
+            },
+            "funding_status": "granted"
+          }
+        ]
+      }
+    ],
+    "dataset": [
+      {
+        "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.4677018",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix data (last round in BE, CH, NL and UK)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.11154066",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Austria)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362906",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Belgium )",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.10549953",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Denmark)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362899",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Estonia)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6535313",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Finland)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6542664",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (France)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362893",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Greece)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362870",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Hungary)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6535344",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Italy)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362888",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Lithuania)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6542668",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Netherlands)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7276465",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Poland)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362879",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Portugal)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362887",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Slovakia)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6535357",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Slovenia)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362865",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Spain)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6362898",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (Switzerland)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6542657",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data (UK)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.13684044",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CoMix social contact data for Switzerland (2021-2022)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.10147647",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5772163",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7351951",
+          "type": "doi"
+        },
+        "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+        "creator": [
+          {
+            "name": "Hens, Niel",
+            "creator_id": {
+              "identifier": "0000-0003-1881-0637",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Hasselt University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04nbhqj75",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "social contact data",
+          "COVID-19",
+          "contact matrix",
+          "epidemic modelling",
+          "behavioural survey"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2020-03-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

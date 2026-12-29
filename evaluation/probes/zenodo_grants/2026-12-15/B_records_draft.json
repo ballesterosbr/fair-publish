@@ -1,0 +1,90 @@
+{
+  "status": 200,
+  "body": {
+    "created": "2026-12-15T21:34:11.370558+00:00",
+    "modified": "2026-12-15T21:34:11.510105+00:00",
+    "id": 661982,
+    "conceptrecid": "661981",
+    "metadata": {
+      "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+      "publication_date": "2026-12-15",
+      "description": "Probe record. It carries the grant the plan declares (NIH, 5R01AI133749), to see whether the legacy deposit API stores it and how the InvenioRDM view shows it.",
+      "access_right": "open",
+      "creators": [
+        {
+          "name": "Carberry, Josiah",
+          "affiliation": "Brown University",
+          "orcid": "0000-0002-1825-0097"
+        }
+      ],
+      "keywords": [
+        "deposit probe"
+      ],
+      "version": "v0.0.0-a5probe",
+      "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+      },
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "grants": [
+        {
+          "code": "5R01AI133749-05",
+          "internal_id": "10.13039/100000002::5R01AI133749-05",
+          "funder": {
+            "name": "National Institutes of Health",
+            "doi": "10.13039/100000002",
+            "acronym": "NIH"
+          },
+          "title": "Genetic analysis of cercarial release in schistosomes",
+          "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+        }
+      ],
+      "relations": {
+        "version": [
+          {
+            "index": 0,
+            "is_last": false,
+            "parent": {
+              "pid_type": "recid",
+              "pid_value": "661981"
+            }
+          }
+        ]
+      }
+    },
+    "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+    "links": {
+      "self": "https://sandbox.zenodo.org/api/records/661982/draft",
+      "self_html": "https://sandbox.zenodo.org/uploads/661982",
+      "preview_html": "https://sandbox.zenodo.org/records/661982?preview=1",
+      "reserve_doi": "https://sandbox.zenodo.org/api/records/661982/draft/pids/doi",
+      "self_iiif_manifest": "https://sandbox.zenodo.org/api/iiif/draft:661982/manifest",
+      "self_iiif_sequence": "https://sandbox.zenodo.org/api/iiif/draft:661982/sequence/default",
+      "files": "https://sandbox.zenodo.org/api/records/661982/draft/files",
+      "media_files": "https://sandbox.zenodo.org/api/records/661982/draft/media-files",
+      "versions": "https://sandbox.zenodo.org/api/records/661982/versions",
+      "record": "https://sandbox.zenodo.org/api/records/661982",
+      "record_html": "https://sandbox.zenodo.org/records/661982",
+      "publish": "https://sandbox.zenodo.org/api/records/661982/draft/actions/publish",
+      "review": "https://sandbox.zenodo.org/api/records/661982/draft/review",
+      "access_links": "https://sandbox.zenodo.org/api/records/661982/access/links",
+      "access_grants": "https://sandbox.zenodo.org/api/records/661982/access/grants",
+      "access_users": "https://sandbox.zenodo.org/api/records/661982/access/users",
+      "access_request": "https://sandbox.zenodo.org/api/records/661982/access/request",
+      "access": "https://sandbox.zenodo.org/api/records/661982/access",
+      "communities": "https://sandbox.zenodo.org/api/records/661982/communities",
+      "communities-suggestions": "https://sandbox.zenodo.org/api/records/661982/communities-suggestions",
+      "quota_increase": "https://sandbox.zenodo.org/api/records/661982/quota-increase",
+      "requests": "https://sandbox.zenodo.org/api/records/661982/requests"
+    },
+    "updated": "2026-12-15T21:34:11.510105+00:00",
+    "recid": "661982",
+    "revision": 5,
+    "files": [],
+    "status": "draft",
+    "state": "unsubmitted",
+    "submitted": false
+  }
+}

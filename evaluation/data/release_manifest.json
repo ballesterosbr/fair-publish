@@ -1,0 +1,244 @@
+{
+  "_comment": [
+    "Which datasets each project's release deposits: title and DOI only, no quality metadata.",
+    "Source: the Zenodo records of resource type 'dataset' whose grant number is the project's (ignoring a budget-year suffix such as -05), latest version of each concept.",
+    "Taken from a snapshot of Zenodo made before 3 August 2026; build_plans.py built the plans from it on 9 August 2026, and they are reproduced byte for byte from this file.",
+    "Zenodo has changed since: run build_plans.py --compare-zenodo to see how."
+  ],
+  "projects": {
+    "101003688": [
+      {
+        "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+        "doi": "https://doi.org/10.5281/zenodo.4677018"
+      },
+      {
+        "title": "CoMix data (last round in BE, CH, NL and UK)",
+        "doi": "https://doi.org/10.5281/zenodo.11154066"
+      },
+      {
+        "title": "CoMix social contact data (Austria)",
+        "doi": "https://doi.org/10.5281/zenodo.6362906"
+      },
+      {
+        "title": "CoMix social contact data (Belgium )",
+        "doi": "https://doi.org/10.5281/zenodo.10549953"
+      },
+      {
+        "title": "CoMix social contact data (Denmark)",
+        "doi": "https://doi.org/10.5281/zenodo.6362899"
+      },
+      {
+        "title": "CoMix social contact data (Estonia)",
+        "doi": "https://doi.org/10.5281/zenodo.6535313"
+      },
+      {
+        "title": "CoMix social contact data (Finland)",
+        "doi": "https://doi.org/10.5281/zenodo.6542664"
+      },
+      {
+        "title": "CoMix social contact data (France)",
+        "doi": "https://doi.org/10.5281/zenodo.6362893"
+      },
+      {
+        "title": "CoMix social contact data (Greece)",
+        "doi": "https://doi.org/10.5281/zenodo.6362870"
+      },
+      {
+        "title": "CoMix social contact data (Hungary)",
+        "doi": "https://doi.org/10.5281/zenodo.6535344"
+      },
+      {
+        "title": "CoMix social contact data (Italy)",
+        "doi": "https://doi.org/10.5281/zenodo.6362888"
+      },
+      {
+        "title": "CoMix social contact data (Lithuania)",
+        "doi": "https://doi.org/10.5281/zenodo.6542668"
+      },
+      {
+        "title": "CoMix social contact data (Netherlands)",
+        "doi": "https://doi.org/10.5281/zenodo.7276465"
+      },
+      {
+        "title": "CoMix social contact data (Poland)",
+        "doi": "https://doi.org/10.5281/zenodo.6362879"
+      },
+      {
+        "title": "CoMix social contact data (Portugal)",
+        "doi": "https://doi.org/10.5281/zenodo.6362887"
+      },
+      {
+        "title": "CoMix social contact data (Slovakia)",
+        "doi": "https://doi.org/10.5281/zenodo.6535357"
+      },
+      {
+        "title": "CoMix social contact data (Slovenia)",
+        "doi": "https://doi.org/10.5281/zenodo.6362865"
+      },
+      {
+        "title": "CoMix social contact data (Spain)",
+        "doi": "https://doi.org/10.5281/zenodo.6362898"
+      },
+      {
+        "title": "CoMix social contact data (Switzerland)",
+        "doi": "https://doi.org/10.5281/zenodo.6542657"
+      },
+      {
+        "title": "CoMix social contact data (UK)",
+        "doi": "https://doi.org/10.5281/zenodo.13684044"
+      },
+      {
+        "title": "CoMix social contact data for Switzerland (2021-2022)",
+        "doi": "https://doi.org/10.5281/zenodo.10147647"
+      },
+      {
+        "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+        "doi": "https://doi.org/10.5281/zenodo.5772163"
+      },
+      {
+        "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+        "doi": "https://doi.org/10.5281/zenodo.7351951"
+      }
+    ],
+    "5R01AI133749": [
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7504298"
+      },
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+        "doi": "https://doi.org/10.5281/zenodo.7504300"
+      },
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+        "doi": "https://doi.org/10.5281/zenodo.7504304"
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7311985"
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7314583"
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7319849"
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7504280"
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7387244"
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7504268"
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7504288"
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+        "doi": "https://doi.org/10.5281/zenodo.7504292"
+      },
+      {
+        "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+        "doi": "https://doi.org/10.5281/zenodo.7311858"
+      }
+    ],
+    "320030_149586": [
+      {
+        "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+        "doi": "https://doi.org/10.5281/zenodo.3608706"
+      },
+      {
+        "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+        "doi": "https://doi.org/10.5281/zenodo.3900169"
+      },
+      {
+        "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+        "doi": "https://doi.org/10.5281/zenodo.3361660"
+      },
+      {
+        "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.5573723"
+      },
+      {
+        "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+        "doi": "https://doi.org/10.5281/zenodo.4147044"
+      },
+      {
+        "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.5573765"
+      },
+      {
+        "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+        "doi": "https://doi.org/10.5281/zenodo.7334479"
+      },
+      {
+        "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+        "doi": "https://doi.org/10.5281/zenodo.6377103"
+      },
+      {
+        "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.7477719"
+      },
+      {
+        "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+        "doi": "https://doi.org/10.5281/zenodo.3835557"
+      },
+      {
+        "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.5573788"
+      },
+      {
+        "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+        "doi": "https://doi.org/10.5281/zenodo.4287111"
+      },
+      {
+        "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+        "doi": "https://doi.org/10.5281/zenodo.3428709"
+      },
+      {
+        "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+        "doi": "https://doi.org/10.5281/zenodo.4045657"
+      },
+      {
+        "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+        "doi": "https://doi.org/10.5281/zenodo.5573810"
+      },
+      {
+        "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+        "doi": "https://doi.org/10.5281/zenodo.10492390"
+      },
+      {
+        "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+        "doi": "https://doi.org/10.5281/zenodo.10492315"
+      },
+      {
+        "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+        "doi": "https://doi.org/10.5281/zenodo.3430920"
+      },
+      {
+        "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+        "doi": "https://doi.org/10.5281/zenodo.3865364"
+      },
+      {
+        "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.5573820"
+      },
+      {
+        "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+        "doi": "https://doi.org/10.5281/zenodo.3980838"
+      },
+      {
+        "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "doi": "https://doi.org/10.5281/zenodo.5573833"
+      }
+    ]
+  }
+}

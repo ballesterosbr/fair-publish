@@ -1,0 +1,23 @@
+  [draft created] CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England → pid=doi:10.70122/FK2/U7V2CO policy=1.0
+  [draft created] CoMix data (last round in BE, CH, NL and UK) → pid=doi:10.70122/FK2/R3SRUU policy=1.0
+  [draft created] CoMix social contact data (Austria) → pid=doi:10.70122/FK2/XSS9IF policy=1.0
+  [draft created] CoMix social contact data (Belgium ) → pid=doi:10.70122/FK2/RPE4IA policy=1.0
+  [draft created] CoMix social contact data (Denmark) → pid=doi:10.70122/FK2/WYRPOR policy=1.0
+  [draft created] CoMix social contact data (Estonia) → pid=doi:10.70122/FK2/X5DUMO policy=1.0
+  [draft created] CoMix social contact data (Finland) → pid=doi:10.70122/FK2/AXEV6B policy=1.0
+  [draft created] CoMix social contact data (France) → pid=doi:10.70122/FK2/QDHKRD policy=1.0
+  [draft created] CoMix social contact data (Greece) → pid=doi:10.70122/FK2/UWWZAN policy=1.0
+  [draft created] CoMix social contact data (Hungary) → pid=doi:10.70122/FK2/GVQIIB policy=1.0
+  [draft created] CoMix social contact data (Italy) → pid=doi:10.70122/FK2/1ENATJ policy=1.0
+  [draft created] CoMix social contact data (Lithuania) → pid=doi:10.70122/FK2/H9ETYK policy=1.0
+  [draft created] CoMix social contact data (Netherlands) → pid=doi:10.70122/FK2/OA6LLJ policy=1.0
+  [draft created] CoMix social contact data (Poland) → pid=doi:10.70122/FK2/GXEV7R policy=1.0
+  [draft created] CoMix social contact data (Portugal) → pid=doi:10.70122/FK2/9SBCYH policy=1.0
+  [draft created] CoMix social contact data (Slovakia) → pid=doi:10.70122/FK2/IUCM1S policy=1.0
+  [draft created] CoMix social contact data (Slovenia) → pid=doi:10.70122/FK2/YJXRDF policy=1.0
+  [draft created] CoMix social contact data (Spain) → pid=doi:10.70122/FK2/QYX1PT policy=1.0
+  [draft created] CoMix social contact data (Switzerland) → pid=doi:10.70122/FK2/EFCVEE policy=1.0
+  [draft created] CoMix social contact data (UK) → pid=doi:10.70122/FK2/BX2JXC policy=1.0
+  [draft created] CoMix social contact data for Switzerland (2021-2022) → pid=doi:10.70122/FK2/AIJBJW policy=1.0
+  [draft created] Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021 → pid=doi:10.70122/FK2/J8SFB1 policy=1.0
+  [draft created] Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups → pid=doi:10.70122/FK2/OR1LT6 policy=1.0

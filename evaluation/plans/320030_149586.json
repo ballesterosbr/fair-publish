@@ -1,0 +1,1078 @@
+{
+  "dmp": {
+    "title": "Data management plan (reconstructed) — Swiss National Science Foundation 320030_149586",
+    "description": "Reconstructed from https://data.snf.ch/grants/grant/149586 for the purpose of exercising a policy-enforced deposit pipeline. Plan-level values are sourced from the funder record; see build_plans.py for field-by-field provenance.",
+    "language": "eng",
+    "created": "2014-09-01T00:00:00Z",
+    "modified": "2017-10-31T00:00:00Z",
+    "ethical_issues_exist": "yes",
+    "dmp_id": {
+      "identifier": "https://github.com/ballesterosbr/fair-publish/blob/v0.1.0/evaluation/plans/320030_149586.json",
+      "type": "url"
+    },
+    "contact": {
+      "name": "Bach, Dominik R.",
+      "mbox": "pi-320030_149586@example.org",
+      "contact_id": {
+        "identifier": "0000-0003-3717-2036",
+        "type": "orcid"
+      }
+    },
+    "project": [
+      {
+        "title": "Distributed fear learning systems in the human brain",
+        "start": "2014-09-01",
+        "end": "2017-10-31",
+        "funding": [
+          {
+            "funder_id": {
+              "identifier": "10.13039/501100001711",
+              "type": "fundref"
+            },
+            "grant_id": {
+              "identifier": "320030_149586",
+              "type": "other"
+            },
+            "funding_status": "granted"
+          }
+        ]
+      }
+    ],
+    "dataset": [
+      {
+        "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3608706",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3900169",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3361660",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573723",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.4147044",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573765",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7334479",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.6377103",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7477719",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3835557",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573788",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.4287111",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3428709",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.4045657",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573810",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.10492390",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.10492315",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3430920",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3865364",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573820",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.3980838",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.5573833",
+          "type": "doi"
+        },
+        "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+        "creator": [
+          {
+            "name": "Bach, Dominik R.",
+            "creator_id": {
+              "identifier": "0000-0003-3717-2036",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "University of Zurich",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/02crff812",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "fear conditioning",
+          "skin conductance response",
+          "electrocardiography",
+          "psychophysiology",
+          "startle eyeblink"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2014-09-01"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+[
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3608706",
+  "record": "doi:10.70122/FK2/WCKT2U",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3900169",
+  "record": "doi:10.70122/FK2/5QOUFT",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3361660",
+  "record": "doi:10.70122/FK2/T6PETZ",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573723",
+  "record": "doi:10.70122/FK2/T4WQFZ",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.4147044",
+  "record": "doi:10.70122/FK2/UT9VLW",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573765",
+  "record": "doi:10.70122/FK2/3ZJUJD",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7334479",
+  "record": "doi:10.70122/FK2/GUB7JO",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.6377103",
+  "record": "doi:10.70122/FK2/XFBF4N",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7477719",
+  "record": "doi:10.70122/FK2/5JQHTK",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3835557",
+  "record": "doi:10.70122/FK2/TFOCVL",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573788",
+  "record": "doi:10.70122/FK2/0MCWPQ",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.4287111",
+  "record": "doi:10.70122/FK2/USQYPM",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3428709",
+  "record": "doi:10.70122/FK2/KORR7N",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.4045657",
+  "record": "doi:10.70122/FK2/EKHEQK",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573810",
+  "record": "doi:10.70122/FK2/WPRDTF",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.10492390",
+  "record": "doi:10.70122/FK2/87SAWF",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.10492315",
+  "record": "doi:10.70122/FK2/018DNW",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3430920",
+  "record": "doi:10.70122/FK2/5WL30Q",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3865364",
+  "record": "doi:10.70122/FK2/LJJUTT",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573820",
+  "record": "doi:10.70122/FK2/ULZIE2",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.3980838",
+  "record": "doi:10.70122/FK2/LPTKHF",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.5573833",
+  "record": "doi:10.70122/FK2/POZV8M",
+  "status": "differs",
+  "differences": [
+   "fileAccessRequest: not deposited, the draft has True",
+   "license.name: deposited None, the draft has 'CC BY 4.0'"
+  ]
+ }
+]

@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use fair-publish, please cite it as below."
+type: software
+title: fair-publish
+abstract: >-
+  Policy-enforced FAIR metadata validation and deposit pipeline for Zenodo and
+  Dataverse. A machine-actionable data management plan (RDA DMP Common
+  Standard) is the versioned source of truth for a project's datasets. On every
+  release, a GitHub Actions pipeline validates it against an organization's
+  metadata policy and deposits each admitted dataset's metadata as a draft in
+  Zenodo or Dataverse. A draft is published only while it still says what was
+  deposited. The evaluation/ folder holds the scripts, inputs and results of
+  the accompanying paper.
+authors:
+  - given-names: Alberto
+    family-names: Ballesteros-Rodríguez
+    orcid: "https://orcid.org/0000-0001-6357-8916"
+    affiliation: >-
+      University of Alcalá; Instituto Ramón y Cajal de Investigación Sanitaria
+      (IRyCIS)
+  - given-names: Miguel-Angel
+    family-names: Sicilia
+    orcid: "https://orcid.org/0000-0003-3067-4180"
+    affiliation: >-
+      University of Alcalá; Instituto Ramón y Cajal de Investigación Sanitaria
+      (IRyCIS)
+  - given-names: Elena
+    family-names: García-Barriocanal
+    orcid: "https://orcid.org/0000-0001-6752-9599"
+    affiliation: >-
+      University of Alcalá; Instituto Ramón y Cajal de Investigación Sanitaria
+      (IRyCIS)
+  - given-names: Marçal
+    family-names: Mora-Cantallops
+    orcid: "https://orcid.org/0000-0002-2480-1078"
+    affiliation: >-
+      University of Alcalá; Instituto Ramón y Cajal de Investigación Sanitaria
+      (IRyCIS)
+  - given-names: Alberto
+    family-names: Nogales
+    orcid: "https://orcid.org/0000-0003-4951-8102"
+    affiliation: >-
+      University of Alcalá; Instituto Ramón y Cajal de Investigación Sanitaria
+      (IRyCIS)
+  - given-names: Luis
+    family-names: Usero
+    orcid: "https://orcid.org/0000-0001-8658-9992"
+    affiliation: University of Alcalá
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/ballesterosbr/fair-publish"
+keywords:
+  - FAIR
+  - metadata
+  - machine-actionable DMP
+  - RDA DMP Common Standard
+  - Zenodo
+  - Dataverse
+  - GitHub Actions
+  - research data management

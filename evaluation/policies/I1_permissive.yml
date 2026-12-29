@@ -1,0 +1,35 @@
+# I1 — Permissive.
+#
+# The floor: what Zenodo's own deposit form already obliges a depositor to
+# supply, plus a license. An organization adopting this is not adding
+# requirements, it is writing down the ones the repository imposes anyway, so
+# that they are checked before the deposit rather than at it.
+#
+# Anchored in: the required fields of the Zenodo deposit form (title,
+# description, creators, upload type, access right), plus the license
+# requirement that Zenodo makes conditional on open access.
+#
+# Its role in the comparison is to be the control. A policy that demands
+# nothing an organization chose still cannot enforce everything, and I1 is what
+# shows that the ceiling is not set by ambition.
+
+version: "1.0"
+admission: atomic
+
+organization:
+  affiliation: "Example Research Organisation"
+
+rules:
+  - name: Title length
+    severity: error
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 50
+  - name: License present
+    severity: error
+  - name: Access rights stated
+    severity: warning
+
+targets:
+  - zenodo

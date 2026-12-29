@@ -1,0 +1,66 @@
+# I2 — Funder-aligned.
+#
+# An organization that has taken its funder's data-management conditions and
+# turned them into a check, which it applies to every project, whoever funds
+# it. For the metadata of deposited data, the Horizon Europe model grant
+# agreement asks for identified creators, an acknowledged grant, an open license
+# and a description. It does not ask for a version. The Commission's FAIR data
+# guidance for Horizon 2020 plans asked whether datasets carry clear version
+# numbers, and this policy adds one on that basis.
+#
+# Anchored in: the FAIR data obligations of the Horizon Europe model grant
+# agreement (Annex 5, Article 17), and the version question of the Guidelines on
+# FAIR Data Management in Horizon 2020 (v3.0, 2016).
+#
+# The instructive rule is the last one. Asking for a version is an ordinary
+# thing for a funder-aligned policy to do, and the rule reads no differently
+# from the others in this file, but no plan that keeps to the standard can pass
+# it: no version of the RDA DMP Common Standard, up to v1.3, defines
+# dataset.version. A plan can carry one only as an extension, which no
+# conforming consumer is required to read. Nothing in the policy file says so;
+# the tool says so when it loads the policy. This is the intersection result as
+# an organization actually meets it: not an analytical claim, but a rule that
+# looks fine and blocks every dataset.
+#
+# The same policy would want links to related publications. The standard has
+# defined dataset.related_identifier since v1.2, and the adapters send what a
+# plan declares, but no built-in rule checks it yet, so none is selected here.
+
+version: "1.0"
+admission: atomic
+
+organization:
+  affiliation: "Example Research Organisation"
+
+link_to_plan: true
+
+rules:
+  - name: Creator ORCID present
+    severity: error
+  - name: ORCID format valid
+    severity: error
+  - name: Funding/grant present
+    severity: error
+  - name: Title length
+    severity: error
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 100
+  - name: At least one subject keyword
+    severity: error
+  - name: License present
+    severity: error
+  - name: Open access has license
+    severity: error
+  - name: License recognized (SPDX)
+    severity: warning
+  - name: Access rights stated
+    severity: error
+  - name: Distribution present
+    severity: error
+  - name: Version string present     # unreachable; see the header note
+    severity: error
+
+targets:
+  - zenodo

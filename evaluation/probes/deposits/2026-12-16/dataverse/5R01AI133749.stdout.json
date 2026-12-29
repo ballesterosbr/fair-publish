@@ -1,0 +1,134 @@
+{
+  "targets": {
+    "dataverse": {
+      "drafts": {
+        "https://doi.org/10.5281/zenodo.7504298": {
+          "persistent_id": "doi:10.70122/FK2/AFMXF1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504300": {
+          "persistent_id": "doi:10.70122/FK2/VZ7IF7",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504304": {
+          "persistent_id": "doi:10.70122/FK2/NCAUU6",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311985": {
+          "persistent_id": "doi:10.70122/FK2/ENPIXF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7314583": {
+          "persistent_id": "doi:10.70122/FK2/C5SSZG",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7319849": {
+          "persistent_id": "doi:10.70122/FK2/ZJWNDQ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504280": {
+          "persistent_id": "doi:10.70122/FK2/VDAY5U",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7387244": {
+          "persistent_id": "doi:10.70122/FK2/INIIAY",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504268": {
+          "persistent_id": "doi:10.70122/FK2/TSNOO1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504288": {
+          "persistent_id": "doi:10.70122/FK2/HRYQIG",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504292": {
+          "persistent_id": "doi:10.70122/FK2/YRWKQY",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311858": {
+          "persistent_id": "doi:10.70122/FK2/CQYYYE",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "new": {
+        "https://doi.org/10.5281/zenodo.7504298": {
+          "persistent_id": "doi:10.70122/FK2/AFMXF1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504300": {
+          "persistent_id": "doi:10.70122/FK2/VZ7IF7",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504304": {
+          "persistent_id": "doi:10.70122/FK2/NCAUU6",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311985": {
+          "persistent_id": "doi:10.70122/FK2/ENPIXF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7314583": {
+          "persistent_id": "doi:10.70122/FK2/C5SSZG",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7319849": {
+          "persistent_id": "doi:10.70122/FK2/ZJWNDQ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504280": {
+          "persistent_id": "doi:10.70122/FK2/VDAY5U",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7387244": {
+          "persistent_id": "doi:10.70122/FK2/INIIAY",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504268": {
+          "persistent_id": "doi:10.70122/FK2/TSNOO1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504288": {
+          "persistent_id": "doi:10.70122/FK2/HRYQIG",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504292": {
+          "persistent_id": "doi:10.70122/FK2/YRWKQY",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311858": {
+          "persistent_id": "doi:10.70122/FK2/CQYYYE",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "updated": {},
+      "injected": [
+        "subject ['Other'] does not come from the plan, and no rule checks it: every record gets it, since Dataverse requires a subject from its own list and the plan has no element that maps onto it."
+      ]
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ballesterosbr.github.io/fair-publish/schemas/fair-policy-1.json",
+  "title": "fair-publish institutional policy, version 1",
+  "description": "Requirements an organisation imposes on the datasets it deposits, and the repositories it deposits them to. The format is defined here because, to the best of our knowledge, no standard defines one. A policy states which requirements apply and at what severity. It does not state how they are checked; the checks are in the rule catalogue of the tool, or in a module named by the policy. A policy may contain rules, extra_rules, or both. If it contains neither, the default rules are used.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Version identifier assigned by the organisation to this policy. It is recorded in every deposited record, so that records admitted under an earlier version can be identified after the policy changes. If unset, records are marked 'unversioned'.",
+      "examples": [
+        "1.0",
+        "2026-08"
+      ]
+    },
+    "targets": {
+      "type": "array",
+      "description": "Repositories to deposit to. Each requires an adapter. Unknown names are rejected when the policy is loaded, not at deposit time.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "zenodo",
+          "dataverse"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "default": [
+        "zenodo"
+      ]
+    },
+    "admission": {
+      "type": "string",
+      "description": "Behaviour when some datasets in a plan pass and others fail. With 'atomic', nothing is deposited unless every dataset passes, so a release stays internally consistent. With 'per-dataset', the datasets that pass are deposited and the rest are held back. Neither mode is correct in general, so the policy states which applies.",
+      "enum": [
+        "atomic",
+        "per-dataset"
+      ],
+      "default": "atomic"
+    },
+    "organization": {
+      "type": "object",
+      "description": "Values supplied by the organisation where the plan gives none. These values reach the deposited record without being validated against the plan, so the set is kept small.",
+      "additionalProperties": false,
+      "properties": {
+        "affiliation": {
+          "type": "string",
+          "description": "Creator affiliation for a person the plan gives none. Since v1.2 the RDA DMP Common Standard defines affiliation on creator, contact and contributor, and the plan's value takes precedence."
+        }
+      }
+    },
+    "link_to_plan": {
+      "type": "boolean",
+      "description": "Add a related-identifier link from each record to the plan. Disabled by default. If it is enabled for every record, records carry a populated related-identifier field with no related resource behind it.",
+      "default": false
+    },
+    "rules": {
+      "type": "array",
+      "description": "Rules selected by name from the catalogue shipped with the tool. If the key is absent or empty, the default policy is used. A policy file that is present but declares no rules must not mean that nothing is checked, because under that reading the pipeline deposits every dataset without examination while appearing to be governed.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "A rule name from the catalogue. A rule that cannot pass against the plan format may be selected; a warning is issued when the policy is loaded, so the effect is reported rather than appearing as the failure of every dataset.",
+            "minLength": 1
+          },
+          "severity": {
+            "type": "string",
+            "description": "'error' stops the release, or holds the dataset back under per-dataset admission. 'warning' is reported and does not block. Severity is chosen by the organisation and is not a safety mechanism: an adapter must fail closed independently of it.",
+            "enum": [
+              "error",
+              "warning"
+            ]
+          },
+          "config": {
+            "type": "object",
+            "description": "Thresholds accepted by the rule, such as a minimum description length. The keys depend on the rule.",
+            "additionalProperties": true
+          }
+        }
+      }
+    },
+    "extra_rules": {
+      "type": "array",
+      "description": "Requirements that the catalogue does not cover, supplied as Python code. A policy that uses this is executable and requires the same review as code.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "module",
+          "class"
+        ],
+        "properties": {
+          "module": {
+            "type": "string",
+            "description": "Path to a Python module, resolved relative to the policy file rather than the working directory, so that an organisation can ship the module next to its policy.",
+            "minLength": 1
+          },
+          "class": {
+            "type": "string",
+            "description": "The rule class inside that module.",
+            "minLength": 1
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "error",
+              "warning"
+            ]
+          }
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "description": "Documents other than the plan that a check may read. The metadata of a project is not held in the plan alone: units, code lists and terminology bindings are usually produced later, by the systems that collect the data. A rule can open any file in the checkout in any case. Declaring the documents here has three effects. The policy states what it is checked against, a missing document is an error when the policy is loaded rather than an exception during a run, and a rule may read only the documents its policy declares.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "path"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The name by which rules refer to this document."
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "description": "JSON or YAML file, resolved relative to the plan."
+          },
+          "required": {
+            "type": "boolean",
+            "default": true,
+            "description": "If false, an absent document is not an error and rules receive None for it. One policy can then cover projects that do not all produce the same artefacts."
+          }
+        }
+      }
+    }
+  }
+}

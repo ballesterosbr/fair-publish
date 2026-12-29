@@ -1,0 +1,244 @@
+{
+  "targets": {
+    "dataverse": {
+      "drafts": {
+        "https://doi.org/10.5281/zenodo.4677018": {
+          "persistent_id": "doi:10.70122/FK2/U7V2CO",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.11154066": {
+          "persistent_id": "doi:10.70122/FK2/R3SRUU",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362906": {
+          "persistent_id": "doi:10.70122/FK2/XSS9IF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.10549953": {
+          "persistent_id": "doi:10.70122/FK2/RPE4IA",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362899": {
+          "persistent_id": "doi:10.70122/FK2/WYRPOR",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535313": {
+          "persistent_id": "doi:10.70122/FK2/X5DUMO",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542664": {
+          "persistent_id": "doi:10.70122/FK2/AXEV6B",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362893": {
+          "persistent_id": "doi:10.70122/FK2/QDHKRD",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362870": {
+          "persistent_id": "doi:10.70122/FK2/UWWZAN",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535344": {
+          "persistent_id": "doi:10.70122/FK2/GVQIIB",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362888": {
+          "persistent_id": "doi:10.70122/FK2/1ENATJ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542668": {
+          "persistent_id": "doi:10.70122/FK2/H9ETYK",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7276465": {
+          "persistent_id": "doi:10.70122/FK2/OA6LLJ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362879": {
+          "persistent_id": "doi:10.70122/FK2/GXEV7R",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362887": {
+          "persistent_id": "doi:10.70122/FK2/9SBCYH",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535357": {
+          "persistent_id": "doi:10.70122/FK2/IUCM1S",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362865": {
+          "persistent_id": "doi:10.70122/FK2/YJXRDF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362898": {
+          "persistent_id": "doi:10.70122/FK2/QYX1PT",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542657": {
+          "persistent_id": "doi:10.70122/FK2/EFCVEE",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.13684044": {
+          "persistent_id": "doi:10.70122/FK2/BX2JXC",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.10147647": {
+          "persistent_id": "doi:10.70122/FK2/AIJBJW",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.5772163": {
+          "persistent_id": "doi:10.70122/FK2/J8SFB1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7351951": {
+          "persistent_id": "doi:10.70122/FK2/OR1LT6",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "new": {
+        "https://doi.org/10.5281/zenodo.4677018": {
+          "persistent_id": "doi:10.70122/FK2/U7V2CO",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.11154066": {
+          "persistent_id": "doi:10.70122/FK2/R3SRUU",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362906": {
+          "persistent_id": "doi:10.70122/FK2/XSS9IF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.10549953": {
+          "persistent_id": "doi:10.70122/FK2/RPE4IA",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362899": {
+          "persistent_id": "doi:10.70122/FK2/WYRPOR",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535313": {
+          "persistent_id": "doi:10.70122/FK2/X5DUMO",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542664": {
+          "persistent_id": "doi:10.70122/FK2/AXEV6B",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362893": {
+          "persistent_id": "doi:10.70122/FK2/QDHKRD",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362870": {
+          "persistent_id": "doi:10.70122/FK2/UWWZAN",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535344": {
+          "persistent_id": "doi:10.70122/FK2/GVQIIB",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362888": {
+          "persistent_id": "doi:10.70122/FK2/1ENATJ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542668": {
+          "persistent_id": "doi:10.70122/FK2/H9ETYK",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7276465": {
+          "persistent_id": "doi:10.70122/FK2/OA6LLJ",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362879": {
+          "persistent_id": "doi:10.70122/FK2/GXEV7R",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362887": {
+          "persistent_id": "doi:10.70122/FK2/9SBCYH",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6535357": {
+          "persistent_id": "doi:10.70122/FK2/IUCM1S",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362865": {
+          "persistent_id": "doi:10.70122/FK2/YJXRDF",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6362898": {
+          "persistent_id": "doi:10.70122/FK2/QYX1PT",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.6542657": {
+          "persistent_id": "doi:10.70122/FK2/EFCVEE",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.13684044": {
+          "persistent_id": "doi:10.70122/FK2/BX2JXC",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.10147647": {
+          "persistent_id": "doi:10.70122/FK2/AIJBJW",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.5772163": {
+          "persistent_id": "doi:10.70122/FK2/J8SFB1",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7351951": {
+          "persistent_id": "doi:10.70122/FK2/OR1LT6",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "updated": {},
+      "injected": [
+        "subject ['Other'] does not come from the plan, and no rule checks it: every record gets it, since Dataverse requires a subject from its own list and the plan has no element that maps onto it."
+      ]
+    }
+  }
+}

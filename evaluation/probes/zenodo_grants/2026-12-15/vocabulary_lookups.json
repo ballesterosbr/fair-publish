@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-15",
+  "note": "Read-only GET requests to the public vocabulary API, without a token. The search (?q=number:...) does not find 320030_149586, but the direct lookup by award id does: the direct lookup is what the adapter uses.",
+  "lookups": [
+    {
+      "url": "https://zenodo.org/api/awards?q=number:5R01AI133749",
+      "total": 0,
+      "ids": []
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards?q=number:5R01AI133749",
+      "total": 0,
+      "ids": []
+    },
+    {
+      "url": "https://zenodo.org/api/awards?q=number:5R01AI133749*",
+      "total": 4,
+      "ids": [
+        "01cwqze88::5R01AI133749-02",
+        "01cwqze88::5R01AI133749-03",
+        "01cwqze88::5R01AI133749-04",
+        "01cwqze88::5R01AI133749-05"
+      ]
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards?q=number:5R01AI133749*",
+      "total": 4,
+      "ids": [
+        "01cwqze88::5R01AI133749-04",
+        "01cwqze88::5R01AI133749-03",
+        "01cwqze88::5R01AI133749-02",
+        "01cwqze88::5R01AI133749-05"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/awards?q=number:*R01AI133749*",
+      "total": 5,
+      "ids": [
+        "01cwqze88::5R01AI133749-02",
+        "01cwqze88::5R01AI133749-03",
+        "01cwqze88::5R01AI133749-04",
+        "01cwqze88::5R01AI133749-05",
+        "01cwqze88::1R01AI133749-01"
+      ]
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards?q=number:*R01AI133749*",
+      "total": 5,
+      "ids": [
+        "01cwqze88::5R01AI133749-04",
+        "01cwqze88::5R01AI133749-03",
+        "01cwqze88::1R01AI133749-01",
+        "01cwqze88::5R01AI133749-02",
+        "01cwqze88::5R01AI133749-05"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/awards?q=number:101003688",
+      "total": 1,
+      "ids": [
+        "00k4n6c32::101003688"
+      ]
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards?q=number:101003688",
+      "total": 1,
+      "ids": [
+        "00k4n6c32::101003688"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/funders?q=National Institutes of Health",
+      "total": 29962,
+      "ids": [
+        "045p44t13",
+        "01cwqze88",
+        "001d55x84",
+        "04vfsmv21",
+        "00t0n1q40"
+      ],
+      "identifiers_of_first": [
+        "045p44t13"
+      ]
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/funders?q=National Institutes of Health",
+      "total": 29716,
+      "ids": [
+        "01cwqze88",
+        "045p44t13",
+        "001d55x84",
+        "00t0n1q40",
+        "04vfsmv21"
+      ],
+      "identifiers_of_first": [
+        "01cwqze88",
+        "10.13039/100000002",
+        "grid.94365.3d",
+        "0000 0001 2297 5165"
+      ]
+    }
+  ],
+  "direct_lookups": [
+    {
+      "url": "https://zenodo.org/api/awards/00k4n6c32::101003688",
+      "status": 200
+    },
+    {
+      "url": "https://zenodo.org/api/awards/00yjd3n13::320030_149586",
+      "status": 200
+    },
+    {
+      "url": "https://zenodo.org/api/awards/00yjd3n13::149586",
+      "status": 200
+    },
+    {
+      "url": "https://zenodo.org/api/awards/01cwqze88::5R01AI133749",
+      "status": 404
+    },
+    {
+      "url": "https://zenodo.org/api/awards/01cwqze88::5R01AI133749-05",
+      "status": 200
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards/00k4n6c32::101003688",
+      "status": 200
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards/00yjd3n13::320030_149586",
+      "status": 200
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards/00yjd3n13::149586",
+      "status": 200
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749",
+      "status": 404
+    },
+    {
+      "url": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749-05",
+      "status": 200
+    }
+  ]
+}

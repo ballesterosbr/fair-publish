@@ -1,0 +1,2 @@
+Loaded madmpy with RDA-DMP specification v1.3
+  [draft created] fair-publish probe A4 (sandbox draft, to be deleted) → id=661250 doi=10.5281/zenodo.661250 policy=1.0

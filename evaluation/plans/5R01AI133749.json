@@ -1,0 +1,608 @@
+{
+  "dmp": {
+    "title": "Data management plan (reconstructed) — National Institutes of Health 5R01AI133749",
+    "description": "Reconstructed from https://reporter.nih.gov/project-details/5R01AI133749-02 for the purpose of exercising a policy-enforced deposit pipeline. Plan-level values are sourced from the funder record; see build_plans.py for field-by-field provenance.",
+    "language": "eng",
+    "created": "2017-07-03T00:00:00Z",
+    "modified": "2022-06-30T00:00:00Z",
+    "ethical_issues_exist": "yes",
+    "dmp_id": {
+      "identifier": "https://github.com/ballesterosbr/fair-publish/blob/v0.1.0/evaluation/plans/5R01AI133749.json",
+      "type": "url"
+    },
+    "contact": {
+      "name": "Anderson, Timothy J.C.",
+      "mbox": "pi-5r01ai133749@example.org",
+      "contact_id": {
+        "identifier": "0000-0002-0191-0204",
+        "type": "orcid"
+      }
+    },
+    "project": [
+      {
+        "title": "Genetic analysis of cercarial release in schistosomes",
+        "start": "2017-07-03",
+        "end": "2022-06-30",
+        "funding": [
+          {
+            "funder_id": {
+              "identifier": "10.13039/100000002",
+              "type": "fundref"
+            },
+            "grant_id": {
+              "identifier": "5R01AI133749",
+              "type": "other"
+            },
+            "funding_status": "granted"
+          }
+        ]
+      }
+    ],
+    "dataset": [
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504298",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504300",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504304",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7311985",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7314583",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7319849",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504280",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7387244",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504268",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504288",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7504292",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+        "dataset_id": {
+          "identifier": "https://doi.org/10.5281/zenodo.7311858",
+          "type": "doi"
+        },
+        "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+        "creator": [
+          {
+            "name": "Anderson, Timothy J.C.",
+            "creator_id": {
+              "identifier": "0000-0002-0191-0204",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Texas Biomedical Research Institute",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/00wbskb04",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "Schistosoma mansoni",
+          "cercarial shedding",
+          "genetic cross",
+          "snail host",
+          "virulence-transmission trade-off"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "distribution": [
+          {
+            "title": "Repository distribution",
+            "data_access": "open",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2017-07-03"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

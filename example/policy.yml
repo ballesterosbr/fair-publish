@@ -1,0 +1,67 @@
+# Institution policy for FAIR metadata enforcement.
+#
+# Copy this file to your .github repository at:
+#   .github/policies/fair-policy.yml
+#
+# All project repos in your GitHub organization that call the fair-publish
+# reusable workflow inherit these rules. severity: "error" blocks publication;
+# "warning" is reported but non-blocking. Rule names must match the built-in
+# rules in fair_publish/rules.py (or an extra_rules class).
+#
+# Severities below: the blocking license rule is "open access has license" (an
+# open dataset must declare a license), while bare license *presence* and SPDX
+# *recognition* only warn. A restricted or embargoed dataset may legitimately
+# carry no open license, and many depositors use licenses outside the SPDX list.
+# The free-text version string is advisory because Zenodo's concept-DOI lineage
+# already records versioning; funding and richness checks default to warning so
+# each organization can raise them to blocking per its mandates.
+
+rules:
+  # — blocking: identity, access, license consistency, retrievability —
+  - name: Creator ORCID present
+    severity: error            # this organisation requires ORCID
+  - name: Access rights stated
+    severity: error
+  - name: Open access has license
+    severity: error            # cross-field consistency: open ⇒ licence
+  - name: Distribution present
+    severity: error
+
+  # — advisory: license presence/recognition, richness, versioning, funding, formats —
+  - name: License present
+    severity: warning          # blocking is delegated to "open access has license"
+  - name: License recognized (SPDX)
+    severity: warning
+  - name: At least one subject keyword
+    severity: warning
+  - name: Description length
+    severity: warning
+    config:
+      min_chars: 150           # institution requires richer descriptions
+  - name: Title length
+    severity: warning
+  # 'Version string present' is not selected: the standard (v1.3) defines
+  # no dataset.version, so a plan can carry one only as an extension.
+  # Version reaches the record from the release tag in the deposit adapter.
+  - name: Funding/grant present
+    severity: warning
+  - name: Non-proprietary file formats
+    severity: warning
+
+# Domain-specific rules (optional). Uncomment and point to your own module.
+#
+# extra_rules:
+#   - module: biomedical_rules.py     # path relative to the repository root
+#     class: SnomedCtKeyword
+#     severity: error
+#   - module: biomedical_rules.py
+#     class: PatientDataStatement
+#     severity: error
+
+# Deployment targets. Every listed target receives the validated metadata on
+# each release (multi-repository deployment); each keeps its own state file
+# (<target>_state.json). Add "dataverse" to also deploy to a Dataverse server —
+# it requires DATAVERSE_TOKEN and DATAVERSE_URL (see adapters/dataverse.py).
+targets:
+  - zenodo
+  # - dataverse

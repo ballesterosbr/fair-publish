@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "body": {
+    "created": "2026-12-15T21:34:11.370558+00:00",
+    "modified": "2026-12-15T21:34:11.510105+00:00",
+    "id": 661982,
+    "conceptrecid": "661981",
+    "metadata": {
+      "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+      "publication_date": "2026-12-15",
+      "description": "Probe record. It carries the grant the plan declares (NIH, 5R01AI133749), to see whether the legacy deposit API stores it and how the InvenioRDM view shows it.",
+      "access_right": "open",
+      "creators": [
+        {
+          "name": "Carberry, Josiah",
+          "affiliation": "Brown University",
+          "orcid": "0000-0002-1825-0097"
+        }
+      ],
+      "keywords": [
+        "deposit probe"
+      ],
+      "version": "v0.0.0-a5probe",
+      "grants": [
+        {
+          "id": "10.13039/100000002::5R01AI133749-05"
+        }
+      ],
+      "license": "cc-by-4.0",
+      "imprint_publisher": "Zenodo",
+      "upload_type": "dataset",
+      "prereserve_doi": {
+        "doi": "10.5281/zenodo.661982",
+        "recid": 661982
+      }
+    },
+    "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+    "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/661982",
+      "html": "https://sandbox.zenodo.org/deposit/661982",
+      "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+      "files": "https://sandbox.zenodo.org/api/deposit/depositions/661982/files",
+      "bucket": "https://sandbox.zenodo.org/api/files/91e005f0-1b38-4018-af52-a7ad14d43e33",
+      "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/661982",
+      "latest_draft_html": "https://sandbox.zenodo.org/deposit/661982",
+      "publish": "https://sandbox.zenodo.org/api/deposit/depositions/661982/actions/publish",
+      "edit": "https://sandbox.zenodo.org/api/deposit/depositions/661982/actions/edit",
+      "discard": "https://sandbox.zenodo.org/api/deposit/depositions/661982/actions/discard",
+      "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/661982/actions/newversion"
+    },
+    "record_id": 661982,
+    "files": [],
+    "state": "unsubmitted",
+    "submitted": false
+  }
+}

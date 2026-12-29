@@ -1,0 +1,19 @@
+# Data dictionary exported from the capture instrument, alongside the plan.
+#
+# The maDMP describes datasets; this describes the variables inside one of them.
+# RDA v1.3 has no element for units, code lists or terminology bindings, and this
+# detail does not exist when the plan is written: it is produced later, by the
+# system that collects the data. A policy that wants it declares this file under
+# `inputs:` and a rule reads it by name.
+variables:
+  - name: hba1c
+    label: Glycated haemoglobin
+    units: mmol/mol
+    terminology: http://purl.bioontology.org/ontology/LNC/4548-4
+  - name: bmi
+    label: Body mass index
+    units: kg/m2
+    terminology: http://purl.bioontology.org/ontology/SNOMEDCT/60621009
+  - name: crp
+    label: C-reactive protein
+    units: mg/L

@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+    "description": "Probe record. It carries the grant the plan declares (NIH, 5R01AI133749), to see whether the legacy deposit API stores it and how the InvenioRDM view shows it.",
+    "creators": [
+      {
+        "name": "Carberry, Josiah",
+        "orcid": "0000-0002-1825-0097",
+        "affiliation": "Brown University"
+      }
+    ],
+    "keywords": [
+      "deposit probe"
+    ],
+    "access_right": "open",
+    "version": "v0.0.0-a5probe",
+    "license": "CC-BY-4.0",
+    "grants": [
+      {
+        "id": "10.13039/100000002::5R01AI133749-05"
+      }
+    ]
+  }
+}

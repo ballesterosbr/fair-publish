@@ -1,0 +1,78 @@
+{
+  "created": "2026-12-15T10:32:06.386934+00:00",
+  "modified": "2026-12-15T10:32:07.079123+00:00",
+  "id": 661250,
+  "conceptrecid": "661249",
+  "metadata": {
+    "title": "fair-publish probe A4 (sandbox draft, to be deleted)",
+    "publication_date": "2026-12-15",
+    "description": "Probe record. It carries two controlled terms as subjects (a MeSH descriptor and a SNOMED CT concept) and one typed related identifier, to see whether the legacy deposit API stores them and how the InvenioRDM view shows them.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Carberry, Josiah",
+        "affiliation": "Brown University",
+        "orcid": "0000-0002-1825-0097"
+      }
+    ],
+    "keywords": [
+      "deposit probe"
+    ],
+    "subjects": [
+      {
+        "term": "http://id.nlm.nih.gov/mesh/D012555",
+        "identifier": "http://id.nlm.nih.gov/mesh/D012555",
+        "scheme": "mesh"
+      },
+      {
+        "term": "http://snomed.info/id/73211009",
+        "identifier": "http://snomed.info/id/73211009",
+        "scheme": "snomed-ct"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1371/journal.pbio.3000125",
+        "relation": "isSupplementTo",
+        "scheme": "doi"
+      }
+    ],
+    "version": "v0.0.0-a4probe",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.661250",
+      "recid": 661250
+    }
+  },
+  "title": "fair-publish probe A4 (sandbox draft, to be deleted)",
+  "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/661250",
+    "html": "https://sandbox.zenodo.org/deposit/661250",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/661250/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/7c2191d1-a74e-4ea4-932d-3cfcfb6867de",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/661250",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/661250",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/661250/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/661250/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/661250/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/661250/actions/newversion"
+  },
+  "record_id": 661250,
+  "files": [
+    {
+      "id": "33376c1c-20a0-4180-92b9-83d8e07e0798",
+      "filename": "README.txt",
+      "filesize": 129,
+      "checksum": "a3a348d0eaad2790cfd8a25d479aea88",
+      "links": {
+        "self": "https://sandbox.zenodo.org/api/deposit/depositions/661250/files/33376c1c-20a0-4180-92b9-83d8e07e0798",
+        "download": "https://sandbox.zenodo.org/api/records/661250/draft/files/README.txt/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

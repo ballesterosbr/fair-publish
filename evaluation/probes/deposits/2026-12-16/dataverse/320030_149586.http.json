@@ -1,0 +1,4040 @@
+[
+ {
+  "time": "2026-12-16T11:46:40+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/licenses",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": [
+    {
+     "id": 1,
+     "name": "CC0 1.0",
+     "shortDescription": "Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+     "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+     "iconUrl": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+     "active": true,
+     "isDefault": true,
+     "sortOrder": 0,
+     "rightsIdentifier": "CC0-1.0",
+     "rightsIdentifierScheme": "SPDX",
+     "schemeUri": "https://spdx.org/licenses/",
+     "languageCode": "en"
+    },
+    {
+     "id": 13,
+     "name": "CC BY 4.0",
+     "shortDescription": "Creative Commons Attribution 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 1
+    },
+    {
+     "id": 11,
+     "name": "CC BY-NC 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 2
+    },
+    {
+     "id": 14,
+     "name": "CC BY-NC-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 3
+    },
+    {
+     "id": 18,
+     "name": "CC BY-NC-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 4
+    },
+    {
+     "id": 12,
+     "name": "CC BY-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 5
+    },
+    {
+     "id": 9,
+     "name": "CC BY-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 6
+    },
+    {
+     "id": 15,
+     "name": "PDDL-1.0",
+     "shortDescription": "Open Data Commons Public Domain Dedication and License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/pddl",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 7
+    },
+    {
+     "id": 17,
+     "name": "ODC-By 1.0",
+     "shortDescription": "Open Data Commons Attribution License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/by/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 8
+    },
+    {
+     "id": 16,
+     "name": "ODbL 1.0",
+     "shortDescription": "Open Data Commons Open Database License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/odbl/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 9
+    },
+    {
+     "id": 10,
+     "name": "OGL UK 3.0",
+     "shortDescription": "Open Government License v3.0.",
+     "uri": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 10
+    }
+   ]
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:42+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755373,
+    "persistentId": "doi:10.70122/FK2/WCKT2U"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:43+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755374,
+    "persistentId": "doi:10.70122/FK2/5QOUFT"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:45+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755375,
+    "persistentId": "doi:10.70122/FK2/T6PETZ"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:47+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755376,
+    "persistentId": "doi:10.70122/FK2/T4WQFZ"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:49+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755377,
+    "persistentId": "doi:10.70122/FK2/UT9VLW"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:51+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755378,
+    "persistentId": "doi:10.70122/FK2/3ZJUJD"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:52+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755379,
+    "persistentId": "doi:10.70122/FK2/GUB7JO"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:54+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755380,
+    "persistentId": "doi:10.70122/FK2/XFBF4N"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:56+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755381,
+    "persistentId": "doi:10.70122/FK2/5JQHTK"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:46:57+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755382,
+    "persistentId": "doi:10.70122/FK2/TFOCVL"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:00+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755383,
+    "persistentId": "doi:10.70122/FK2/0MCWPQ"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:01+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755384,
+    "persistentId": "doi:10.70122/FK2/USQYPM"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:03+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755385,
+    "persistentId": "doi:10.70122/FK2/KORR7N"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:05+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755386,
+    "persistentId": "doi:10.70122/FK2/EKHEQK"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:07+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755387,
+    "persistentId": "doi:10.70122/FK2/WPRDTF"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:09+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755388,
+    "persistentId": "doi:10.70122/FK2/87SAWF"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:10+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755389,
+    "persistentId": "doi:10.70122/FK2/018DNW"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:12+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755390,
+    "persistentId": "doi:10.70122/FK2/5WL30Q"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:14+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755391,
+    "persistentId": "doi:10.70122/FK2/LJJUTT"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:15+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755392,
+    "persistentId": "doi:10.70122/FK2/ULZIE2"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:17+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755393,
+    "persistentId": "doi:10.70122/FK2/LPTKHF"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:47:19+0100",
+  "method": "POST",
+  "url": "https://demo.dataverse.org/api/v1/dataverses/gha/datasets",
+  "status": 201,
+  "sent": {
+   "datasetVersion": {
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "University of Zurich"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0003-3717-2036"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Bach, Dominik R."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-320030_149586@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "fear conditioning"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "skin conductance response"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "electrocardiography"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "psychophysiology"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "startle eyeblink"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/501100001711"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "320030_149586"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "license": {
+     "uri": "http://creativecommons.org/licenses/by/4.0"
+    }
+   }
+  },
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 2755394,
+    "persistentId": "doi:10.70122/FK2/POZV8M"
+   }
+  }
+ }
+]

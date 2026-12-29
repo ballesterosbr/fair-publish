@@ -1,0 +1,1016 @@
+[
+ {
+  "time": "2026-12-16T11:18:24+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/funders",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "hits": {
+    "hits": [
+     {
+      "id": "01cwqze88",
+      "created": "2023-10-03T07:55:37.818305+00:00",
+      "updated": "2024-12-03T12:30:44.821718+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/funders/01cwqze88"
+      },
+      "revision_id": 6,
+      "title": {
+       "en": "National Institutes of Health"
+      },
+      "name": "National Institutes of Health",
+      "country": "US",
+      "country_name": "United States",
+      "location_name": "Bethesda",
+      "identifiers": [
+       {
+        "identifier": "01cwqze88",
+        "scheme": "ror"
+       },
+       {
+        "identifier": "10.13039/100000002",
+        "scheme": "doi"
+       },
+       {
+        "identifier": "grid.94365.3d",
+        "scheme": "grid"
+       },
+       {
+        "identifier": "0000 0001 2297 5165",
+        "scheme": "isni"
+       }
+      ],
+      "acronym": "NIH",
+      "status": "active",
+      "types": [
+       "government",
+       "funder"
+      ]
+     }
+    ],
+    "total": 1
+   },
+   "sortBy": "bestmatch",
+   "page": 1,
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/funders?page=1&q=identifiers.identifier:%2210.13039/100000002%22&size=1&sort=bestmatch"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:24+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749",
+  "status": 404,
+  "sent": null,
+  "received": {
+   "status": 404,
+   "message": "Not found."
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:25+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/awards",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "hits": {
+    "hits": [
+     {
+      "id": "01cwqze88::5R01AI133749-04",
+      "created": "2023-10-03T08:12:05.609328+00:00",
+      "updated": "2023-10-03T08:12:05.609328+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749-04"
+      },
+      "revision_id": 0,
+      "title": {
+       "en": "Genetic analysis of cercarial release in schistosomes"
+      },
+      "number": "5R01AI133749-04",
+      "funder": {
+       "id": "01cwqze88",
+       "name": "National Institutes of Health"
+      },
+      "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+     },
+     {
+      "id": "01cwqze88::5R01AI133749-03",
+      "created": "2023-10-03T08:12:11.846878+00:00",
+      "updated": "2023-10-03T08:12:11.846878+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749-03"
+      },
+      "revision_id": 0,
+      "title": {
+       "en": "Genetic analysis of cercarial release in schistosomes"
+      },
+      "number": "5R01AI133749-03",
+      "funder": {
+       "id": "01cwqze88",
+       "name": "National Institutes of Health"
+      },
+      "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+     },
+     {
+      "id": "01cwqze88::5R01AI133749-02",
+      "created": "2023-10-03T08:15:02.919581+00:00",
+      "updated": "2023-10-03T08:15:02.919581+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749-02"
+      },
+      "revision_id": 0,
+      "title": {
+       "en": "Genetic analysis of cercarial release in schistosomes"
+      },
+      "number": "5R01AI133749-02",
+      "funder": {
+       "id": "01cwqze88",
+       "name": "National Institutes of Health"
+      },
+      "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+     },
+     {
+      "id": "01cwqze88::5R01AI133749-05",
+      "created": "2023-10-03T08:11:57.293064+00:00",
+      "updated": "2023-10-03T08:11:57.293064+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/awards/01cwqze88::5R01AI133749-05"
+      },
+      "revision_id": 0,
+      "title": {
+       "en": "Genetic analysis of cercarial release in schistosomes"
+      },
+      "number": "5R01AI133749-05",
+      "funder": {
+       "id": "01cwqze88",
+       "name": "National Institutes of Health"
+      },
+      "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+     }
+    ],
+    "total": 4
+   },
+   "aggregations": {
+    "funders": {
+     "buckets": [
+      {
+       "key": "01cwqze88",
+       "doc_count": 4,
+       "label": "National Institutes of Health (US)",
+       "is_selected": false
+      }
+     ],
+     "label": "Funders"
+    }
+   },
+   "sortBy": "bestmatch",
+   "page": 1,
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/awards?page=1&q=number:5R01AI133749*&size=20&sort=bestmatch"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:26+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663182",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:21.983030+00:00",
+   "modified": "2026-12-16T10:14:23.201473+00:00",
+   "id": 663182,
+   "conceptrecid": "663181",
+   "metadata": {
+    "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663182",
+     "recid": 663182
+    }
+   },
+   "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663182",
+    "html": "https://sandbox.zenodo.org/deposit/663182",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663182/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b9a740d2-d035-433c-878b-27a16169a633",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663182",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663182",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663182/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663182/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663182/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663182/actions/newversion"
+   },
+   "record_id": 663182,
+   "files": [
+    {
+     "id": "c7853167-3bf3-4dca-ad23-4de671a790ed",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663182/files/c7853167-3bf3-4dca-ad23-4de671a790ed",
+      "download": "https://sandbox.zenodo.org/api/records/663182/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:27+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663184",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:25.375878+00:00",
+   "modified": "2026-12-16T10:14:26.532428+00:00",
+   "id": 663184,
+   "conceptrecid": "663183",
+   "metadata": {
+    "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663184",
+     "recid": 663184
+    }
+   },
+   "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663184",
+    "html": "https://sandbox.zenodo.org/deposit/663184",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663184/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b00690ef-7e41-41db-9a1d-687d7f487381",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663184",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663184",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663184/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663184/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663184/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663184/actions/newversion"
+   },
+   "record_id": 663184,
+   "files": [
+    {
+     "id": "b5d9710c-88b0-44e8-916c-606106b557fe",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663184/files/b5d9710c-88b0-44e8-916c-606106b557fe",
+      "download": "https://sandbox.zenodo.org/api/records/663184/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:28+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663186",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:28.786493+00:00",
+   "modified": "2026-12-16T10:14:29.941118+00:00",
+   "id": 663186,
+   "conceptrecid": "663185",
+   "metadata": {
+    "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663186",
+     "recid": 663186
+    }
+   },
+   "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663186",
+    "html": "https://sandbox.zenodo.org/deposit/663186",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663186/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/9e0791e3-1962-42f6-a757-0ca7f80f061c",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663186",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663186",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663186/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663186/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663186/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663186/actions/newversion"
+   },
+   "record_id": 663186,
+   "files": [
+    {
+     "id": "953248cb-6357-4613-817f-5891c38e20c4",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663186/files/953248cb-6357-4613-817f-5891c38e20c4",
+      "download": "https://sandbox.zenodo.org/api/records/663186/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:29+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663188",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:32.269346+00:00",
+   "modified": "2026-12-16T10:14:33.426240+00:00",
+   "id": 663188,
+   "conceptrecid": "663187",
+   "metadata": {
+    "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663188",
+     "recid": 663188
+    }
+   },
+   "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663188",
+    "html": "https://sandbox.zenodo.org/deposit/663188",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663188/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/16c84c9d-c1c0-4788-a740-a0be330c46c1",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663188",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663188",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663188/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663188/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663188/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663188/actions/newversion"
+   },
+   "record_id": 663188,
+   "files": [
+    {
+     "id": "e7420ef9-df26-4bc3-9e13-cac55c721c54",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663188/files/e7420ef9-df26-4bc3-9e13-cac55c721c54",
+      "download": "https://sandbox.zenodo.org/api/records/663188/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:30+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663190",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:35.733143+00:00",
+   "modified": "2026-12-16T10:14:36.870416+00:00",
+   "id": 663190,
+   "conceptrecid": "663189",
+   "metadata": {
+    "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663190",
+     "recid": 663190
+    }
+   },
+   "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663190",
+    "html": "https://sandbox.zenodo.org/deposit/663190",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663190/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/8eccaee4-8054-420c-a288-d6d7a25ad38b",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663190",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663190",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663190/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663190/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663190/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663190/actions/newversion"
+   },
+   "record_id": 663190,
+   "files": [
+    {
+     "id": "0562361e-e3fb-47cc-940b-05497ac26bf3",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663190/files/0562361e-e3fb-47cc-940b-05497ac26bf3",
+      "download": "https://sandbox.zenodo.org/api/records/663190/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:31+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663192",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:39.053324+00:00",
+   "modified": "2026-12-16T10:14:40.600711+00:00",
+   "id": 663192,
+   "conceptrecid": "663191",
+   "metadata": {
+    "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663192",
+     "recid": 663192
+    }
+   },
+   "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663192",
+    "html": "https://sandbox.zenodo.org/deposit/663192",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663192/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ff095cb7-7213-4c98-91c3-bcfe225f86f2",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663192",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663192",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663192/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663192/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663192/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663192/actions/newversion"
+   },
+   "record_id": 663192,
+   "files": [
+    {
+     "id": "8d3754a6-e618-469a-8e6d-5b2046beccba",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663192/files/8d3754a6-e618-469a-8e6d-5b2046beccba",
+      "download": "https://sandbox.zenodo.org/api/records/663192/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:32+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663194",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:42.963637+00:00",
+   "modified": "2026-12-16T10:14:44.288093+00:00",
+   "id": 663194,
+   "conceptrecid": "663193",
+   "metadata": {
+    "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663194",
+     "recid": 663194
+    }
+   },
+   "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663194",
+    "html": "https://sandbox.zenodo.org/deposit/663194",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663194/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/25ae15ae-7325-486a-bd01-ed7392ccea8a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663194",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663194",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663194/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663194/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663194/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663194/actions/newversion"
+   },
+   "record_id": 663194,
+   "files": [
+    {
+     "id": "53566da7-6b4a-4f82-9e86-21b46b6a9dc6",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663194/files/53566da7-6b4a-4f82-9e86-21b46b6a9dc6",
+      "download": "https://sandbox.zenodo.org/api/records/663194/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:33+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663196",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:46.464975+00:00",
+   "modified": "2026-12-16T10:14:47.638191+00:00",
+   "id": 663196,
+   "conceptrecid": "663195",
+   "metadata": {
+    "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663196",
+     "recid": 663196
+    }
+   },
+   "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663196",
+    "html": "https://sandbox.zenodo.org/deposit/663196",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663196/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/8a81d8c1-1754-4f57-afd6-317910869de2",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663196",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663196",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663196/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663196/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663196/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663196/actions/newversion"
+   },
+   "record_id": 663196,
+   "files": [
+    {
+     "id": "ecd3fbcb-772d-445a-93d2-7d0adef12da1",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663196/files/ecd3fbcb-772d-445a-93d2-7d0adef12da1",
+      "download": "https://sandbox.zenodo.org/api/records/663196/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:34+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663198",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:49.807090+00:00",
+   "modified": "2026-12-16T10:14:50.852560+00:00",
+   "id": 663198,
+   "conceptrecid": "663197",
+   "metadata": {
+    "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663198",
+     "recid": 663198
+    }
+   },
+   "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663198",
+    "html": "https://sandbox.zenodo.org/deposit/663198",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663198/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b753a114-badf-4ce6-999f-f59ec25a937e",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663198",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663198",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663198/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663198/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663198/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663198/actions/newversion"
+   },
+   "record_id": 663198,
+   "files": [
+    {
+     "id": "79909594-97ac-4000-8d0e-0239f1979233",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663198/files/79909594-97ac-4000-8d0e-0239f1979233",
+      "download": "https://sandbox.zenodo.org/api/records/663198/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:34+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663200",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:53.162175+00:00",
+   "modified": "2026-12-16T10:14:54.228078+00:00",
+   "id": 663200,
+   "conceptrecid": "663199",
+   "metadata": {
+    "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663200",
+     "recid": 663200
+    }
+   },
+   "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663200",
+    "html": "https://sandbox.zenodo.org/deposit/663200",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663200/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/1b569af2-9c01-4e0f-b66b-be4654d40a4a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663200",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663200",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663200/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663200/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663200/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663200/actions/newversion"
+   },
+   "record_id": 663200,
+   "files": [
+    {
+     "id": "bf07fa03-dbb3-4acf-85ac-839d20050259",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663200/files/bf07fa03-dbb3-4acf-85ac-839d20050259",
+      "download": "https://sandbox.zenodo.org/api/records/663200/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:35+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663202",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:56.592829+00:00",
+   "modified": "2026-12-16T10:14:57.667683+00:00",
+   "id": 663202,
+   "conceptrecid": "663201",
+   "metadata": {
+    "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663202",
+     "recid": 663202
+    }
+   },
+   "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663202",
+    "html": "https://sandbox.zenodo.org/deposit/663202",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663202/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/d475bc97-40ca-4161-92d1-25425dfc0629",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663202",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663202",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663202/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663202/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663202/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663202/actions/newversion"
+   },
+   "record_id": 663202,
+   "files": [
+    {
+     "id": "e4821f1c-8f07-4bc9-a555-90160601ad5d",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663202/files/e4821f1c-8f07-4bc9-a555-90160601ad5d",
+      "download": "https://sandbox.zenodo.org/api/records/663202/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:36+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663204",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:15:00.142342+00:00",
+   "modified": "2026-12-16T10:15:01.453859+00:00",
+   "id": 663204,
+   "conceptrecid": "663203",
+   "metadata": {
+    "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+    "publication_date": "2026-12-16",
+    "description": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Anderson, Timothy J.C.",
+      "affiliation": "Texas Biomedical Research Institute",
+      "orcid": "0000-0002-0191-0204"
+     }
+    ],
+    "keywords": [
+     "Schistosoma mansoni",
+     "cercarial shedding",
+     "genetic cross",
+     "snail host",
+     "virulence-transmission trade-off"
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663204",
+     "recid": 663204
+    }
+   },
+   "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663204",
+    "html": "https://sandbox.zenodo.org/deposit/663204",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663204/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/4c2a6fa4-ece8-4454-b9ca-849139913e60",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663204",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663204",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663204/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663204/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663204/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663204/actions/newversion"
+   },
+   "record_id": 663204,
+   "files": [
+    {
+     "id": "91e96c5c-aba3-44fb-a589-44875e93e39c",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663204/files/91e96c5c-aba3-44fb-a589-44875e93e39c",
+      "download": "https://sandbox.zenodo.org/api/records/663204/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ }
+]

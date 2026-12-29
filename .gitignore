@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime / secrets — never commit
+.zenodo_token
+*.token
+*_state.json
+.env
+
+# OS
+.DS_Store
+
+# LaTeX build artifacts (slides/)
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Internal planning notes — not part of the public release
+PIPELINE_PLAN.md
+
+# Coverage output
+.coverage
+htmlcov/
+
+# Credentials, never committed
+.dataverse_token
+.zenodo_token

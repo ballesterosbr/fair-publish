@@ -1,0 +1,252 @@
+{
+  "corpus_files": 59,
+  "test_fixtures_skipped": [
+    {
+      "file": "8127644_ro-crates-deposit-v1.0.2.json",
+      "member": "beerphilipp-ro-crates-deposit-d86b209/test/minimal-ro-crate/ro-crate-metadata.json"
+    },
+    {
+      "file": "17805483_ro-crate-inveniordm-v2.1.0.json",
+      "member": "ResearchObject-ro-crate-inveniordm-eeadc83/test/data/minimal-ro-crate/ro-crate-metadata.json"
+    },
+    {
+      "file": "18960736_Cratey-Validator-1.1.json",
+      "member": "Cratey-Validator-1.1/tests/data/ro-crate-metadata.json"
+    },
+    {
+      "file": "20847216_ro-crate-ruby-v0.7.0.json",
+      "member": "ResearchObject-ro-crate-ruby-d1ab019/test/fixtures/arcp/ro-crate-metadata.json"
+    },
+    {
+      "file": "21290575_ro-crate-py-0.15.1.json",
+      "member": "ResearchObject-ro-crate-py-4def32b/test/test-data/crate-1.1/ro-crate-metadata.json"
+    }
+  ],
+  "duplicates_skipped": [],
+  "crates": 54,
+  "entities_per_crate": [
+    2,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    15,
+    15,
+    18,
+    22,
+    24,
+    27,
+    33,
+    37,
+    38,
+    38,
+    41,
+    48,
+    52,
+    54,
+    55,
+    66,
+    69,
+    73,
+    74,
+    85,
+    92,
+    114,
+    124,
+    131,
+    189,
+    217,
+    440,
+    765,
+    784,
+    1024,
+    1354,
+    1769,
+    1845,
+    2044,
+    2379,
+    2379,
+    2662,
+    2694,
+    2714,
+    3049,
+    3098,
+    3098,
+    3513,
+    3528,
+    4480,
+    12454,
+    419881
+  ],
+  "persons_per_crate": [
+    115,
+    99,
+    38,
+    23,
+    20,
+    8,
+    5,
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "crate_measures": {
+    "F2-01M": 29,
+    "A1-01M": 5,
+    "I2-01M": 0,
+    "I3-01M": 39,
+    "I3-02M": 22,
+    "R1-01M": 47,
+    "R1.1-01M": 51,
+    "R1.1-02M": 45,
+    "R1.2-01M": 33,
+    "R1.3-01M": 34,
+    "any typed reference": 43,
+    "names a person": 43,
+    "root has author or creator": 42,
+    "root author with ORCID": 33,
+    "version": 11,
+    "workflow (profile, run or main workflow)": 34
+  },
+  "indicators": {
+    "F2-01M": {
+      "unit": "crate",
+      "evidence": "description and keywords",
+      "n": 29,
+      "of": 54,
+      "percent": 53.7
+    },
+    "A1-01M": {
+      "unit": "crate",
+      "evidence": "access conditions (conditionsOfAccess)",
+      "n": 5,
+      "of": 54,
+      "percent": 9.3
+    },
+    "I2-01M": {
+      "unit": "crate",
+      "evidence": "a keyword identified by a URI",
+      "n": 0,
+      "of": 54,
+      "percent": 0.0
+    },
+    "I3-01M": {
+      "unit": "crate",
+      "evidence": "a person identified by an ORCID",
+      "n": 39,
+      "of": 54,
+      "percent": 72.2
+    },
+    "I3-02M": {
+      "unit": "crate",
+      "evidence": "a typed reference to a resource outside the crate",
+      "n": 22,
+      "of": 54,
+      "percent": 40.7
+    },
+    "R1-01M": {
+      "unit": "crate",
+      "evidence": "description and type (the type is always Dataset)",
+      "n": 47,
+      "of": 54,
+      "percent": 87.0
+    },
+    "R1.1-01M": {
+      "unit": "crate",
+      "evidence": "a licence",
+      "n": 51,
+      "of": 54,
+      "percent": 94.4
+    },
+    "R1.1-02M": {
+      "unit": "crate",
+      "evidence": "a standard licence (CC, SPDX or OSI URI)",
+      "n": 45,
+      "of": 54,
+      "percent": 83.3
+    },
+    "R1.2-01M": {
+      "unit": "crate",
+      "evidence": "a recorded run (CreateAction)",
+      "n": 33,
+      "of": 54,
+      "percent": 61.1
+    },
+    "R1.3-01M": {
+      "unit": "crate",
+      "evidence": "a profile declared (conformsTo)",
+      "n": 34,
+      "of": 54,
+      "percent": 63.0
+    }
+  },
+  "person_properties": {
+    "Person": 396,
+    "@id is an ORCID": 382,
+    "identifier property": 2,
+    "affiliation": 205
+  },
+  "file_properties": {
+    "File": 1212,
+    "encodingFormat": 935,
+    "contentSize": 961
+  },
+  "profiles": {
+    "https://w3id.org/ro/wfrun/process/0.5": 23,
+    "https://w3id.org/workflowhub/workflow-ro-crate/1.0": 15,
+    "https://w3id.org/ro/wfrun/workflow/0.5": 8,
+    "https://w3id.org/ro/wfrun/provenance/0.5": 6,
+    "https://w3id.org/ro/wfrun/process/0.1": 5,
+    "https://w3id.org/ro/wfrun/workflow/0.1": 5,
+    "https://w3id.org/ro/wfrun/process/0.4": 4,
+    "https://w3id.org/ro/wfrun/provenance/0.1": 2,
+    "https://w3id.org/ro/wfrun/workflow/0.4": 2,
+    "https://w3id.org/ro/wfrun/provenance/0.4": 1
+  }
+}

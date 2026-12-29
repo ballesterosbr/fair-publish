@@ -1,0 +1,23 @@
+  [draft created] CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England → id=663134 doi=10.5281/zenodo.663134 policy=1.0
+  [draft created] CoMix data (last round in BE, CH, NL and UK) → id=663136 doi=10.5281/zenodo.663136 policy=1.0
+  [draft created] CoMix social contact data (Austria) → id=663138 doi=10.5281/zenodo.663138 policy=1.0
+  [draft created] CoMix social contact data (Belgium ) → id=663140 doi=10.5281/zenodo.663140 policy=1.0
+  [draft created] CoMix social contact data (Denmark) → id=663142 doi=10.5281/zenodo.663142 policy=1.0
+  [draft created] CoMix social contact data (Estonia) → id=663144 doi=10.5281/zenodo.663144 policy=1.0
+  [draft created] CoMix social contact data (Finland) → id=663146 doi=10.5281/zenodo.663146 policy=1.0
+  [draft created] CoMix social contact data (France) → id=663148 doi=10.5281/zenodo.663148 policy=1.0
+  [draft created] CoMix social contact data (Greece) → id=663150 doi=10.5281/zenodo.663150 policy=1.0
+  [draft created] CoMix social contact data (Hungary) → id=663152 doi=10.5281/zenodo.663152 policy=1.0
+  [draft created] CoMix social contact data (Italy) → id=663156 doi=10.5281/zenodo.663156 policy=1.0
+  [draft created] CoMix social contact data (Lithuania) → id=663158 doi=10.5281/zenodo.663158 policy=1.0
+  [draft created] CoMix social contact data (Netherlands) → id=663160 doi=10.5281/zenodo.663160 policy=1.0
+  [draft created] CoMix social contact data (Poland) → id=663162 doi=10.5281/zenodo.663162 policy=1.0
+  [draft created] CoMix social contact data (Portugal) → id=663164 doi=10.5281/zenodo.663164 policy=1.0
+  [draft created] CoMix social contact data (Slovakia) → id=663166 doi=10.5281/zenodo.663166 policy=1.0
+  [draft created] CoMix social contact data (Slovenia) → id=663168 doi=10.5281/zenodo.663168 policy=1.0
+  [draft created] CoMix social contact data (Spain) → id=663170 doi=10.5281/zenodo.663170 policy=1.0
+  [draft created] CoMix social contact data (Switzerland) → id=663172 doi=10.5281/zenodo.663172 policy=1.0
+  [draft created] CoMix social contact data (UK) → id=663174 doi=10.5281/zenodo.663174 policy=1.0
+  [draft created] CoMix social contact data for Switzerland (2021-2022) → id=663176 doi=10.5281/zenodo.663176 policy=1.0
+  [draft created] Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021 → id=663178 doi=10.5281/zenodo.663178 policy=1.0
+  [draft created] Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups → id=663180 doi=10.5281/zenodo.663180 policy=1.0

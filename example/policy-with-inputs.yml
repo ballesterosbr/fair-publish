@@ -1,0 +1,22 @@
+# A policy that checks something the plan cannot express.
+#
+# The dictionary is the project's, sits beside the plan, and is named here so
+# that a reader of the policy can see what the check is run against.
+version: "1.0"
+
+inputs:
+  - name: dictionary
+    path: redcap_dictionary.yml
+    required: true
+
+rules:
+  - name: Open access has license
+    severity: error
+
+extra_rules:
+  - module: dictionary_rules.py
+    class: VariableUnitsDeclared
+    severity: error
+
+targets:
+  - zenodo

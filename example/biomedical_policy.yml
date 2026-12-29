@@ -1,0 +1,48 @@
+# Biomedical research institution policy for FAIR metadata enforcement.
+#
+# Extends the generic core rules with IRyCIS-specific requirements:
+# SNOMED CT / MeSH terminology and patient-data sensitivity annotation.
+#
+# Copy to your .github repository at:
+#   .github/policies/fair-policy.yml
+
+rules:
+  - name: Creator ORCID present
+    severity: error
+
+  # 'Version string present' is not selected: the standard (v1.3) defines
+  # no dataset.version, so a plan can carry one only as an extension.
+  # Version reaches the record from the release tag in the deposit adapter.
+
+  - name: License present
+    severity: warning             # blocking is delegated to "open access has license"
+
+  - name: Open access has license
+    severity: error
+
+  - name: At least one subject keyword
+    severity: error
+
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 200              # biomedical datasets require richer descriptions
+
+  - name: Access rights stated
+    severity: error
+
+# Biomedical domain extensions.
+extra_rules:
+  - module: biomedical_rules.py   # path relative to repository root
+    class: SnomedCtKeyword
+    severity: error
+
+  - module: biomedical_rules.py
+    class: PatientDataStatement
+    severity: error
+
+targets:
+  - zenodo
+  - dataverse
+
+version: "1.0"

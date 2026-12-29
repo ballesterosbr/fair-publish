@@ -1,0 +1,208 @@
+{
+  "dmp": {
+    "title": "Metabolic risk in primary care: cohort, imaging and analysis code",
+    "description": "Data management plan for a three-year project producing several related datasets: a longitudinal biomarker cohort, a restricted imaging subset, and a derived analysis package. Written as a deliberately realistic multi-dataset plan: one DMP, several datasets, mixed access conditions and mixed metadata quality.",
+    "created": "2025-01-15",
+    "modified": "2026-08-08",
+    "language": "eng",
+    "ethical_issues_exist": "yes",
+    "ethical_issues_description": "Imaging subset derives from patient records; released under controlled access following institutional review.",
+    "dmp_id": {
+      "identifier": "https://doi.org/10.5281/zenodo.99999",
+      "type": "doi"
+    },
+    "contact": {
+      "name": "Carberry, Josiah",
+      "mbox": "josiah.carberry@example.org",
+      "contact_id": {
+        "identifier": "https://orcid.org/0000-0002-1825-0097",
+        "type": "orcid"
+      }
+    },
+    "contributor": [
+      {
+        "name": "Sicilia, Miguel-Angel",
+        "role": [
+          "ProjectLeader"
+        ],
+        "contributor_id": {
+          "identifier": "https://orcid.org/0000-0003-3067-4180",
+          "type": "orcid"
+        }
+      }
+    ],
+    "project": [
+      {
+        "title": "Metabolic risk stratification in primary care",
+        "description": "Three-year study linking metabolic biomarkers to cardiovascular outcomes.",
+        "start": "2025-01-01",
+        "end": "2027-12-31",
+        "funding": [
+          {
+            "funder_id": {
+              "identifier": "https://doi.org/10.13039/501100011033",
+              "type": "fundref"
+            },
+            "grant_id": {
+              "identifier": "PID2025-123456NB-I00",
+              "type": "other"
+            },
+            "funding_status": "granted"
+          }
+        ]
+      }
+    ],
+    "dataset": [
+      {
+        "title": "Metabolic biomarker dataset — cohort waves 1–5",
+        "description": "Anonymised longitudinal measurements of 12 metabolic biomarkers (glucose, insulin, HbA1c, cholesterol fractions, triglycerides, CRP, BMI, blood pressure) collected at annual intervals for 400 adult participants recruited from primary care in Spain. All values are normalised and participant IDs are pseudonymised.",
+        "creator": [
+          {
+            "name": "Carberry, Josiah",
+            "mbox": "josiah.carberry@example.org",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0002-1825-0097",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Brown University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/05gq02987",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "metabolic biomarkers",
+          "longitudinal cohort",
+          "anonymised",
+          "MESH:D008659",
+          "SNOMED:75934005"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "dataset_id": {
+          "identifier": "metabolic-biomarker-cohort-wave1-5",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "CSV release",
+            "format": [
+              "text/csv"
+            ],
+            "byte_size": 4194304,
+            "data_access": "open",
+            "access_url": "https://data.irycis.org/datasets/metabolic-biomarker-cohort-wave1-5",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2025-06-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Abdominal MRI subset — controlled access",
+        "description": "De-identified abdominal MRI volumes for a 60-participant subset of the cohort, released under controlled access after institutional review. Access requires a data use agreement; no licence is declared because the data are not openly redistributable.",
+        "creator": [
+          {
+            "name": "Carberry, Josiah",
+            "mbox": "josiah.carberry@example.org",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0002-1825-0097",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Brown University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/05gq02987",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "magnetic resonance imaging",
+          "controlled access",
+          "MESH:D008279"
+        ],
+        "personal_data": "yes",
+        "sensitive_data": "yes",
+        "dataset_id": {
+          "identifier": "abdominal-mri-subset-controlled",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "DICOM archive",
+            "format": [
+              "application/dicom"
+            ],
+            "byte_size": 53687091200,
+            "data_access": "restricted",
+            "access_url": "https://data.irycis.org/datasets/abdominal-mri-subset-controlled",
+            "license": [
+              {
+                "license_ref": "https://data.irycis.org/dua/controlled-access",
+                "start_date": "2026-01-01"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis code",
+        "description": "Scripts used in the analysis.",
+        "creator": [
+          {
+            "name": "Sicilia, Miguel-Angel",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0003-3067-4180",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Universidad de Alcalá",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/04pmn0e78",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "dataset_id": {
+          "identifier": "metabolic-analysis-code",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "Analysis package",
+            "format": [
+              "application/vnd.ms-excel"
+            ],
+            "byte_size": 1048576,
+            "data_access": "open",
+            "access_url": "https://data.irycis.org/datasets/metabolic-analysis-code",
+            "license": [
+              {
+                "license_ref": "https://example.org/custom-terms",
+                "start_date": "2026-01-01"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504298",
+  "record": "doi:10.70122/FK2/AFMXF1",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504300",
+  "record": "doi:10.70122/FK2/VZ7IF7",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504304",
+  "record": "doi:10.70122/FK2/NCAUU6",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7311985",
+  "record": "doi:10.70122/FK2/ENPIXF",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7314583",
+  "record": "doi:10.70122/FK2/C5SSZG",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7319849",
+  "record": "doi:10.70122/FK2/ZJWNDQ",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504280",
+  "record": "doi:10.70122/FK2/VDAY5U",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7387244",
+  "record": "doi:10.70122/FK2/INIIAY",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504268",
+  "record": "doi:10.70122/FK2/TSNOO1",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504288",
+  "record": "doi:10.70122/FK2/HRYQIG",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7504292",
+  "record": "doi:10.70122/FK2/YRWKQY",
+  "status": "matches",
+  "differences": []
+ },
+ {
+  "dataset_id": "https://doi.org/10.5281/zenodo.7311858",
+  "record": "doi:10.70122/FK2/CQYYYE",
+  "status": "matches",
+  "differences": []
+ }
+]

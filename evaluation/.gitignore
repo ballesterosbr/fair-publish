@@ -1,0 +1,13 @@
+# The two corpora of Table 5 are third-party documents, under their depositors'
+# licenses, and the plans among them name people, so they are not distributed.
+# fetch_corpus.py downloads them from Zenodo by identifier
+# (data/corpus_records.tsv) and checks each file against data/SHA256SUMS.
+data/madmps/
+data/rocrates/
+
+# The repository's root ignores *_state.json, as a project that uses the tool
+# should. The state files of the test deposits are evidence, kept on purpose.
+!probes/**/*_state.json
+
+__pycache__/
+.pytest_cache/

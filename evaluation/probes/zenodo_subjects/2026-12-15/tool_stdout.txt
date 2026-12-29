@@ -1,0 +1,14 @@
+DMP: fair-publish probe A4: subjects and related identifiers through the Zenodo legacy deposit API
+Datasets: 1  Errors: 0  Warnings: 0
+
+  Dataset: fair-publish probe A4 (sandbox draft, to be deleted) [https://example.org/fair-publish/a4-probe/dataset]
+    ✓ [F1] Dataset identifier present
+    ✓ [F2] Title length
+    ✓ [F2, R1] Description length
+    ✓ [R1.1] License present
+    ✓ [A1] Access rights stated
+
+PASSED
+
+Published 1 dataset(s) to zenodo.
+  [new] https://example.org/fair-publish/a4-probe/dataset → 661250 policy=1.0

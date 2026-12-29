@@ -1,0 +1,54 @@
+# I3 — Biomedical, bound to terminology.
+#
+# A clinical research institute. It keeps eight of I2's twelve rules, leaving
+# out the grant, the version, the ORCID format check and the SPDX license check,
+# and adds the two things that make a biomedical dataset usable by someone who
+# did not produce it: a keyword drawn from a clinical terminology, and an
+# explicit statement of whether the data concern people and, where they do, of
+# the framework that governs them.
+#
+# Anchored in: the terminology and governance obligations an institute inherits
+# from operating under GDPR and an ethics committee, expressed as the two rules
+# in biomedical_rules.py.
+#
+# Admission is per-dataset rather than atomic, which is a policy choice and not
+# a detail. A clinical institute releases what clears review and holds back what
+# does not; blocking an entire release because one dataset lacks a coded term
+# would make the check something projects route around.
+
+version: "1.0"
+admission: per-dataset
+
+organization:
+  affiliation: "Example Biomedical Research Institute"
+
+rules:
+  - name: Creator ORCID present
+    severity: error
+  - name: Title length
+    severity: error
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 200            # biomedical datasets need richer description
+  - name: At least one subject keyword
+    severity: error
+  - name: License present
+    severity: warning           # blocking is delegated to the next rule
+  - name: Open access has license
+    severity: error
+  - name: Access rights stated
+    severity: error
+  - name: Distribution present
+    severity: error
+
+extra_rules:
+  - module: biomedical_rules.py
+    class: SnomedCtKeyword
+    severity: error
+  - module: biomedical_rules.py
+    class: PatientDataStatement
+    severity: error
+
+targets:
+  - zenodo

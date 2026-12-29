@@ -1,0 +1,89 @@
+{
+  "dmp": {
+    "title": "Longitudinal cohort study of metabolic biomarkers",
+    "description": "Anonymised measurements of 12 metabolic markers across 400 participants over 5 years.",
+    "created": "2025-01-15",
+    "modified": "2025-06-01",
+    "ethical_issues_exist": "no",
+    "language": "eng",
+    "dmp_id": {
+      "identifier": "https://doi.org/10.5281/zenodo.99999",
+      "type": "doi"
+    },
+    "contact": {
+      "name": "Carberry, Josiah",
+      "mbox": "josiah.carberry@example.org",
+      "contact_id": {
+        "identifier": "https://orcid.org/0000-0002-1825-0097",
+        "type": "orcid"
+      }
+    },
+    "contributor": [
+      {
+        "name": "Sicilia, Miguel-Angel",
+        "role": [
+          "ProjectLeader"
+        ],
+        "contributor_id": {
+          "identifier": "https://orcid.org/0000-0003-3067-4180",
+          "type": "orcid"
+        }
+      }
+    ],
+    "dataset": [
+      {
+        "title": "Metabolic biomarker dataset — cohort wave 1–5",
+        "description": "Anonymised longitudinal measurements of 12 metabolic biomarkers (glucose, insulin, HbA1c, cholesterol fractions, triglycerides, CRP, BMI, blood pressure) collected at annual intervals for 400 adult participants recruited from primary care in Spain. All values are normalised and participant IDs are pseudonymised.",
+        "creator": [
+          {
+            "name": "Carberry, Josiah",
+            "mbox": "josiah.carberry@example.org",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0002-1825-0097",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Brown University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/05gq02987",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "metabolic biomarkers",
+          "longitudinal cohort",
+          "anonymised",
+          "open data",
+          "MESH:D008659",
+          "SNOMED:75934005"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "dataset_id": {
+          "identifier": "metabolic-biomarker-cohort-wave1-5",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "CSV release",
+            "format": [
+              "text/csv"
+            ],
+            "data_access": "open",
+            "access_url": "https://data.irycis.org/datasets/metabolic-biomarker-cohort-wave1-5",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2025-06-01"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

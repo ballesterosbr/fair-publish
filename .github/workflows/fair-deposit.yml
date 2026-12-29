@@ -1,0 +1,294 @@
+# Reusable FAIR metadata deposit workflow.
+#
+# Triggered by a GitHub release event.  Pre-release validation is handled
+# by fair-validate.yml (runs on push/PR); this workflow trusts that gate
+# and goes straight to deployment.
+#
+# Every record it creates is a draft. None is public until it is published,
+# which fair-publish.yml, run by hand for the release, does only for a draft
+# that still says what was deposited.
+#
+# After a deposit it:
+#   - Saves the state files (zenodo_state.json, …) on a branch that holds
+#     nothing else, fair-publish-state unless state_branch says otherwise.
+#     They say which record each dataset already has, so that the next release
+#     updates that record instead of creating another. They cannot be committed
+#     beside the plan: a release checks out a tag, which is not a branch, and
+#     the default branch is protected (README, step 3). They are saved after a
+#     deposit that failed part-way too, since the records made before the
+#     failure exist.
+#   - Creates an annotated git tag that marks the release as deposited:
+#       deposited/<release-tag>          e.g. deposited/v1.2.0
+#     This makes the deposit history visible in the git log and queryable
+#     via the GitHub API without asking the repositories.
+#
+# Institutions host this file in their org-level .github repository.
+# Project repositories call it on release:
+#
+#   on:
+#     release:
+#       types: [published]
+#   jobs:
+#     deposit:
+#       uses: MY-ORG/.github/.github/workflows/fair-deposit.yml@v1
+#       with:
+#         dmp_path: dmp.json
+#       secrets:
+#         zenodo_token: ${{ secrets.ZENODO_TOKEN }}
+
+on:
+  workflow_call:
+    inputs:
+      dmp_path:
+        description: "Path to the maDMP JSON file."
+        required: true
+        type: string
+      policy_path:
+        description: "Institution policy YAML."
+        required: false
+        type: string
+        default: ".github/policies/fair-policy.yml"
+      state_path:
+        description: "Zenodo state file (created automatically on first run)."
+        required: false
+        type: string
+        default: "zenodo_state.json"
+      state_branch:
+        description: >
+          Branch that keeps the state files, and nothing else. The first deposit
+          creates it. It must stay unprotected, because this workflow pushes to
+          it.
+        required: false
+        type: string
+        default: "fair-publish-state"
+      sandbox:
+        description: "Use Zenodo sandbox instead of production."
+        required: false
+        type: boolean
+        default: false
+      fair_publish_version:
+        description: "Version of fair-publish to install, e.g. 0.1.0. Left unset, the latest."
+        required: false
+        type: string
+        default: ""
+      package_index:
+        description: >
+          Alternative index to install from, e.g. https://test.pypi.org/simple/.
+          Left unset, PyPI is used. When set, PyPI is still consulted for
+          dependencies, which TestPyPI does not carry.
+        required: false
+        type: string
+        default: ""
+      notify_email:
+        description: "Send a completion email (requires the smtp_* secrets)."
+        required: false
+        type: boolean
+        default: false
+    secrets:
+      zenodo_token:
+        description: "Zenodo personal access token (stored as org secret)."
+        required: true
+      dataverse_token:
+        description: "Dataverse API token (only if 'dataverse' is a policy target)."
+        required: false
+      dataverse_url:
+        description: "Dataverse server base URL (only if 'dataverse' is a target)."
+        required: false
+      smtp_server:
+        required: false
+      smtp_port:
+        required: false
+      smtp_username:
+        required: false
+      smtp_password:
+        required: false
+      notify_to:
+        description: "Recipient address for the completion email."
+        required: false
+    outputs:
+      draft_records:
+        description: "JSON object mapping each target to its dataset_id → draft record entries."
+        value: ${{ jobs.deposit.outputs.draft_records }}
+      status_tag:
+        description: "Git tag created to mark that the release was deposited as drafts."
+        value: ${{ jobs.deposit.outputs.status_tag }}
+
+jobs:
+  deposit:
+    name: Deposit datasets as drafts
+    runs-on: ubuntu-latest
+    # One deposit or publication at a time in a repository: of two runs saving
+    # the state branch together, the second would be rejected.
+    concurrency:
+      group: fair-publish-${{ github.repository }}
+      cancel-in-progress: false
+    outputs:
+      draft_records: ${{ steps.deposit.outputs.draft_records }}
+      status_tag: ${{ steps.tag.outputs.status_tag }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0          # needed to push tags
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install fair-publish
+        run: |
+          VER="${{ inputs.fair_publish_version }}"
+          IDX="${{ inputs.package_index }}"
+          # TestPyPI does not carry this package's dependencies, so resolving
+          # only against it fails on madmpy and click. Both indexes are needed.
+          EXTRA=""
+          [ -n "$IDX" ] && EXTRA="--index-url $IDX --extra-index-url https://pypi.org/simple/"
+          # One requirement: fair-publish, pinned when a version is given.
+          pip install $EXTRA "fair-publish${VER:+==$VER}"
+
+      # ── State files ──────────────────────────────────────────────────────
+      # Before the first deposit there is no branch and nothing to fetch; a
+      # state file the release itself carries, from before the branch existed,
+      # is then used as it is.
+      - name: Fetch the state files
+        run: |
+          BRANCH="${{ inputs.state_branch }}"
+          FOUND=0
+          git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null || FOUND=$?
+          if [ "$FOUND" = 0 ]; then
+            git fetch --quiet origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+            # Every file of the branch, at its own path: it holds only state.
+            git checkout "origin/$BRANCH" -- .
+          elif [ "$FOUND" != 2 ]; then
+            # Not "no such branch" but a failed request. Depositing without the
+            # state would create a second record of every dataset.
+            echo "Could not ask origin for branch $BRANCH." >&2
+            exit 1
+          fi
+
+      - name: Deposit datasets as drafts
+        id: deposit
+        env:
+          ZENODO_TOKEN: ${{ secrets.zenodo_token }}
+          DATAVERSE_TOKEN: ${{ secrets.dataverse_token }}
+          DATAVERSE_URL: ${{ secrets.dataverse_url }}
+        run: |
+          POLICY=""
+          [ -f "${{ inputs.policy_path }}" ] && POLICY="--policy ${{ inputs.policy_path }}"
+          SANDBOX=""
+          [ "${{ inputs.sandbox }}" = "true" ] && SANDBOX="--sandbox"
+
+          OUTPUT=$(fair-publish deposit "${{ inputs.dmp_path }}" \
+            $POLICY $SANDBOX \
+            --state "${{ inputs.state_path }}" \
+            --release-tag "${{ github.ref_name }}" \
+            --format json)
+
+          echo "$OUTPUT"
+          # The records are per target, under "targets".
+          DRAFTS=$(echo "$OUTPUT" | python3 -c \
+            'import json,sys; r=json.load(sys.stdin); print(json.dumps({t: v.get("drafts", {}) for t, v in r.get("targets", {}).items()}))')
+          echo "draft_records=$DRAFTS" >> "$GITHUB_OUTPUT"
+
+      # Also after a deposit that failed part-way, whose state file lists the
+      # records made before the failure; never when no deposit was attempted.
+      - name: Save the state files
+        if: ${{ !cancelled() && (steps.deposit.outcome == 'success' || steps.deposit.outcome == 'failure') }}
+        run: |
+          BRANCH="${{ inputs.state_branch }}"
+          DIR="$(dirname "${{ inputs.dmp_path }}")"
+          STATE="$RUNNER_TEMP/state"
+          if git rev-parse --verify --quiet "refs/remotes/origin/$BRANCH" > /dev/null; then
+            git worktree add --quiet --detach "$STATE" "origin/$BRANCH"
+          else
+            git worktree add --quiet --orphan -b "$BRANCH" "$STATE"
+          fi
+          # The files fair-publish wrote beside the plan, kept at the same paths.
+          for f in "$DIR"/*_state.json "$DIR/$(basename "${{ inputs.state_path }}")"; do
+            [ -f "$f" ] || continue
+            mkdir -p "$STATE/$(dirname "$f")"
+            cp "$f" "$STATE/$f"
+          done
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git -C "$STATE" add -A
+          git -C "$STATE" diff --cached --quiet || \
+            git -C "$STATE" commit --quiet -m "State after depositing ${{ github.ref_name }}"
+          if git -C "$STATE" rev-parse --verify --quiet HEAD > /dev/null; then
+            git push --quiet origin "$(git -C "$STATE" rev-parse HEAD):refs/heads/$BRANCH"
+          fi
+
+      # ── Deposit status tag ────────────────────────────────────────────────
+      # Creates a tag  deposited/<release-tag>  so that the deposit history is
+      # visible in the git log and queryable via the GitHub API
+      # (GET /repos/{owner}/{repo}/git/refs/tags/deposited/). The records are
+      # drafts: none is public until it is published.
+      # The tag message carries the draft record entries for quick inspection.
+      - name: Create deposit status tag
+        id: tag
+        env:
+          DRAFTS: ${{ steps.deposit.outputs.draft_records }}
+        run: |
+          STATUS_TAG="deposited/${{ github.ref_name }}"
+          echo "status_tag=$STATUS_TAG" >> "$GITHUB_OUTPUT"
+          # Run again for the same release, the job finds the tag already there.
+          if git ls-remote --exit-code --tags origin "refs/tags/$STATUS_TAG" > /dev/null; then
+            exit 0
+          fi
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git tag -a "$STATUS_TAG" -m "Deposited ${{ github.ref_name }} as draft records
+          Records: $DRAFTS"
+          git push --quiet origin "$STATUS_TAG"
+
+      # Python 3.11, set up above, refuses a backslash inside an f-string's
+      # braces, so the table is built without one.
+      - name: Write step summary
+        env:
+          DRAFTS: ${{ steps.deposit.outputs.draft_records }}
+        run: |
+          {
+            echo "## Deposited as draft records"
+            echo "Release: \`${{ github.ref_name }}\`"
+            echo "Status tag: \`${{ steps.tag.outputs.status_tag }}\`"
+            echo "State files: branch \`${{ inputs.state_branch }}\`"
+            echo "None is public yet. Run the publish workflow (fair-publish.yml) for this release to publish each draft that still says what was deposited."
+            echo ""
+          } >> "$GITHUB_STEP_SUMMARY"
+          python3 - >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, os
+          drafts = json.loads(os.environ["DRAFTS"])
+          print("| Target | Dataset ID | Record | Policy Version |")
+          print("|--------|------------|--------|----------------|")
+          for target, entries in drafts.items():
+              for key, entry in entries.items():
+                  record = entry.get("record_id") or entry.get("persistent_id", "-")
+                  print(f"| {target} | {key} | {record} | {entry.get('policy_version', '-')} |")
+          PY
+
+      - name: Notify PI by email
+        if: ${{ success() && inputs.notify_email }}
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: ${{ secrets.smtp_server }}
+          server_port: ${{ secrets.smtp_port }}
+          username: ${{ secrets.smtp_username }}
+          password: ${{ secrets.smtp_password }}
+          to: ${{ secrets.notify_to }}
+          from: FAIR Pipeline <noreply@github.com>
+          subject: "FAIR metadata deposited as drafts: ${{ github.repository }} ${{ github.ref_name }}"
+          body: |
+            Dataset records from ${{ github.repository }} have been deposited as
+            drafts at release ${{ github.ref_name }}. None is public yet. Once
+            the drafts have been looked at, run the publish workflow for this
+            release: it publishes each draft that still says what was deposited,
+            and holds any that has been changed since.
+
+            Status tag: ${{ steps.tag.outputs.status_tag }}
+
+            Review the full deployment log at:
+            ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

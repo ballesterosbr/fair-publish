@@ -1,0 +1,135 @@
+{
+  "targets": {
+    "zenodo": {
+      "drafts": {
+        "https://doi.org/10.5281/zenodo.7504298": {
+          "record_id": "663182",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504300": {
+          "record_id": "663184",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504304": {
+          "record_id": "663186",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311985": {
+          "record_id": "663188",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7314583": {
+          "record_id": "663190",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7319849": {
+          "record_id": "663192",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504280": {
+          "record_id": "663194",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7387244": {
+          "record_id": "663196",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504268": {
+          "record_id": "663198",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504288": {
+          "record_id": "663200",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504292": {
+          "record_id": "663202",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311858": {
+          "record_id": "663204",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "new": {
+        "https://doi.org/10.5281/zenodo.7504298": {
+          "record_id": "663182",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504300": {
+          "record_id": "663184",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504304": {
+          "record_id": "663186",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311985": {
+          "record_id": "663188",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7314583": {
+          "record_id": "663190",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7319849": {
+          "record_id": "663192",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504280": {
+          "record_id": "663194",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7387244": {
+          "record_id": "663196",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504268": {
+          "record_id": "663198",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504288": {
+          "record_id": "663200",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7504292": {
+          "record_id": "663202",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        },
+        "https://doi.org/10.5281/zenodo.7311858": {
+          "record_id": "663204",
+          "policy_version": "1.0",
+          "plan_version": "v1.0.0"
+        }
+      },
+      "updated": {},
+      "injected": [
+        "upload_type 'dataset' does not come from the plan, and no rule checks it: every record gets it, since each is one dataset of the plan and the plan's dataset.type has no counterpart among Zenodo's upload types.",
+        "version 'v1.0.0' does not come from the plan, and no rule checks it: it is the release tag the deposit is made for, and none is sent without one, since the standard defines no version for a dataset."
+      ]
+    }
+  }
+}

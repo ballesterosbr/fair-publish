@@ -1,0 +1,13 @@
+  [grant not sent] 10.13039/100000002::5R01AI133749: Zenodo's award vocabulary does not list it; under this number it lists 5R01AI133749-02, 5R01AI133749-03, 5R01AI133749-04, 5R01AI133749-05. No record of this plan will name it.
+  [draft created] Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data. → id=663182 doi=10.5281/zenodo.663182 policy=1.0
+  [draft created] Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3). → id=663184 doi=10.5281/zenodo.663184 policy=1.0
+  [draft created] Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5). → id=663186 doi=10.5281/zenodo.663186 policy=1.0
+  [draft created] Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data. → id=663188 doi=10.5281/zenodo.663188 policy=1.0
+  [draft created] Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data. → id=663190 doi=10.5281/zenodo.663190 policy=1.0
+  [draft created] Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data. → id=663192 doi=10.5281/zenodo.663192 policy=1.0
+  [draft created] Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data. → id=663194 doi=10.5281/zenodo.663194 policy=1.0
+  [draft created] Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data. → id=663196 doi=10.5281/zenodo.663196 policy=1.0
+  [draft created] Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data. → id=663198 doi=10.5281/zenodo.663198 policy=1.0
+  [draft created] Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data. → id=663200 doi=10.5281/zenodo.663200 policy=1.0
+  [draft created] Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data. → id=663202 doi=10.5281/zenodo.663202 policy=1.0
+  [draft created] No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset → id=663204 doi=10.5281/zenodo.663204 policy=1.0

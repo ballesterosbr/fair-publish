@@ -1,0 +1,89 @@
+## This repository's own CI, as distinct from the three reusable workflows
+## beside it. `fair-validate.yml`, `fair-deposit.yml` and `fair-publish.yml` are
+## the product, meant to be called by an organization's repository; this one
+## tests the product (tests/test_workflows.py runs their steps).
+
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # 3.11 is the floor declared in pyproject; 3.13 is what we develop on.
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python ${{ matrix.python-version }}
+        run: uv python install ${{ matrix.python-version }}
+
+      - name: Install the project and its dev group
+        run: uv sync --all-extras --dev
+
+      # No token is set: the suite never reaches the network.
+      - name: Run the regression suite
+        run: uv run --frozen pytest -q
+
+      - name: Validate the shipped examples against the shipped policies
+        run: |
+          uv run --frozen fair-publish report example/dmp.json \
+            --policy example/policy.yml || true
+          uv run --frozen fair-publish report example/dmp_multi.json \
+            --policy example/policy.yml || true
+        # `|| true` because the examples deliberately include failing datasets:
+        # a non-zero exit is the tool working, not the build breaking.
+
+  lockfile:
+    # A drifted lockfile makes "uv run --frozen" above meaningless.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv lock --check
+
+  # A package that passes its suite from the checkout and cannot validate
+  # anything once installed is the failure the other job cannot see: the schemas
+  # are read at run time, and a build backend drops data files by default.
+  package:
+    name: Build and check the wheel
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Build
+        run: uv build
+      - name: Install the wheel into a clean environment
+        run: |
+          uv venv /tmp/check
+          uv pip install --python /tmp/check/bin/python dist/*.whl
+      - name: Run the CLI from outside the source tree
+        run: |
+          cp -r example /tmp/example
+          cd /tmp/example
+          /tmp/check/bin/fair-publish schema-check dmp.json
+          /tmp/check/bin/fair-publish validate dmp.json --policy policy.yml
+          /tmp/check/bin/fair-publish deposit dmp.json --policy policy.yml --dry-run
+      - name: The shipped schemas must be readable from site-packages
+        run: |
+          /tmp/check/bin/python -c "
+          from fair_publish.policy import policy_schema
+          from fair_publish.rda_standard import schema
+          assert policy_schema()['properties'] and schema()['\$schema']
+          print('both schemas load from the installed package')
+          "

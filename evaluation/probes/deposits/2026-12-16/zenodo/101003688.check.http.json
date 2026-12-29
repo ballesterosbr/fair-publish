@@ -1,0 +1,1835 @@
+[
+ {
+  "time": "2026-12-16T11:18:01+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/funders",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "hits": {
+    "hits": [
+     {
+      "id": "00k4n6c32",
+      "created": "2023-10-03T07:55:37.939488+00:00",
+      "updated": "2024-12-03T12:30:28.116884+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/funders/00k4n6c32"
+      },
+      "revision_id": 6,
+      "title": {
+       "fr": "Commission européenne",
+       "en": "European Commission",
+       "nl": "Europese Commissie",
+       "de": "Europäische Kommission"
+      },
+      "name": "European Commission",
+      "country": "BE",
+      "country_name": "Belgium",
+      "location_name": "Brussels",
+      "identifiers": [
+       {
+        "identifier": "00k4n6c32",
+        "scheme": "ror"
+       },
+       {
+        "identifier": "10.13039/501100000780",
+        "scheme": "doi"
+       },
+       {
+        "identifier": "grid.270680.b",
+        "scheme": "grid"
+       }
+      ],
+      "acronym": "EC",
+      "status": "active",
+      "types": [
+       "government",
+       "funder"
+      ]
+     }
+    ],
+    "total": 1
+   },
+   "sortBy": "bestmatch",
+   "page": 1,
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/funders?page=1&q=identifiers.identifier:%2210.13039/501100000780%22&size=1&sort=bestmatch"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:02+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/awards/00k4n6c32::101003688",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "id": "00k4n6c32::101003688",
+   "created": "2023-10-03T08:14:42.428677+00:00",
+   "updated": "2026-08-03T12:12:10.222411+00:00",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/awards/00k4n6c32::101003688"
+   },
+   "revision_id": 5,
+   "title": {
+    "en": "Epidemic intelligence to minimize 2019-nCoV’s public health, economic and social impact in Europe"
+   },
+   "identifiers": [
+    {
+     "identifier": "https://cordis.europa.eu/projects/101003688",
+     "scheme": "url"
+    }
+   ],
+   "number": "101003688",
+   "funder": {
+    "id": "00k4n6c32",
+    "name": "European Commission"
+   },
+   "acronym": "EpiPose",
+   "program": "H2020-EU.3.1.",
+   "subjects": [
+    {
+     "id": "euroscivoc:8132740",
+     "subject": "Coronaviruses",
+     "scheme": "EuroSciVoc",
+     "props": {
+      "parents": "euroscivoc:21,euroscivoc:33,euroscivoc:121,euroscivoc:44109686"
+     },
+     "identifiers": [
+      {
+       "identifier": "http://data.europa.eu/8mn/euroscivoc/93ce6799-5e30-4f28-ba78-c64eb2518a5a",
+       "scheme": "url"
+      }
+     ]
+    }
+   ],
+   "start_date": "2020-03-13",
+   "end_date": "2023-04-12"
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:03+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663134",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:00.269928+00:00",
+   "modified": "2026-12-16T10:13:01.921158+00:00",
+   "id": 663134,
+   "conceptrecid": "663133",
+   "metadata": {
+    "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663134",
+     "recid": 663134
+    }
+   },
+   "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663134",
+    "html": "https://sandbox.zenodo.org/deposit/663134",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663134/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/d8d0a367-76a8-4c16-a858-22de9b2146db",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663134",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663134",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663134/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663134/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663134/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663134/actions/newversion"
+   },
+   "record_id": 663134,
+   "files": [
+    {
+     "id": "f859282e-7110-4f42-b260-80d6ae2fd972",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663134/files/f859282e-7110-4f42-b260-80d6ae2fd972",
+      "download": "https://sandbox.zenodo.org/api/records/663134/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:04+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663136",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:04.338657+00:00",
+   "modified": "2026-12-16T10:13:05.428408+00:00",
+   "id": 663136,
+   "conceptrecid": "663135",
+   "metadata": {
+    "title": "CoMix data (last round in BE, CH, NL and UK)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663136",
+     "recid": 663136
+    }
+   },
+   "title": "CoMix data (last round in BE, CH, NL and UK)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663136",
+    "html": "https://sandbox.zenodo.org/deposit/663136",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663136/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/09c0d674-8c06-4577-ac67-1e77604bd0fb",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663136",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663136",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663136/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663136/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663136/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663136/actions/newversion"
+   },
+   "record_id": 663136,
+   "files": [
+    {
+     "id": "d08fc466-5b3c-4321-b9e1-7e3256294e96",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663136/files/d08fc466-5b3c-4321-b9e1-7e3256294e96",
+      "download": "https://sandbox.zenodo.org/api/records/663136/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:04+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663138",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:07.636806+00:00",
+   "modified": "2026-12-16T10:13:08.719465+00:00",
+   "id": 663138,
+   "conceptrecid": "663137",
+   "metadata": {
+    "title": "CoMix social contact data (Austria)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663138",
+     "recid": 663138
+    }
+   },
+   "title": "CoMix social contact data (Austria)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663138",
+    "html": "https://sandbox.zenodo.org/deposit/663138",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663138/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/fcec68a5-a963-4f26-bd45-114607850e39",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663138",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663138",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663138/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663138/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663138/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663138/actions/newversion"
+   },
+   "record_id": 663138,
+   "files": [
+    {
+     "id": "e8a5b005-ed5b-4c39-a424-2f38b1408e7f",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663138/files/e8a5b005-ed5b-4c39-a424-2f38b1408e7f",
+      "download": "https://sandbox.zenodo.org/api/records/663138/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:05+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663140",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:11.124536+00:00",
+   "modified": "2026-12-16T10:13:12.268292+00:00",
+   "id": 663140,
+   "conceptrecid": "663139",
+   "metadata": {
+    "title": "CoMix social contact data (Belgium )",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663140",
+     "recid": 663140
+    }
+   },
+   "title": "CoMix social contact data (Belgium )",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663140",
+    "html": "https://sandbox.zenodo.org/deposit/663140",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663140/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/1b27022c-bc51-47e4-9176-87f82103e2b6",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663140",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663140",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663140/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663140/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663140/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663140/actions/newversion"
+   },
+   "record_id": 663140,
+   "files": [
+    {
+     "id": "3f3ec697-e3c0-4c1d-867e-66c0dd46c1fe",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663140/files/3f3ec697-e3c0-4c1d-867e-66c0dd46c1fe",
+      "download": "https://sandbox.zenodo.org/api/records/663140/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:06+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663142",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:14.387087+00:00",
+   "modified": "2026-12-16T10:13:15.511243+00:00",
+   "id": 663142,
+   "conceptrecid": "663141",
+   "metadata": {
+    "title": "CoMix social contact data (Denmark)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663142",
+     "recid": 663142
+    }
+   },
+   "title": "CoMix social contact data (Denmark)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663142",
+    "html": "https://sandbox.zenodo.org/deposit/663142",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663142/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/74877812-6ccb-4142-9c01-0c3f8a884c10",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663142",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663142",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663142/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663142/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663142/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663142/actions/newversion"
+   },
+   "record_id": 663142,
+   "files": [
+    {
+     "id": "34d7dec3-76b7-4a2d-ac13-73965bbf2289",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663142/files/34d7dec3-76b7-4a2d-ac13-73965bbf2289",
+      "download": "https://sandbox.zenodo.org/api/records/663142/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:07+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663144",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:17.835917+00:00",
+   "modified": "2026-12-16T10:13:18.977126+00:00",
+   "id": 663144,
+   "conceptrecid": "663143",
+   "metadata": {
+    "title": "CoMix social contact data (Estonia)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663144",
+     "recid": 663144
+    }
+   },
+   "title": "CoMix social contact data (Estonia)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663144",
+    "html": "https://sandbox.zenodo.org/deposit/663144",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663144/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ca1d9fd4-c487-4efa-b91a-9d2989318cc2",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663144",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663144",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663144/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663144/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663144/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663144/actions/newversion"
+   },
+   "record_id": 663144,
+   "files": [
+    {
+     "id": "491a123b-d0c4-4221-892f-99f00c0ef1b2",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663144/files/491a123b-d0c4-4221-892f-99f00c0ef1b2",
+      "download": "https://sandbox.zenodo.org/api/records/663144/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:08+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663146",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:21.027101+00:00",
+   "modified": "2026-12-16T10:13:22.227281+00:00",
+   "id": 663146,
+   "conceptrecid": "663145",
+   "metadata": {
+    "title": "CoMix social contact data (Finland)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663146",
+     "recid": 663146
+    }
+   },
+   "title": "CoMix social contact data (Finland)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663146",
+    "html": "https://sandbox.zenodo.org/deposit/663146",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663146/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/648f0910-af6a-49f4-8dc0-f2c212d7bba7",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663146",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663146",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663146/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663146/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663146/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663146/actions/newversion"
+   },
+   "record_id": 663146,
+   "files": [
+    {
+     "id": "26c3f3f3-5b1d-4ad8-8fa8-494bd43ce42c",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663146/files/26c3f3f3-5b1d-4ad8-8fa8-494bd43ce42c",
+      "download": "https://sandbox.zenodo.org/api/records/663146/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:09+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663148",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:24.341788+00:00",
+   "modified": "2026-12-16T10:13:25.519767+00:00",
+   "id": 663148,
+   "conceptrecid": "663147",
+   "metadata": {
+    "title": "CoMix social contact data (France)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663148",
+     "recid": 663148
+    }
+   },
+   "title": "CoMix social contact data (France)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663148",
+    "html": "https://sandbox.zenodo.org/deposit/663148",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663148/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/5111bf0e-5a24-4967-8ce5-aad91ad4270d",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663148",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663148",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663148/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663148/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663148/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663148/actions/newversion"
+   },
+   "record_id": 663148,
+   "files": [
+    {
+     "id": "9f1d3cd2-1157-4340-bf28-edcd12d48418",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663148/files/9f1d3cd2-1157-4340-bf28-edcd12d48418",
+      "download": "https://sandbox.zenodo.org/api/records/663148/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:10+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663150",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:27.922392+00:00",
+   "modified": "2026-12-16T10:13:29.030932+00:00",
+   "id": 663150,
+   "conceptrecid": "663149",
+   "metadata": {
+    "title": "CoMix social contact data (Greece)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663150",
+     "recid": 663150
+    }
+   },
+   "title": "CoMix social contact data (Greece)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663150",
+    "html": "https://sandbox.zenodo.org/deposit/663150",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663150/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/87e6588d-7512-429f-8b87-b8f729a54652",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663150",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663150",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663150/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663150/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663150/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663150/actions/newversion"
+   },
+   "record_id": 663150,
+   "files": [
+    {
+     "id": "952952dd-0d95-4c72-9b9f-575903aa8065",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663150/files/952952dd-0d95-4c72-9b9f-575903aa8065",
+      "download": "https://sandbox.zenodo.org/api/records/663150/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:11+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663152",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:31.205408+00:00",
+   "modified": "2026-12-16T10:13:32.311847+00:00",
+   "id": 663152,
+   "conceptrecid": "663151",
+   "metadata": {
+    "title": "CoMix social contact data (Hungary)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663152",
+     "recid": 663152
+    }
+   },
+   "title": "CoMix social contact data (Hungary)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663152",
+    "html": "https://sandbox.zenodo.org/deposit/663152",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663152/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/61de636e-b418-4f20-ace8-27bf746f4f68",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663152",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663152",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663152/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663152/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663152/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663152/actions/newversion"
+   },
+   "record_id": 663152,
+   "files": [
+    {
+     "id": "ffe09222-e325-464b-9544-42bf9257caab",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663152/files/ffe09222-e325-464b-9544-42bf9257caab",
+      "download": "https://sandbox.zenodo.org/api/records/663152/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:12+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663156",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:34.534532+00:00",
+   "modified": "2026-12-16T10:13:35.651129+00:00",
+   "id": 663156,
+   "conceptrecid": "663155",
+   "metadata": {
+    "title": "CoMix social contact data (Italy)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663156",
+     "recid": 663156
+    }
+   },
+   "title": "CoMix social contact data (Italy)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663156",
+    "html": "https://sandbox.zenodo.org/deposit/663156",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663156/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/09093e83-79b8-4020-8a99-af5d1b70d695",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663156",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663156",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663156/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663156/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663156/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663156/actions/newversion"
+   },
+   "record_id": 663156,
+   "files": [
+    {
+     "id": "4d25b273-cc44-4b86-afd0-e9b05d9682e6",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663156/files/4d25b273-cc44-4b86-afd0-e9b05d9682e6",
+      "download": "https://sandbox.zenodo.org/api/records/663156/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:13+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663158",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:38.107018+00:00",
+   "modified": "2026-12-16T10:13:39.344497+00:00",
+   "id": 663158,
+   "conceptrecid": "663157",
+   "metadata": {
+    "title": "CoMix social contact data (Lithuania)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663158",
+     "recid": 663158
+    }
+   },
+   "title": "CoMix social contact data (Lithuania)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663158",
+    "html": "https://sandbox.zenodo.org/deposit/663158",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663158/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/1c893283-dd5f-4a3b-886c-c2f1334f7261",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663158",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663158",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663158/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663158/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663158/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663158/actions/newversion"
+   },
+   "record_id": 663158,
+   "files": [
+    {
+     "id": "7509765e-0cac-41bd-9c53-17b692ad3d5b",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663158/files/7509765e-0cac-41bd-9c53-17b692ad3d5b",
+      "download": "https://sandbox.zenodo.org/api/records/663158/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:14+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663160",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:41.705446+00:00",
+   "modified": "2026-12-16T10:13:42.730377+00:00",
+   "id": 663160,
+   "conceptrecid": "663159",
+   "metadata": {
+    "title": "CoMix social contact data (Netherlands)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663160",
+     "recid": 663160
+    }
+   },
+   "title": "CoMix social contact data (Netherlands)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663160",
+    "html": "https://sandbox.zenodo.org/deposit/663160",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663160/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/95c49ee4-aaa5-4d08-8bf6-e1da9a2a1dab",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663160",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663160",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663160/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663160/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663160/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663160/actions/newversion"
+   },
+   "record_id": 663160,
+   "files": [
+    {
+     "id": "e32872ee-f254-468b-8ef6-8fb8f940db11",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663160/files/e32872ee-f254-468b-8ef6-8fb8f940db11",
+      "download": "https://sandbox.zenodo.org/api/records/663160/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:15+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663162",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:44.827621+00:00",
+   "modified": "2026-12-16T10:13:45.944614+00:00",
+   "id": 663162,
+   "conceptrecid": "663161",
+   "metadata": {
+    "title": "CoMix social contact data (Poland)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663162",
+     "recid": 663162
+    }
+   },
+   "title": "CoMix social contact data (Poland)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663162",
+    "html": "https://sandbox.zenodo.org/deposit/663162",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663162/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ea2eb58f-ca61-4e37-95dc-ea244b22d891",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663162",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663162",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663162/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663162/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663162/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663162/actions/newversion"
+   },
+   "record_id": 663162,
+   "files": [
+    {
+     "id": "a62e9c9f-8289-4da4-a14d-873a186a5d8a",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663162/files/a62e9c9f-8289-4da4-a14d-873a186a5d8a",
+      "download": "https://sandbox.zenodo.org/api/records/663162/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:15+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663164",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:48.375960+00:00",
+   "modified": "2026-12-16T10:13:49.532559+00:00",
+   "id": 663164,
+   "conceptrecid": "663163",
+   "metadata": {
+    "title": "CoMix social contact data (Portugal)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663164",
+     "recid": 663164
+    }
+   },
+   "title": "CoMix social contact data (Portugal)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663164",
+    "html": "https://sandbox.zenodo.org/deposit/663164",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663164/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/6c5464b7-ec45-4021-bf18-805a1037a05f",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663164",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663164",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663164/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663164/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663164/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663164/actions/newversion"
+   },
+   "record_id": 663164,
+   "files": [
+    {
+     "id": "62d2c00b-d615-421e-9a65-640e6936d359",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663164/files/62d2c00b-d615-421e-9a65-640e6936d359",
+      "download": "https://sandbox.zenodo.org/api/records/663164/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:16+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663166",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:51.944739+00:00",
+   "modified": "2026-12-16T10:13:53.027164+00:00",
+   "id": 663166,
+   "conceptrecid": "663165",
+   "metadata": {
+    "title": "CoMix social contact data (Slovakia)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663166",
+     "recid": 663166
+    }
+   },
+   "title": "CoMix social contact data (Slovakia)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663166",
+    "html": "https://sandbox.zenodo.org/deposit/663166",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663166/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/00ef0469-ea10-4ad6-924f-b3bd3202b258",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663166",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663166",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663166/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663166/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663166/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663166/actions/newversion"
+   },
+   "record_id": 663166,
+   "files": [
+    {
+     "id": "3c617105-ff67-4202-a975-383a38523e66",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663166/files/3c617105-ff67-4202-a975-383a38523e66",
+      "download": "https://sandbox.zenodo.org/api/records/663166/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:17+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663168",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:55.199719+00:00",
+   "modified": "2026-12-16T10:13:56.359616+00:00",
+   "id": 663168,
+   "conceptrecid": "663167",
+   "metadata": {
+    "title": "CoMix social contact data (Slovenia)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663168",
+     "recid": 663168
+    }
+   },
+   "title": "CoMix social contact data (Slovenia)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663168",
+    "html": "https://sandbox.zenodo.org/deposit/663168",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663168/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/5b533ac6-ab0d-4e4f-ac0a-4a8be437e41a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663168",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663168",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663168/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663168/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663168/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663168/actions/newversion"
+   },
+   "record_id": 663168,
+   "files": [
+    {
+     "id": "d7152ecf-4c19-427d-9013-3780999657d1",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663168/files/d7152ecf-4c19-427d-9013-3780999657d1",
+      "download": "https://sandbox.zenodo.org/api/records/663168/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:18+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663170",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:13:58.619712+00:00",
+   "modified": "2026-12-16T10:13:59.863724+00:00",
+   "id": 663170,
+   "conceptrecid": "663169",
+   "metadata": {
+    "title": "CoMix social contact data (Spain)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663170",
+     "recid": 663170
+    }
+   },
+   "title": "CoMix social contact data (Spain)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663170",
+    "html": "https://sandbox.zenodo.org/deposit/663170",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663170/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b74cf7ae-43e4-4db8-8726-d37fdff9f52a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663170",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663170",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663170/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663170/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663170/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663170/actions/newversion"
+   },
+   "record_id": 663170,
+   "files": [
+    {
+     "id": "58ab72f7-b6fa-4721-b15b-15c8f0b8173f",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663170/files/58ab72f7-b6fa-4721-b15b-15c8f0b8173f",
+      "download": "https://sandbox.zenodo.org/api/records/663170/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:19+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663172",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:02.071600+00:00",
+   "modified": "2026-12-16T10:14:03.256935+00:00",
+   "id": 663172,
+   "conceptrecid": "663171",
+   "metadata": {
+    "title": "CoMix social contact data (Switzerland)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663172",
+     "recid": 663172
+    }
+   },
+   "title": "CoMix social contact data (Switzerland)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663172",
+    "html": "https://sandbox.zenodo.org/deposit/663172",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663172/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/263f494d-8e67-4a0e-9f60-ee578c971713",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663172",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663172",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663172/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663172/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663172/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663172/actions/newversion"
+   },
+   "record_id": 663172,
+   "files": [
+    {
+     "id": "2c7a1ee6-7b74-4ab6-be69-5da5a7356eec",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663172/files/2c7a1ee6-7b74-4ab6-be69-5da5a7356eec",
+      "download": "https://sandbox.zenodo.org/api/records/663172/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:20+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663174",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:05.390504+00:00",
+   "modified": "2026-12-16T10:14:06.617801+00:00",
+   "id": 663174,
+   "conceptrecid": "663173",
+   "metadata": {
+    "title": "CoMix social contact data (UK)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663174",
+     "recid": 663174
+    }
+   },
+   "title": "CoMix social contact data (UK)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663174",
+    "html": "https://sandbox.zenodo.org/deposit/663174",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663174/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/95e249c1-33d8-4682-9c3e-32ccd67ba1f6",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663174",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663174",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663174/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663174/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663174/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663174/actions/newversion"
+   },
+   "record_id": 663174,
+   "files": [
+    {
+     "id": "cc0576d6-b0c6-4a3d-a396-84bf7069d04e",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663174/files/cc0576d6-b0c6-4a3d-a396-84bf7069d04e",
+      "download": "https://sandbox.zenodo.org/api/records/663174/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:21+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663176",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:08.726014+00:00",
+   "modified": "2026-12-16T10:14:09.909745+00:00",
+   "id": 663176,
+   "conceptrecid": "663175",
+   "metadata": {
+    "title": "CoMix social contact data for Switzerland (2021-2022)",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663176",
+     "recid": 663176
+    }
+   },
+   "title": "CoMix social contact data for Switzerland (2021-2022)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663176",
+    "html": "https://sandbox.zenodo.org/deposit/663176",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663176/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/4a9c139c-42b0-4348-a20c-0b820b64ceae",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663176",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663176",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663176/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663176/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663176/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663176/actions/newversion"
+   },
+   "record_id": 663176,
+   "files": [
+    {
+     "id": "d31d8879-5988-4ad7-b405-bac091739881",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663176/files/d31d8879-5988-4ad7-b405-bac091739881",
+      "download": "https://sandbox.zenodo.org/api/records/663176/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:22+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663178",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:12.405962+00:00",
+   "modified": "2026-12-16T10:14:13.499941+00:00",
+   "id": 663178,
+   "conceptrecid": "663177",
+   "metadata": {
+    "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663178",
+     "recid": 663178
+    }
+   },
+   "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663178",
+    "html": "https://sandbox.zenodo.org/deposit/663178",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663178/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ad67c1af-a6fe-4814-be10-74c81c596ee8",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663178",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663178",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663178/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663178/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663178/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663178/actions/newversion"
+   },
+   "record_id": 663178,
+   "files": [
+    {
+     "id": "ac569729-d768-4f29-b5ea-2decd038e2db",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663178/files/ac569729-d768-4f29-b5ea-2decd038e2db",
+      "download": "https://sandbox.zenodo.org/api/records/663178/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:18:23+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663180",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "created": "2026-12-16T10:14:16.090472+00:00",
+   "modified": "2026-12-16T10:14:17.276834+00:00",
+   "id": 663180,
+   "conceptrecid": "663179",
+   "metadata": {
+    "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+    "publication_date": "2026-12-16",
+    "description": "Social contact and behavioural survey data collected across the EpiPose consortium to parameterise transmission models for SARS-CoV-2 in Europe. This dataset is part of the release deposited under EpiPose (European Commission 101003688).",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Hens, Niel",
+      "affiliation": "Hasselt University",
+      "orcid": "0000-0003-1881-0637"
+     }
+    ],
+    "keywords": [
+     "social contact data",
+     "COVID-19",
+     "contact matrix",
+     "epidemic modelling",
+     "behavioural survey"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100000780::101003688"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663180",
+     "recid": 663180
+    }
+   },
+   "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663180",
+    "html": "https://sandbox.zenodo.org/deposit/663180",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663180/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/6534a091-b865-4c00-b114-f6eddca3e963",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663180",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663180",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663180/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663180/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663180/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663180/actions/newversion"
+   },
+   "record_id": 663180,
+   "files": [
+    {
+     "id": "e3aa53d8-cde5-4434-a3d2-56731e863be0",
+     "filename": "README.txt",
+     "filesize": 128,
+     "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+     "links": {
+      "self": "https://sandbox.zenodo.org/api/deposit/depositions/663180/files/e3aa53d8-cde5-4434-a3d2-56731e863be0",
+      "download": "https://sandbox.zenodo.org/api/records/663180/draft/files/README.txt/content"
+     }
+    }
+   ],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ }
+]

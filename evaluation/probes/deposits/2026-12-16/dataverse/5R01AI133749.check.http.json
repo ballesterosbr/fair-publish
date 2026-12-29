@@ -1,0 +1,2380 @@
+[
+ {
+  "time": "2026-12-16T11:48:03+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/licenses",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": [
+    {
+     "id": 1,
+     "name": "CC0 1.0",
+     "shortDescription": "Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+     "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+     "iconUrl": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+     "active": true,
+     "isDefault": true,
+     "sortOrder": 0,
+     "rightsIdentifier": "CC0-1.0",
+     "rightsIdentifierScheme": "SPDX",
+     "schemeUri": "https://spdx.org/licenses/",
+     "languageCode": "en"
+    },
+    {
+     "id": 13,
+     "name": "CC BY 4.0",
+     "shortDescription": "Creative Commons Attribution 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 1
+    },
+    {
+     "id": 11,
+     "name": "CC BY-NC 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 2
+    },
+    {
+     "id": 14,
+     "name": "CC BY-NC-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 3
+    },
+    {
+     "id": 18,
+     "name": "CC BY-NC-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 4
+    },
+    {
+     "id": 12,
+     "name": "CC BY-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 5
+    },
+    {
+     "id": 9,
+     "name": "CC BY-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 6
+    },
+    {
+     "id": 15,
+     "name": "PDDL-1.0",
+     "shortDescription": "Open Data Commons Public Domain Dedication and License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/pddl",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 7
+    },
+    {
+     "id": 17,
+     "name": "ODC-By 1.0",
+     "shortDescription": "Open Data Commons Attribution License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/by/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 8
+    },
+    {
+     "id": 16,
+     "name": "ODbL 1.0",
+     "shortDescription": "Open Data Commons Open Database License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/odbl/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 9
+    },
+    {
+     "id": 10,
+     "name": "OGL UK 3.0",
+     "shortDescription": "Open Government License v3.0.",
+     "uri": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 10
+    }
+   ]
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:04+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366537,
+    "datasetId": 2755361,
+    "datasetPersistentId": "doi:10.70122/FK2/AFMXF1",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/AFMXF1",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:20Z",
+    "createTime": "2026-12-16T10:46:20Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:05+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366538,
+    "datasetId": 2755362,
+    "datasetPersistentId": "doi:10.70122/FK2/VZ7IF7",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/VZ7IF7",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:22Z",
+    "createTime": "2026-12-16T10:46:22Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3)."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:06+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366539,
+    "datasetId": 2755363,
+    "datasetPersistentId": "doi:10.70122/FK2/NCAUU6",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/NCAUU6",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:23Z",
+    "createTime": "2026-12-16T10:46:23Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5)."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:08+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366540,
+    "datasetId": 2755364,
+    "datasetPersistentId": "doi:10.70122/FK2/ENPIXF",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/ENPIXF",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:25Z",
+    "createTime": "2026-12-16T10:46:25Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:09+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366541,
+    "datasetId": 2755365,
+    "datasetPersistentId": "doi:10.70122/FK2/C5SSZG",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/C5SSZG",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:27Z",
+    "createTime": "2026-12-16T10:46:27Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:10+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366542,
+    "datasetId": 2755366,
+    "datasetPersistentId": "doi:10.70122/FK2/ZJWNDQ",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/ZJWNDQ",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:28Z",
+    "createTime": "2026-12-16T10:46:28Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:11+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366543,
+    "datasetId": 2755367,
+    "datasetPersistentId": "doi:10.70122/FK2/VDAY5U",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/VDAY5U",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:30Z",
+    "createTime": "2026-12-16T10:46:30Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:12+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366544,
+    "datasetId": 2755368,
+    "datasetPersistentId": "doi:10.70122/FK2/INIIAY",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/INIIAY",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:32Z",
+    "createTime": "2026-12-16T10:46:32Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:13+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366545,
+    "datasetId": 2755369,
+    "datasetPersistentId": "doi:10.70122/FK2/TSNOO1",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/TSNOO1",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:34Z",
+    "createTime": "2026-12-16T10:46:34Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:15+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366546,
+    "datasetId": 2755370,
+    "datasetPersistentId": "doi:10.70122/FK2/HRYQIG",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/HRYQIG",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:35Z",
+    "createTime": "2026-12-16T10:46:35Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:16+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366547,
+    "datasetId": 2755371,
+    "datasetPersistentId": "doi:10.70122/FK2/YRWKQY",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/YRWKQY",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:37Z",
+    "createTime": "2026-12-16T10:46:37Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data."
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:48:17+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366548,
+    "datasetId": 2755372,
+    "datasetPersistentId": "doi:10.70122/FK2/CQYYYE",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/CQYYYE",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-16T10:46:38Z",
+    "createTime": "2026-12-16T10:46:38Z",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Texas Biomedical Research Institute"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-0191-0204"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Anderson, Timothy J.C."
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "pi-5r01ai133749@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Laboratory genetic cross data from Schistosoma mansoni, measuring the timing of cercarial shedding from Biomphalaria snail hosts and associated transmission and virulence traits. This dataset is part of the release deposited under National Institutes of Health 5R01AI133749."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Schistosoma mansoni"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "cercarial shedding"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "genetic cross"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "snail host"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "virulence-transmission trade-off"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "grantNumber",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "grantNumberAgency": {
+           "typeName": "grantNumberAgency",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "10.13039/100000002"
+          },
+          "grantNumberValue": {
+           "typeName": "grantNumberValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "5R01AI133749"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ }
+]

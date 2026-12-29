@@ -1,0 +1,22 @@
+  [draft created] PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks → pid=doi:10.70122/FK2/WCKT2U policy=1.0
+  [draft created] PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest → pid=doi:10.70122/FK2/5QOUFT policy=1.0
+  [draft created] PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention. → pid=doi:10.70122/FK2/T6PETZ policy=1.0
+  [draft created] PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US. → pid=doi:10.70122/FK2/T4WQFZ policy=1.0
+  [draft created] PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks → pid=doi:10.70122/FK2/UT9VLW policy=1.0
+  [draft created] PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US. → pid=doi:10.70122/FK2/3ZJUJD policy=1.0
+  [draft created] PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US → pid=doi:10.70122/FK2/GUB7JO policy=1.0
+  [draft created] PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex → pid=doi:10.70122/FK2/XFBF4N policy=1.0
+  [draft created] PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US. → pid=doi:10.70122/FK2/5JQHTK policy=1.0
+  [draft created] PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task → pid=doi:10.70122/FK2/TFOCVL policy=1.0
+  [draft created] PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US. → pid=doi:10.70122/FK2/0MCWPQ policy=1.0
+  [draft created] PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets → pid=doi:10.70122/FK2/USQYPM policy=1.0
+  [draft created] PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds → pid=doi:10.70122/FK2/KORR7N policy=1.0
+  [draft created] PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning → pid=doi:10.70122/FK2/EKHEQK policy=1.0
+  [draft created] PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US → pid=doi:10.70122/FK2/WPRDTF policy=1.0
+  [draft created] PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads) → pid=doi:10.70122/FK2/87SAWF policy=1.0
+  [draft created] PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning → pid=doi:10.70122/FK2/018DNW policy=1.0
+  [draft created] PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes → pid=doi:10.70122/FK2/5WL30Q policy=1.0
+  [draft created] PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs → pid=doi:10.70122/FK2/LJJUTT policy=1.0
+  [draft created] PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US. → pid=doi:10.70122/FK2/ULZIE2 policy=1.0
+  [draft created] PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning → pid=doi:10.70122/FK2/LPTKHF policy=1.0
+  [draft created] PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US. → pid=doi:10.70122/FK2/POZV8M policy=1.0

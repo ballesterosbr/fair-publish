@@ -1,0 +1,3020 @@
+{
+  "101003688": {
+    "funder": "EC (Horizon 2020)",
+    "policies": {
+      "I1_permissive": {
+        "admission": "atomic",
+        "n_rules": 4,
+        "n_unreachable_rules": 0,
+        "n_datasets": 23,
+        "n_individually_passing": 23,
+        "n_passing_if_unreachable_dropped": 23,
+        "n_would_deposit": 23,
+        "release_passes": true,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4677018",
+            "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.11154066",
+            "title": "CoMix data (last round in BE, CH, NL and UK)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362906",
+            "title": "CoMix social contact data (Austria)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10549953",
+            "title": "CoMix social contact data (Belgium )",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362899",
+            "title": "CoMix social contact data (Denmark)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535313",
+            "title": "CoMix social contact data (Estonia)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542664",
+            "title": "CoMix social contact data (Finland)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362893",
+            "title": "CoMix social contact data (France)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362870",
+            "title": "CoMix social contact data (Greece)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535344",
+            "title": "CoMix social contact data (Hungary)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362888",
+            "title": "CoMix social contact data (Italy)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542668",
+            "title": "CoMix social contact data (Lithuania)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7276465",
+            "title": "CoMix social contact data (Netherlands)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362879",
+            "title": "CoMix social contact data (Poland)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362887",
+            "title": "CoMix social contact data (Portugal)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535357",
+            "title": "CoMix social contact data (Slovakia)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362865",
+            "title": "CoMix social contact data (Slovenia)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362898",
+            "title": "CoMix social contact data (Spain)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542657",
+            "title": "CoMix social contact data (Switzerland)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.13684044",
+            "title": "CoMix social contact data (UK)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10147647",
+            "title": "CoMix social contact data for Switzerland (2021-2022)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5772163",
+            "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7351951",
+            "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I2_funder_aligned": {
+        "admission": "atomic",
+        "n_rules": 12,
+        "n_unreachable_rules": 1,
+        "n_datasets": 23,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 23,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4677018",
+            "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.11154066",
+            "title": "CoMix data (last round in BE, CH, NL and UK)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362906",
+            "title": "CoMix social contact data (Austria)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10549953",
+            "title": "CoMix social contact data (Belgium )",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362899",
+            "title": "CoMix social contact data (Denmark)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535313",
+            "title": "CoMix social contact data (Estonia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542664",
+            "title": "CoMix social contact data (Finland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362893",
+            "title": "CoMix social contact data (France)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362870",
+            "title": "CoMix social contact data (Greece)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535344",
+            "title": "CoMix social contact data (Hungary)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362888",
+            "title": "CoMix social contact data (Italy)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542668",
+            "title": "CoMix social contact data (Lithuania)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7276465",
+            "title": "CoMix social contact data (Netherlands)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362879",
+            "title": "CoMix social contact data (Poland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362887",
+            "title": "CoMix social contact data (Portugal)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535357",
+            "title": "CoMix social contact data (Slovakia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362865",
+            "title": "CoMix social contact data (Slovenia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362898",
+            "title": "CoMix social contact data (Spain)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542657",
+            "title": "CoMix social contact data (Switzerland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.13684044",
+            "title": "CoMix social contact data (UK)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10147647",
+            "title": "CoMix social contact data for Switzerland (2021-2022)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5772163",
+            "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7351951",
+            "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I3_biomedical": {
+        "admission": "per-dataset",
+        "n_rules": 10,
+        "n_unreachable_rules": 0,
+        "n_datasets": 23,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4677018",
+            "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.11154066",
+            "title": "CoMix data (last round in BE, CH, NL and UK)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362906",
+            "title": "CoMix social contact data (Austria)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10549953",
+            "title": "CoMix social contact data (Belgium )",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362899",
+            "title": "CoMix social contact data (Denmark)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535313",
+            "title": "CoMix social contact data (Estonia)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542664",
+            "title": "CoMix social contact data (Finland)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362893",
+            "title": "CoMix social contact data (France)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362870",
+            "title": "CoMix social contact data (Greece)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535344",
+            "title": "CoMix social contact data (Hungary)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362888",
+            "title": "CoMix social contact data (Italy)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542668",
+            "title": "CoMix social contact data (Lithuania)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7276465",
+            "title": "CoMix social contact data (Netherlands)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362879",
+            "title": "CoMix social contact data (Poland)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362887",
+            "title": "CoMix social contact data (Portugal)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535357",
+            "title": "CoMix social contact data (Slovakia)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362865",
+            "title": "CoMix social contact data (Slovenia)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362898",
+            "title": "CoMix social contact data (Spain)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542657",
+            "title": "CoMix social contact data (Switzerland)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.13684044",
+            "title": "CoMix social contact data (UK)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10147647",
+            "title": "CoMix social contact data for Switzerland (2021-2022)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5772163",
+            "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7351951",
+            "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      },
+      "I4_maximal": {
+        "admission": "per-dataset",
+        "n_rules": 16,
+        "n_unreachable_rules": 1,
+        "n_datasets": 23,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4677018",
+            "title": "CoMix - Age structured contact matrices for 9 key periods of the COVID-19 epidemic in England",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.11154066",
+            "title": "CoMix data (last round in BE, CH, NL and UK)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362906",
+            "title": "CoMix social contact data (Austria)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10549953",
+            "title": "CoMix social contact data (Belgium )",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362899",
+            "title": "CoMix social contact data (Denmark)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535313",
+            "title": "CoMix social contact data (Estonia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542664",
+            "title": "CoMix social contact data (Finland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362893",
+            "title": "CoMix social contact data (France)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362870",
+            "title": "CoMix social contact data (Greece)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535344",
+            "title": "CoMix social contact data (Hungary)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362888",
+            "title": "CoMix social contact data (Italy)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542668",
+            "title": "CoMix social contact data (Lithuania)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7276465",
+            "title": "CoMix social contact data (Netherlands)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362879",
+            "title": "CoMix social contact data (Poland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362887",
+            "title": "CoMix social contact data (Portugal)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6535357",
+            "title": "CoMix social contact data (Slovakia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362865",
+            "title": "CoMix social contact data (Slovenia)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6362898",
+            "title": "CoMix social contact data (Spain)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6542657",
+            "title": "CoMix social contact data (Switzerland)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.13684044",
+            "title": "CoMix social contact data (UK)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10147647",
+            "title": "CoMix social contact data for Switzerland (2021-2022)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5772163",
+            "title": "Unexposed populations and potential COVID-19 burden in European countries as of 21st November 2021",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7351951",
+            "title": "Weekly CoMix contact matrices for UKHSA COVID-19 dashboard and ONS COVID-19 infection survey age-groups",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  },
+  "320030_149586": {
+    "funder": "SNSF",
+    "policies": {
+      "I1_permissive": {
+        "admission": "atomic",
+        "n_rules": 4,
+        "n_unreachable_rules": 0,
+        "n_datasets": 22,
+        "n_individually_passing": 22,
+        "n_passing_if_unreachable_dropped": 22,
+        "n_would_deposit": 22,
+        "release_passes": true,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3608706",
+            "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3900169",
+            "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3361660",
+            "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573723",
+            "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4147044",
+            "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573765",
+            "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7334479",
+            "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6377103",
+            "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7477719",
+            "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3835557",
+            "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573788",
+            "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4287111",
+            "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3428709",
+            "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4045657",
+            "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573810",
+            "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492390",
+            "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492315",
+            "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3430920",
+            "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3865364",
+            "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573820",
+            "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3980838",
+            "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573833",
+            "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I2_funder_aligned": {
+        "admission": "atomic",
+        "n_rules": 12,
+        "n_unreachable_rules": 1,
+        "n_datasets": 22,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 22,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3608706",
+            "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3900169",
+            "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3361660",
+            "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573723",
+            "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4147044",
+            "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573765",
+            "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7334479",
+            "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6377103",
+            "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7477719",
+            "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3835557",
+            "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573788",
+            "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4287111",
+            "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3428709",
+            "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4045657",
+            "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573810",
+            "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492390",
+            "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492315",
+            "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3430920",
+            "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3865364",
+            "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573820",
+            "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3980838",
+            "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573833",
+            "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I3_biomedical": {
+        "admission": "per-dataset",
+        "n_rules": 10,
+        "n_unreachable_rules": 0,
+        "n_datasets": 22,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3608706",
+            "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3900169",
+            "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3361660",
+            "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573723",
+            "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4147044",
+            "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573765",
+            "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7334479",
+            "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6377103",
+            "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7477719",
+            "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3835557",
+            "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573788",
+            "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4287111",
+            "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3428709",
+            "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4045657",
+            "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573810",
+            "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492390",
+            "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492315",
+            "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3430920",
+            "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3865364",
+            "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573820",
+            "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3980838",
+            "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573833",
+            "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      },
+      "I4_maximal": {
+        "admission": "per-dataset",
+        "n_rules": 16,
+        "n_unreachable_rules": 1,
+        "n_datasets": 22,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3608706",
+            "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3900169",
+            "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3361660",
+            "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573723",
+            "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4147044",
+            "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573765",
+            "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7334479",
+            "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.6377103",
+            "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7477719",
+            "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3835557",
+            "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573788",
+            "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4287111",
+            "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3428709",
+            "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.4045657",
+            "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573810",
+            "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492390",
+            "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.10492315",
+            "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3430920",
+            "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3865364",
+            "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573820",
+            "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.3980838",
+            "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.5573833",
+            "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required",
+              "Patient data sensitivity declared"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  },
+  "5R01AI133749": {
+    "funder": "NIH (R01)",
+    "policies": {
+      "I1_permissive": {
+        "admission": "atomic",
+        "n_rules": 4,
+        "n_unreachable_rules": 0,
+        "n_datasets": 12,
+        "n_individually_passing": 12,
+        "n_passing_if_unreachable_dropped": 12,
+        "n_would_deposit": 12,
+        "release_passes": true,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504298",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504300",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504304",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311985",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7314583",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7319849",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504280",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7387244",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504268",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504288",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504292",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311858",
+            "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+            "passed": true,
+            "blocked_by": [],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I2_funder_aligned": {
+        "admission": "atomic",
+        "n_rules": 12,
+        "n_unreachable_rules": 1,
+        "n_datasets": 12,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 12,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504298",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504300",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504304",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311985",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7314583",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7319849",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504280",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7387244",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504268",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504288",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504292",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311858",
+            "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+            "passed": false,
+            "blocked_by": [
+              "Version string present"
+            ],
+            "blocked_by_reachable": [],
+            "passed_if_unreachable_dropped": true,
+            "warnings": []
+          }
+        ]
+      },
+      "I3_biomedical": {
+        "admission": "per-dataset",
+        "n_rules": 10,
+        "n_unreachable_rules": 0,
+        "n_datasets": 12,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504298",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504300",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504304",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311985",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7314583",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7319849",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504280",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7387244",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504268",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504288",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504292",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311858",
+            "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+            "passed": false,
+            "blocked_by": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      },
+      "I4_maximal": {
+        "admission": "per-dataset",
+        "n_rules": 16,
+        "n_unreachable_rules": 1,
+        "n_datasets": 12,
+        "n_individually_passing": 0,
+        "n_passing_if_unreachable_dropped": 0,
+        "n_would_deposit": 0,
+        "release_passes": false,
+        "datasets": [
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504298",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504300",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.1 / 2C.2 / 2C.3).",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504304",
+            "title": "Control mice (non-infected with S. mansoni parasites) - cage 2 - Liver histopathology data (mouse ID 2C.4 / 2C.5).",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311985",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7314583",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7319849",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504280",
+            "title": "Mice infected with High shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7387244",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504268",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross A - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504288",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 1 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7504292",
+            "title": "Mice infected with Low shedder S. mansoni parasites from cross B - cage 2 - Liver histopathology data.",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          },
+          {
+            "dataset_id": "https://doi.org/10.5281/zenodo.7311858",
+            "title": "No evidence for schistosome parasite fitness trade-offs in the intermediate and definitive host - Phenotype dataset",
+            "passed": false,
+            "blocked_by": [
+              "Version string present",
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "blocked_by_reachable": [
+              "SNOMED CT or MeSH keyword required"
+            ],
+            "passed_if_unreachable_dropped": false,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "status": 200,
+  "body": {
+    "id": "661982",
+    "created": "2026-12-15T21:34:11.370558+00:00",
+    "updated": "2026-12-15T21:34:11.510105+00:00",
+    "links": {
+      "self": "https://sandbox.zenodo.org/api/records/661982/draft",
+      "self_html": "https://sandbox.zenodo.org/uploads/661982",
+      "preview_html": "https://sandbox.zenodo.org/records/661982?preview=1",
+      "reserve_doi": "https://sandbox.zenodo.org/api/records/661982/draft/pids/doi",
+      "self_iiif_manifest": "https://sandbox.zenodo.org/api/iiif/draft:661982/manifest",
+      "self_iiif_sequence": "https://sandbox.zenodo.org/api/iiif/draft:661982/sequence/default",
+      "files": "https://sandbox.zenodo.org/api/records/661982/draft/files",
+      "media_files": "https://sandbox.zenodo.org/api/records/661982/draft/media-files",
+      "versions": "https://sandbox.zenodo.org/api/records/661982/versions",
+      "record": "https://sandbox.zenodo.org/api/records/661982",
+      "record_html": "https://sandbox.zenodo.org/records/661982",
+      "publish": "https://sandbox.zenodo.org/api/records/661982/draft/actions/publish",
+      "review": "https://sandbox.zenodo.org/api/records/661982/draft/review",
+      "access_links": "https://sandbox.zenodo.org/api/records/661982/access/links",
+      "access_grants": "https://sandbox.zenodo.org/api/records/661982/access/grants",
+      "access_users": "https://sandbox.zenodo.org/api/records/661982/access/users",
+      "access_request": "https://sandbox.zenodo.org/api/records/661982/access/request",
+      "access": "https://sandbox.zenodo.org/api/records/661982/access",
+      "communities": "https://sandbox.zenodo.org/api/records/661982/communities",
+      "communities-suggestions": "https://sandbox.zenodo.org/api/records/661982/communities-suggestions",
+      "quota_increase": "https://sandbox.zenodo.org/api/records/661982/quota-increase",
+      "requests": "https://sandbox.zenodo.org/api/records/661982/requests"
+    },
+    "revision_id": 5,
+    "parent": {
+      "id": "661981",
+      "access": {
+        "grants": [],
+        "links": [],
+        "settings": {
+          "allow_user_requests": false,
+          "allow_guest_requests": false,
+          "accept_conditions_text": null,
+          "secret_link_expiration": 0
+        }
+      },
+      "communities": {},
+      "pids": {}
+    },
+    "versions": {
+      "is_latest": false,
+      "is_latest_draft": true,
+      "index": 1
+    },
+    "is_published": false,
+    "is_draft": true,
+    "expires_at": "2026-12-15 21:34:11.370544+00:00",
+    "pids": {},
+    "metadata": {
+      "resource_type": {
+        "id": "dataset",
+        "title": {
+          "de": "Datensatz",
+          "en": "Dataset"
+        }
+      },
+      "creators": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Carberry, Josiah",
+            "given_name": "Josiah",
+            "family_name": "Carberry",
+            "identifiers": [
+              {
+                "identifier": "0000-0002-1825-0097",
+                "scheme": "orcid"
+              }
+            ]
+          },
+          "affiliations": [
+            {
+              "name": "Brown University"
+            }
+          ]
+        }
+      ],
+      "title": "fair-publish probe A5 (sandbox draft, to be deleted)",
+      "publisher": "Zenodo",
+      "publication_date": "2026-12-15",
+      "subjects": [
+        {
+          "subject": "deposit probe"
+        }
+      ],
+      "version": "v0.0.0-a5probe",
+      "rights": [
+        {
+          "id": "cc-by-4.0",
+          "title": {
+            "en": "Creative Commons Attribution 4.0 International"
+          },
+          "description": {
+            "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+          },
+          "icon": "cc-by-icon",
+          "props": {
+            "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "scheme": "spdx"
+          }
+        }
+      ],
+      "description": "Probe record. It carries the grant the plan declares (NIH, 5R01AI133749), to see whether the legacy deposit API stores it and how the InvenioRDM view shows it.",
+      "funding": [
+        {
+          "funder": {
+            "id": "01cwqze88",
+            "name": "National Institutes of Health"
+          },
+          "award": {
+            "id": "01cwqze88::5R01AI133749-05",
+            "number": "5R01AI133749-05",
+            "title": {
+              "en": "Genetic analysis of cercarial release in schistosomes"
+            },
+            "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+          }
+        }
+      ]
+    },
+    "custom_fields": {},
+    "access": {
+      "record": "public",
+      "files": "public",
+      "embargo": {
+        "active": false,
+        "reason": null
+      },
+      "status": "open"
+    },
+    "files": {
+      "enabled": true,
+      "order": [],
+      "count": 0,
+      "total_bytes": 0,
+      "entries": {}
+    },
+    "media_files": {
+      "enabled": false,
+      "order": [],
+      "count": 0,
+      "total_bytes": 0,
+      "entries": {}
+    },
+    "status": "draft",
+    "ui": {
+      "publication_date_l10n_medium": "Dec 15, 2026",
+      "publication_date_l10n_long": "December 15, 2026",
+      "created_date_l10n_long": "December 15, 2026",
+      "updated_date_l10n_long": "December 15, 2026",
+      "resource_type": {
+        "id": "dataset",
+        "title_l10n": "Dataset"
+      },
+      "custom_fields": {},
+      "access_status": {
+        "id": "open",
+        "title_l10n": "Open",
+        "description_l10n": "The record and files are publicly accessible.",
+        "icon": "unlock",
+        "embargo_date_l10n": null,
+        "message_class": ""
+      },
+      "creators": {
+        "creators": [
+          {
+            "person_or_org": {
+              "type": "personal",
+              "name": "Carberry, Josiah",
+              "given_name": "Josiah",
+              "family_name": "Carberry",
+              "identifiers": [
+                {
+                  "identifier": "0000-0002-1825-0097",
+                  "scheme": "orcid"
+                }
+              ]
+            },
+            "affiliations": [
+              [
+                1,
+                "Brown University"
+              ]
+            ]
+          }
+        ],
+        "affiliations": [
+          [
+            1,
+            "Brown University",
+            null
+          ]
+        ]
+      },
+      "description_stripped": "Probe record. It carries the grant the plan declares (NIH, 5R01AI133749), to see whether the legacy deposit API stores it and how the InvenioRDM view shows it.",
+      "version": "v0.0.0-a5probe",
+      "rights": [
+        {
+          "id": "cc-by-4.0",
+          "title_l10n": "Creative Commons Attribution 4.0 International",
+          "description_l10n": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.",
+          "icon": "cc-by-icon",
+          "props": {
+            "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "scheme": "spdx"
+          }
+        }
+      ],
+      "is_draft": true,
+      "funding": [
+        {
+          "award": {
+            "id": "01cwqze88::5R01AI133749-05",
+            "title_l10n": "Genetic analysis of cercarial release in schistosomes",
+            "number": "5R01AI133749-05",
+            "program": "NATIONAL_INSTITUTE_OF_ALLERGY_AND_INFECTIOUS_DISEASES"
+          },
+          "funder": {
+            "id": "01cwqze88",
+            "name": "National Institutes of Health"
+          }
+        }
+      ]
+    }
+  }
+}

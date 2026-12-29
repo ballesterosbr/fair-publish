@@ -1,0 +1,62 @@
+# I4 — Maximal.
+#
+# Every rule the implementation offers, all blocking. This is not a policy any
+# organization would adopt and it is not proposed as one; it is the ceiling,
+# included so that the ceiling can be measured rather than argued about.
+#
+# What it establishes: even here the enforceable set does not reach the whole of
+# FAIR. The requirements that remain out of reach are out of reach because the
+# plan format cannot express them or the deposit API will not accept them, not
+# because this policy declined to ask. An organization cannot buy its way to
+# full coverage by demanding more.
+
+version: "1.0"
+admission: per-dataset
+
+organization:
+  affiliation: "Example Research Organisation"
+
+link_to_plan: true
+
+rules:
+  - name: Dataset identifier present
+    severity: error
+  - name: Creator ORCID present
+    severity: error
+  - name: ORCID format valid
+    severity: error
+  - name: Funding/grant present
+    severity: error
+  - name: Title length
+    severity: error
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 200
+  - name: At least one subject keyword
+    severity: error
+  - name: License present
+    severity: error
+  - name: License recognized (SPDX)
+    severity: error
+  - name: Open access has license
+    severity: error
+  - name: Access rights stated
+    severity: error
+  - name: Distribution present
+    severity: error
+  - name: Non-proprietary file formats
+    severity: error
+  - name: Version string present     # unreachable, and kept for that reason
+    severity: error
+
+extra_rules:
+  - module: biomedical_rules.py
+    class: SnomedCtKeyword
+    severity: error
+  - module: biomedical_rules.py
+    class: PatientDataStatement
+    severity: error
+
+targets:
+  - zenodo

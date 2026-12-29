@@ -1,0 +1,3371 @@
+[
+ {
+  "time": "2026-12-16T11:15:03+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/funders",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "hits": {
+    "hits": [
+     {
+      "id": "00yjd3n13",
+      "created": "2023-10-03T07:55:37.429812+00:00",
+      "updated": "2024-12-03T12:32:03.711840+00:00",
+      "links": {
+       "self": "https://sandbox.zenodo.org/api/funders/00yjd3n13"
+      },
+      "revision_id": 6,
+      "title": {
+       "it": "Fondo Nazionale Svizzero per la Ricerca Scientifica",
+       "fr": "Fonds national suisse de la recherche scientifique",
+       "de": "Schweizerische Nationalfonds zur Förderung der wissenschaftlichen Forschung",
+       "en": "Swiss National Science Foundation"
+      },
+      "name": "Swiss National Science Foundation",
+      "country": "CH",
+      "country_name": "Switzerland",
+      "location_name": "Bern",
+      "identifiers": [
+       {
+        "identifier": "00yjd3n13",
+        "scheme": "ror"
+       },
+       {
+        "identifier": "10.13039/501100001711",
+        "scheme": "doi"
+       },
+       {
+        "identifier": "grid.425888.b",
+        "scheme": "grid"
+       },
+       {
+        "identifier": "0000 0001 1957 0992",
+        "scheme": "isni"
+       }
+      ],
+      "acronym": "FNS",
+      "aliases": [
+       "SNF",
+       "SNSF"
+      ],
+      "status": "active",
+      "types": [
+       "funder",
+       "government"
+      ]
+     }
+    ],
+    "total": 1
+   },
+   "sortBy": "bestmatch",
+   "page": 1,
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/funders?page=1&q=identifiers.identifier:%2210.13039/501100001711%22&size=1&sort=bestmatch"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:04+0100",
+  "method": "GET",
+  "url": "https://sandbox.zenodo.org/api/awards/00yjd3n13::320030_149586",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "id": "00yjd3n13::320030_149586",
+   "created": "2017-11-16T15:58:09.388981+00:00",
+   "updated": "2018-08-19T23:04:50.782414+00:00",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/awards/00yjd3n13::320030_149586"
+   },
+   "revision_id": 0,
+   "title": {
+    "en": "Distributed fear learning systems in the human brain"
+   },
+   "number": "320030_149586",
+   "funder": {
+    "id": "00yjd3n13",
+    "name": "Swiss National Science Foundation"
+   },
+   "program": "Project funding"
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:05+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:05.471870+00:00",
+   "modified": "2026-12-16T10:15:05.702984+00:00",
+   "id": 663206,
+   "conceptrecid": "663205",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663206",
+     "recid": 663206
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663206",
+    "html": "https://sandbox.zenodo.org/deposit/663206",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663206/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ab222af9-90d9-4808-921b-d55afcfa925d",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663206",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663206",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/newversion"
+   },
+   "record_id": 663206,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:06+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663206",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:05.471870+00:00",
+   "modified": "2026-12-16T10:15:06.704222+00:00",
+   "id": 663206,
+   "conceptrecid": "663205",
+   "metadata": {
+    "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663206",
+     "recid": 663206
+    }
+   },
+   "title": "PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663206",
+    "html": "https://sandbox.zenodo.org/deposit/663206",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663206/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/ab222af9-90d9-4808-921b-d55afcfa925d",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663206",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663206",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663206/actions/newversion"
+   },
+   "record_id": 663206,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:08+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663206/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "23813db9-081b-4f8e-8022-fb2fb33e34ee",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663206/files/23813db9-081b-4f8e-8022-fb2fb33e34ee",
+    "download": "https://sandbox.zenodo.org/api/records/663206/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:09+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:09.064752+00:00",
+   "modified": "2026-12-16T10:15:09.261350+00:00",
+   "id": 663210,
+   "conceptrecid": "663209",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663210",
+     "recid": 663210
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663210",
+    "html": "https://sandbox.zenodo.org/deposit/663210",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663210/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/9ef6e4de-4d5a-4878-8f23-bce1701790d7",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663210",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663210",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/newversion"
+   },
+   "record_id": 663210,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:10+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663210",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:09.064752+00:00",
+   "modified": "2026-12-16T10:15:10.364665+00:00",
+   "id": 663210,
+   "conceptrecid": "663209",
+   "metadata": {
+    "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663210",
+     "recid": 663210
+    }
+   },
+   "title": "PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663210",
+    "html": "https://sandbox.zenodo.org/deposit/663210",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663210/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/9ef6e4de-4d5a-4878-8f23-bce1701790d7",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663210",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663210",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663210/actions/newversion"
+   },
+   "record_id": 663210,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:11+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663210/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "51f43d78-26f2-4a36-b166-34ccb37ee3f0",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663210/files/51f43d78-26f2-4a36-b166-34ccb37ee3f0",
+    "download": "https://sandbox.zenodo.org/api/records/663210/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:13+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:12.755864+00:00",
+   "modified": "2026-12-16T10:15:12.875871+00:00",
+   "id": 663212,
+   "conceptrecid": "663211",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663212",
+     "recid": 663212
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663212",
+    "html": "https://sandbox.zenodo.org/deposit/663212",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663212/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/2c162d68-424f-4a4b-82d4-2eb1c49c2591",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663212",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663212",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/newversion"
+   },
+   "record_id": 663212,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:14+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663212",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:12.755864+00:00",
+   "modified": "2026-12-16T10:15:14.012624+00:00",
+   "id": 663212,
+   "conceptrecid": "663211",
+   "metadata": {
+    "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663212",
+     "recid": 663212
+    }
+   },
+   "title": "PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663212",
+    "html": "https://sandbox.zenodo.org/deposit/663212",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663212/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/2c162d68-424f-4a4b-82d4-2eb1c49c2591",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663212",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663212",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663212/actions/newversion"
+   },
+   "record_id": 663212,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:15+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663212/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "2a81c571-22b3-4a8a-b401-4703a9a0d642",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663212/files/2a81c571-22b3-4a8a-b401-4703a9a0d642",
+    "download": "https://sandbox.zenodo.org/api/records/663212/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:16+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:16.122576+00:00",
+   "modified": "2026-12-16T10:15:16.229548+00:00",
+   "id": 663214,
+   "conceptrecid": "663213",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663214",
+     "recid": 663214
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663214",
+    "html": "https://sandbox.zenodo.org/deposit/663214",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663214/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/af0a93a0-153d-4b95-9f06-3b810f62f4c9",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663214",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663214",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/newversion"
+   },
+   "record_id": 663214,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:17+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663214",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:16.122576+00:00",
+   "modified": "2026-12-16T10:15:17.236523+00:00",
+   "id": 663214,
+   "conceptrecid": "663213",
+   "metadata": {
+    "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663214",
+     "recid": 663214
+    }
+   },
+   "title": "PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663214",
+    "html": "https://sandbox.zenodo.org/deposit/663214",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663214/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/af0a93a0-153d-4b95-9f06-3b810f62f4c9",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663214",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663214",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663214/actions/newversion"
+   },
+   "record_id": 663214,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:18+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663214/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "a6f3655b-739a-4f90-91a8-9c6ff69b65fb",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663214/files/a6f3655b-739a-4f90-91a8-9c6ff69b65fb",
+    "download": "https://sandbox.zenodo.org/api/records/663214/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:19+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:19.452503+00:00",
+   "modified": "2026-12-16T10:15:19.584760+00:00",
+   "id": 663216,
+   "conceptrecid": "663215",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663216",
+     "recid": 663216
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663216",
+    "html": "https://sandbox.zenodo.org/deposit/663216",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663216/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/6481a2ae-1988-4dda-b129-e2d5556040de",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663216",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663216",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/newversion"
+   },
+   "record_id": 663216,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:20+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663216",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:19.452503+00:00",
+   "modified": "2026-12-16T10:15:20.785208+00:00",
+   "id": 663216,
+   "conceptrecid": "663215",
+   "metadata": {
+    "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663216",
+     "recid": 663216
+    }
+   },
+   "title": "PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663216",
+    "html": "https://sandbox.zenodo.org/deposit/663216",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663216/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/6481a2ae-1988-4dda-b129-e2d5556040de",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663216",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663216",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663216/actions/newversion"
+   },
+   "record_id": 663216,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:22+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663216/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "70a6c3fb-dbe3-4356-9851-4812b9c73fe4",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663216/files/70a6c3fb-dbe3-4356-9851-4812b9c73fe4",
+    "download": "https://sandbox.zenodo.org/api/records/663216/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:23+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:23.062936+00:00",
+   "modified": "2026-12-16T10:15:23.199471+00:00",
+   "id": 663218,
+   "conceptrecid": "663217",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663218",
+     "recid": 663218
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663218",
+    "html": "https://sandbox.zenodo.org/deposit/663218",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663218/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/3f94f2f1-5307-4eb0-a461-3dd53086a2c6",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663218",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663218",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/newversion"
+   },
+   "record_id": 663218,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:24+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663218",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:23.062936+00:00",
+   "modified": "2026-12-16T10:15:24.252124+00:00",
+   "id": 663218,
+   "conceptrecid": "663217",
+   "metadata": {
+    "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663218",
+     "recid": 663218
+    }
+   },
+   "title": "PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663218",
+    "html": "https://sandbox.zenodo.org/deposit/663218",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663218/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/3f94f2f1-5307-4eb0-a461-3dd53086a2c6",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663218",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663218",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663218/actions/newversion"
+   },
+   "record_id": 663218,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:25+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663218/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "769933a6-4236-42d0-b571-db8be17e9b00",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663218/files/769933a6-4236-42d0-b571-db8be17e9b00",
+    "download": "https://sandbox.zenodo.org/api/records/663218/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:26+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:26.346932+00:00",
+   "modified": "2026-12-16T10:15:26.491452+00:00",
+   "id": 663220,
+   "conceptrecid": "663219",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663220",
+     "recid": 663220
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663220",
+    "html": "https://sandbox.zenodo.org/deposit/663220",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663220/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b3abfddc-c090-4159-9c1c-cada93715c43",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663220",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663220",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/newversion"
+   },
+   "record_id": 663220,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:28+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663220",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:26.346932+00:00",
+   "modified": "2026-12-16T10:15:27.782178+00:00",
+   "id": 663220,
+   "conceptrecid": "663219",
+   "metadata": {
+    "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663220",
+     "recid": 663220
+    }
+   },
+   "title": "PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663220",
+    "html": "https://sandbox.zenodo.org/deposit/663220",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663220/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b3abfddc-c090-4159-9c1c-cada93715c43",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663220",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663220",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663220/actions/newversion"
+   },
+   "record_id": 663220,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:29+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663220/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "d19020f1-0bae-41fa-8dc8-81fe0ef164fb",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663220/files/d19020f1-0bae-41fa-8dc8-81fe0ef164fb",
+    "download": "https://sandbox.zenodo.org/api/records/663220/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:30+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:30.484610+00:00",
+   "modified": "2026-12-16T10:15:30.589125+00:00",
+   "id": 663222,
+   "conceptrecid": "663221",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663222",
+     "recid": 663222
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663222",
+    "html": "https://sandbox.zenodo.org/deposit/663222",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663222/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/138c844d-70ff-44c3-9c03-979ba3a08f60",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663222",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663222",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/newversion"
+   },
+   "record_id": 663222,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:31+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663222",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:30.484610+00:00",
+   "modified": "2026-12-16T10:15:31.577703+00:00",
+   "id": 663222,
+   "conceptrecid": "663221",
+   "metadata": {
+    "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663222",
+     "recid": 663222
+    }
+   },
+   "title": "PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663222",
+    "html": "https://sandbox.zenodo.org/deposit/663222",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663222/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/138c844d-70ff-44c3-9c03-979ba3a08f60",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663222",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663222",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663222/actions/newversion"
+   },
+   "record_id": 663222,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:32+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663222/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "11f9d6a7-86e5-4b62-8391-dec1213b93c2",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663222/files/11f9d6a7-86e5-4b62-8391-dec1213b93c2",
+    "download": "https://sandbox.zenodo.org/api/records/663222/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:34+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:33.866640+00:00",
+   "modified": "2026-12-16T10:15:34.034749+00:00",
+   "id": 663224,
+   "conceptrecid": "663223",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663224",
+     "recid": 663224
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663224",
+    "html": "https://sandbox.zenodo.org/deposit/663224",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663224/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/40078c43-ca32-43b5-bbff-cfa4175ac302",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663224",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663224",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/newversion"
+   },
+   "record_id": 663224,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:35+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663224",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:33.866640+00:00",
+   "modified": "2026-12-16T10:15:35.108091+00:00",
+   "id": 663224,
+   "conceptrecid": "663223",
+   "metadata": {
+    "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663224",
+     "recid": 663224
+    }
+   },
+   "title": "PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663224",
+    "html": "https://sandbox.zenodo.org/deposit/663224",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663224/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/40078c43-ca32-43b5-bbff-cfa4175ac302",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663224",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663224",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663224/actions/newversion"
+   },
+   "record_id": 663224,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:36+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663224/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "969f22ea-a826-43f5-9668-7295200087cf",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663224/files/969f22ea-a826-43f5-9668-7295200087cf",
+    "download": "https://sandbox.zenodo.org/api/records/663224/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:37+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:37.323127+00:00",
+   "modified": "2026-12-16T10:15:37.455935+00:00",
+   "id": 663226,
+   "conceptrecid": "663225",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663226",
+     "recid": 663226
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663226",
+    "html": "https://sandbox.zenodo.org/deposit/663226",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663226/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b39332c2-5963-4cc2-9995-b361a65d4183",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663226",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663226",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/newversion"
+   },
+   "record_id": 663226,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:38+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663226",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:37.323127+00:00",
+   "modified": "2026-12-16T10:15:38.600713+00:00",
+   "id": 663226,
+   "conceptrecid": "663225",
+   "metadata": {
+    "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663226",
+     "recid": 663226
+    }
+   },
+   "title": "PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663226",
+    "html": "https://sandbox.zenodo.org/deposit/663226",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663226/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/b39332c2-5963-4cc2-9995-b361a65d4183",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663226",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663226",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663226/actions/newversion"
+   },
+   "record_id": 663226,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:39+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663226/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "e92af771-7799-40bb-b358-e0124642620b",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663226/files/e92af771-7799-40bb-b358-e0124642620b",
+    "download": "https://sandbox.zenodo.org/api/records/663226/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:41+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:40.712536+00:00",
+   "modified": "2026-12-16T10:15:40.864842+00:00",
+   "id": 663228,
+   "conceptrecid": "663227",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663228",
+     "recid": 663228
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663228",
+    "html": "https://sandbox.zenodo.org/deposit/663228",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663228/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/7af4ac53-48e3-41f7-adac-504a8f4122e2",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663228",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663228",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/newversion"
+   },
+   "record_id": 663228,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:42+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663228",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:40.712536+00:00",
+   "modified": "2026-12-16T10:15:42.069209+00:00",
+   "id": 663228,
+   "conceptrecid": "663227",
+   "metadata": {
+    "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663228",
+     "recid": 663228
+    }
+   },
+   "title": "PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663228",
+    "html": "https://sandbox.zenodo.org/deposit/663228",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663228/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/7af4ac53-48e3-41f7-adac-504a8f4122e2",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663228",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663228",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663228/actions/newversion"
+   },
+   "record_id": 663228,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:43+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663228/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "95bbdaf0-5745-48b6-ab6f-b7fa7e79e7d8",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663228/files/95bbdaf0-5745-48b6-ab6f-b7fa7e79e7d8",
+    "download": "https://sandbox.zenodo.org/api/records/663228/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:44+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:44.306079+00:00",
+   "modified": "2026-12-16T10:15:44.434781+00:00",
+   "id": 663230,
+   "conceptrecid": "663229",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663230",
+     "recid": 663230
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663230",
+    "html": "https://sandbox.zenodo.org/deposit/663230",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663230/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c8ad415d-2b47-4aa2-9f2a-4bc901100dce",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663230",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663230",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/newversion"
+   },
+   "record_id": 663230,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:45+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663230",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:44.306079+00:00",
+   "modified": "2026-12-16T10:15:45.394291+00:00",
+   "id": 663230,
+   "conceptrecid": "663229",
+   "metadata": {
+    "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663230",
+     "recid": 663230
+    }
+   },
+   "title": "PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663230",
+    "html": "https://sandbox.zenodo.org/deposit/663230",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663230/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c8ad415d-2b47-4aa2-9f2a-4bc901100dce",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663230",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663230",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663230/actions/newversion"
+   },
+   "record_id": 663230,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:46+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663230/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "e0c6344a-8de9-4ee7-956f-f404499c16e6",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663230/files/e0c6344a-8de9-4ee7-956f-f404499c16e6",
+    "download": "https://sandbox.zenodo.org/api/records/663230/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:48+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:47.834277+00:00",
+   "modified": "2026-12-16T10:15:47.950136+00:00",
+   "id": 663232,
+   "conceptrecid": "663231",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663232",
+     "recid": 663232
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663232",
+    "html": "https://sandbox.zenodo.org/deposit/663232",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663232/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/be0c33f9-57a3-43d4-b59f-1e4ee3383a2b",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663232",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663232",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/newversion"
+   },
+   "record_id": 663232,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:48+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663232",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:47.834277+00:00",
+   "modified": "2026-12-16T10:15:48.894183+00:00",
+   "id": 663232,
+   "conceptrecid": "663231",
+   "metadata": {
+    "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663232",
+     "recid": 663232
+    }
+   },
+   "title": "PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663232",
+    "html": "https://sandbox.zenodo.org/deposit/663232",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663232/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/be0c33f9-57a3-43d4-b59f-1e4ee3383a2b",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663232",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663232",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663232/actions/newversion"
+   },
+   "record_id": 663232,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:50+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663232/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "184daa46-adc1-467d-9c1b-6187194de3c7",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663232/files/184daa46-adc1-467d-9c1b-6187194de3c7",
+    "download": "https://sandbox.zenodo.org/api/records/663232/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:51+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:51.240920+00:00",
+   "modified": "2026-12-16T10:15:51.375350+00:00",
+   "id": 663234,
+   "conceptrecid": "663233",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663234",
+     "recid": 663234
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663234",
+    "html": "https://sandbox.zenodo.org/deposit/663234",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663234/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/82a798f0-04c7-4fe1-acad-00baeee9031f",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663234",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663234",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/newversion"
+   },
+   "record_id": 663234,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:52+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663234",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:51.240920+00:00",
+   "modified": "2026-12-16T10:15:52.494728+00:00",
+   "id": 663234,
+   "conceptrecid": "663233",
+   "metadata": {
+    "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663234",
+     "recid": 663234
+    }
+   },
+   "title": "PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663234",
+    "html": "https://sandbox.zenodo.org/deposit/663234",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663234/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/82a798f0-04c7-4fe1-acad-00baeee9031f",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663234",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663234",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663234/actions/newversion"
+   },
+   "record_id": 663234,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:53+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663234/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "9c2e97a0-4a09-40d1-9880-ef5671e07f90",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663234/files/9c2e97a0-4a09-40d1-9880-ef5671e07f90",
+    "download": "https://sandbox.zenodo.org/api/records/663234/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:55+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:54.760252+00:00",
+   "modified": "2026-12-16T10:15:54.894686+00:00",
+   "id": 663236,
+   "conceptrecid": "663235",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663236",
+     "recid": 663236
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663236",
+    "html": "https://sandbox.zenodo.org/deposit/663236",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663236/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/2b426eb7-661c-4af4-9e57-5dcdcd3f2601",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663236",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663236",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/newversion"
+   },
+   "record_id": 663236,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:56+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663236",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:54.760252+00:00",
+   "modified": "2026-12-16T10:15:56.082456+00:00",
+   "id": 663236,
+   "conceptrecid": "663235",
+   "metadata": {
+    "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663236",
+     "recid": 663236
+    }
+   },
+   "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663236",
+    "html": "https://sandbox.zenodo.org/deposit/663236",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663236/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/2b426eb7-661c-4af4-9e57-5dcdcd3f2601",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663236",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663236",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663236/actions/newversion"
+   },
+   "record_id": 663236,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:57+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663236/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "39968d22-7025-4300-bafd-84e02bd6991a",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663236/files/39968d22-7025-4300-bafd-84e02bd6991a",
+    "download": "https://sandbox.zenodo.org/api/records/663236/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:58+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:15:58.445588+00:00",
+   "modified": "2026-12-16T10:15:58.565282+00:00",
+   "id": 663238,
+   "conceptrecid": "663237",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663238",
+     "recid": 663238
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663238",
+    "html": "https://sandbox.zenodo.org/deposit/663238",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663238/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/3c56944f-9bc6-4f5e-a7f2-2223c7d56982",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663238",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663238",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/newversion"
+   },
+   "record_id": 663238,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:15:59+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663238",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:15:58.445588+00:00",
+   "modified": "2026-12-16T10:15:59.846495+00:00",
+   "id": 663238,
+   "conceptrecid": "663237",
+   "metadata": {
+    "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663238",
+     "recid": 663238
+    }
+   },
+   "title": "PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads)",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663238",
+    "html": "https://sandbox.zenodo.org/deposit/663238",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663238/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/3c56944f-9bc6-4f5e-a7f2-2223c7d56982",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663238",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663238",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663238/actions/newversion"
+   },
+   "record_id": 663238,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:01+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663238/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "c604e7d4-6303-4647-8153-59f69c742c60",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663238/files/c604e7d4-6303-4647-8153-59f69c742c60",
+    "download": "https://sandbox.zenodo.org/api/records/663238/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:02+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:02.105800+00:00",
+   "modified": "2026-12-16T10:16:02.229128+00:00",
+   "id": 663240,
+   "conceptrecid": "663239",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663240",
+     "recid": 663240
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663240",
+    "html": "https://sandbox.zenodo.org/deposit/663240",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663240/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/5a001ee8-5704-46e5-8f18-c64584e3e79b",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663240",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663240",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/newversion"
+   },
+   "record_id": 663240,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:03+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663240",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:02.105800+00:00",
+   "modified": "2026-12-16T10:16:03.352786+00:00",
+   "id": 663240,
+   "conceptrecid": "663239",
+   "metadata": {
+    "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663240",
+     "recid": 663240
+    }
+   },
+   "title": "PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663240",
+    "html": "https://sandbox.zenodo.org/deposit/663240",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663240/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/5a001ee8-5704-46e5-8f18-c64584e3e79b",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663240",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663240",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663240/actions/newversion"
+   },
+   "record_id": 663240,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:04+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663240/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "125fd76c-d77d-41b4-a918-61191632f4b9",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663240/files/125fd76c-d77d-41b4-a918-61191632f4b9",
+    "download": "https://sandbox.zenodo.org/api/records/663240/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:05+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:05.472890+00:00",
+   "modified": "2026-12-16T10:16:05.586985+00:00",
+   "id": 663242,
+   "conceptrecid": "663241",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663242",
+     "recid": 663242
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663242",
+    "html": "https://sandbox.zenodo.org/deposit/663242",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663242/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/920f2a85-f15b-437e-bfce-c9d3a1e524ed",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663242",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663242",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/newversion"
+   },
+   "record_id": 663242,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:06+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663242",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:05.472890+00:00",
+   "modified": "2026-12-16T10:16:06.837336+00:00",
+   "id": 663242,
+   "conceptrecid": "663241",
+   "metadata": {
+    "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663242",
+     "recid": 663242
+    }
+   },
+   "title": "PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663242",
+    "html": "https://sandbox.zenodo.org/deposit/663242",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663242/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/920f2a85-f15b-437e-bfce-c9d3a1e524ed",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663242",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663242",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663242/actions/newversion"
+   },
+   "record_id": 663242,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:08+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663242/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "6bae7c7d-9991-495f-8e22-279ef90c882c",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663242/files/6bae7c7d-9991-495f-8e22-279ef90c882c",
+    "download": "https://sandbox.zenodo.org/api/records/663242/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:09+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:08.968669+00:00",
+   "modified": "2026-12-16T10:16:09.120036+00:00",
+   "id": 663244,
+   "conceptrecid": "663243",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663244",
+     "recid": 663244
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663244",
+    "html": "https://sandbox.zenodo.org/deposit/663244",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663244/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/290e30da-e917-4e38-befb-f960e0c23e8a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663244",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663244",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/newversion"
+   },
+   "record_id": 663244,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:10+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663244",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:08.968669+00:00",
+   "modified": "2026-12-16T10:16:10.358729+00:00",
+   "id": 663244,
+   "conceptrecid": "663243",
+   "metadata": {
+    "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663244",
+     "recid": 663244
+    }
+   },
+   "title": "PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663244",
+    "html": "https://sandbox.zenodo.org/deposit/663244",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663244/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/290e30da-e917-4e38-befb-f960e0c23e8a",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663244",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663244",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663244/actions/newversion"
+   },
+   "record_id": 663244,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:11+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663244/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "0dd33401-f50e-404a-9a64-a8312c7cd1a0",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663244/files/0dd33401-f50e-404a-9a64-a8312c7cd1a0",
+    "download": "https://sandbox.zenodo.org/api/records/663244/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:12+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:12.459765+00:00",
+   "modified": "2026-12-16T10:16:12.587061+00:00",
+   "id": 663246,
+   "conceptrecid": "663245",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663246",
+     "recid": 663246
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663246",
+    "html": "https://sandbox.zenodo.org/deposit/663246",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663246/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c53443f6-efc3-48bb-9379-8ef18e6771c5",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663246",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663246",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/newversion"
+   },
+   "record_id": 663246,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:14+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663246",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:12.459765+00:00",
+   "modified": "2026-12-16T10:16:13.823261+00:00",
+   "id": 663246,
+   "conceptrecid": "663245",
+   "metadata": {
+    "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663246",
+     "recid": 663246
+    }
+   },
+   "title": "PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663246",
+    "html": "https://sandbox.zenodo.org/deposit/663246",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663246/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c53443f6-efc3-48bb-9379-8ef18e6771c5",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663246",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663246",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663246/actions/newversion"
+   },
+   "record_id": 663246,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:15+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663246/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "aa1577d6-991f-4996-9097-27d548f1dbe2",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663246/files/aa1577d6-991f-4996-9097-27d548f1dbe2",
+    "download": "https://sandbox.zenodo.org/api/records/663246/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:16+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:16.442909+00:00",
+   "modified": "2026-12-16T10:16:16.544598+00:00",
+   "id": 663248,
+   "conceptrecid": "663247",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663248",
+     "recid": 663248
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663248",
+    "html": "https://sandbox.zenodo.org/deposit/663248",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663248/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/019a6a33-8041-432c-9c21-8bc9031042f3",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663248",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663248",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/newversion"
+   },
+   "record_id": 663248,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:17+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663248",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:16.442909+00:00",
+   "modified": "2026-12-16T10:16:17.551408+00:00",
+   "id": 663248,
+   "conceptrecid": "663247",
+   "metadata": {
+    "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663248",
+     "recid": 663248
+    }
+   },
+   "title": "PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663248",
+    "html": "https://sandbox.zenodo.org/deposit/663248",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663248/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/019a6a33-8041-432c-9c21-8bc9031042f3",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663248",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663248",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663248/actions/newversion"
+   },
+   "record_id": 663248,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:18+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663248/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "9e32c61a-cfe1-4989-ab33-f7df0d19b8ed",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663248/files/9e32c61a-cfe1-4989-ab33-f7df0d19b8ed",
+    "download": "https://sandbox.zenodo.org/api/records/663248/draft/files/README.txt/content"
+   }
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:19+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions",
+  "status": 201,
+  "sent": {},
+  "received": {
+   "created": "2026-12-16T10:16:19.623709+00:00",
+   "modified": "2026-12-16T10:16:19.761888+00:00",
+   "id": 663250,
+   "conceptrecid": "663249",
+   "metadata": {
+    "access_right": "open",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663250",
+     "recid": 663250
+    }
+   },
+   "title": "",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663250",
+    "html": "https://sandbox.zenodo.org/deposit/663250",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663250/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c345a395-c695-46e6-9759-a77ec4044097",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663250",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663250",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/newversion"
+   },
+   "record_id": 663250,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:20+0100",
+  "method": "PUT",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663250",
+  "status": 200,
+  "sent": {
+   "metadata": {
+    "upload_type": "dataset",
+    "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "orcid": "0000-0003-3717-2036",
+      "affiliation": "University of Zurich"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "access_right": "open",
+    "version": "v1.0.0",
+    "license": "CC-BY-4.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ]
+   }
+  },
+  "received": {
+   "created": "2026-12-16T10:16:19.623709+00:00",
+   "modified": "2026-12-16T10:16:20.743014+00:00",
+   "id": 663250,
+   "conceptrecid": "663249",
+   "metadata": {
+    "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+    "publication_date": "2026-12-16",
+    "description": "Psychophysiological recordings from human fear-conditioning experiments, acquired to develop and validate measurement models for the PsPM toolbox. This dataset is part of the release deposited under Swiss National Science Foundation 320030_149586.",
+    "access_right": "open",
+    "creators": [
+     {
+      "name": "Bach, Dominik R.",
+      "affiliation": "University of Zurich",
+      "orcid": "0000-0003-3717-2036"
+     }
+    ],
+    "keywords": [
+     "fear conditioning",
+     "skin conductance response",
+     "electrocardiography",
+     "psychophysiology",
+     "startle eyeblink"
+    ],
+    "version": "v1.0.0",
+    "grants": [
+     {
+      "id": "10.13039/501100001711::320030_149586"
+     }
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "dataset",
+    "prereserve_doi": {
+     "doi": "10.5281/zenodo.663250",
+     "recid": 663250
+    }
+   },
+   "title": "PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US.",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663250",
+    "html": "https://sandbox.zenodo.org/deposit/663250",
+    "badge": "https://sandbox.zenodo.org/badge/doi/.svg",
+    "files": "https://sandbox.zenodo.org/api/deposit/depositions/663250/files",
+    "bucket": "https://sandbox.zenodo.org/api/files/c345a395-c695-46e6-9759-a77ec4044097",
+    "latest_draft": "https://sandbox.zenodo.org/api/deposit/depositions/663250",
+    "latest_draft_html": "https://sandbox.zenodo.org/deposit/663250",
+    "publish": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/publish",
+    "edit": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/edit",
+    "discard": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/discard",
+    "newversion": "https://sandbox.zenodo.org/api/deposit/depositions/663250/actions/newversion"
+   },
+   "record_id": 663250,
+   "files": [],
+   "state": "unsubmitted",
+   "submitted": false
+  }
+ },
+ {
+  "time": "2026-12-16T11:16:22+0100",
+  "method": "POST",
+  "url": "https://sandbox.zenodo.org/api/deposit/depositions/663250/files",
+  "status": 201,
+  "sent": {
+   "type": "dict"
+  },
+  "received": {
+   "id": "8f166a80-a1a4-4eeb-a29d-8a8b71df4e0d",
+   "filename": "README.txt",
+   "filesize": 128.0,
+   "checksum": "6536e5287a656f0ccf66d0cfd1db4c55",
+   "links": {
+    "self": "https://sandbox.zenodo.org/api/deposit/depositions/663250/files/8f166a80-a1a4-4eeb-a29d-8a8b71df4e0d",
+    "download": "https://sandbox.zenodo.org/api/records/663250/draft/files/README.txt/content"
+   }
+  }
+ }
+]

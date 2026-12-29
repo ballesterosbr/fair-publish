@@ -1,0 +1,174 @@
+{
+  "corpus_files": 28,
+  "duplicates_skipped": [
+    {
+      "file": "16937965_IAM_COMPACT__MachineActionable_Data_Management_Plan_New.json",
+      "same_as": "16937959_IAM_COMPACT__MachineActionable_Data_Management_Plan_New.json"
+    }
+  ],
+  "plans": 27,
+  "datasets": 131,
+  "datasets_per_plan": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    7,
+    8,
+    14,
+    19,
+    22,
+    26
+  ],
+  "conforms_to_schema": {
+    "1.1": 7,
+    "1.2": 3,
+    "1.3": 3
+  },
+  "loads_madmpy_v1_1_model": 6,
+  "madmpy_version": "0.3.0",
+  "groups": {
+    "argos": {
+      "plans": 19,
+      "contact is an ORCID": 0,
+      "I3-01M": 14,
+      "grant identifier": 18,
+      "funded": 18,
+      "datasets": 105
+    },
+    "course": {
+      "plans": 7,
+      "contact is an ORCID": 7,
+      "I3-01M": 7,
+      "grant identifier": 0,
+      "funded": 0,
+      "conforms to 1.1": 7,
+      "datasets": 25,
+      "loads (madmpy v1.1 model)": 6,
+      "conforms to 1.2": 2,
+      "conforms to 1.3": 2
+    },
+    "other": {
+      "plans": 1,
+      "contact is an ORCID": 0,
+      "I3-01M": 0,
+      "grant identifier": 0,
+      "funded": 0,
+      "conforms to 1.2": 1,
+      "conforms to 1.3": 1,
+      "datasets": 1
+    }
+  },
+  "plan_measures": {
+    "contact is an ORCID": 7,
+    "I3-01M": 21,
+    "grant identifier": 18,
+    "funded": 18
+  },
+  "dataset_measures": {
+    "description": 105,
+    "keyword": 35,
+    "distribution": 90,
+    "distribution.format": 69,
+    "F2-01M": 34,
+    "A1-01M": 61,
+    "I2-01M": 0,
+    "R1-01M": 103,
+    "R1.1-01M": 17,
+    "R1.1-02M": 12,
+    "R1.3-01M": 15
+  },
+  "indicators": {
+    "F2-01M": {
+      "unit": "dataset",
+      "evidence": "description and keywords",
+      "n": 34,
+      "of": 131,
+      "percent": 26.0
+    },
+    "A1-01M": {
+      "unit": "dataset",
+      "evidence": "access conditions",
+      "n": 61,
+      "of": 131,
+      "percent": 46.6
+    },
+    "I2-01M": {
+      "unit": "dataset",
+      "evidence": "a keyword identified by a URI",
+      "n": 0,
+      "of": 131,
+      "percent": 0.0
+    },
+    "I3-01M": {
+      "unit": "plan",
+      "evidence": "a person identified by an ORCID",
+      "n": 21,
+      "of": 27,
+      "percent": 77.8
+    },
+    "R1-01M": {
+      "unit": "dataset",
+      "evidence": "description and type",
+      "n": 103,
+      "of": 131,
+      "percent": 78.6
+    },
+    "R1.1-01M": {
+      "unit": "dataset",
+      "evidence": "a licence",
+      "n": 17,
+      "of": 131,
+      "percent": 13.0
+    },
+    "R1.1-02M": {
+      "unit": "dataset",
+      "evidence": "a standard licence (CC, SPDX or OSI URI)",
+      "n": 12,
+      "of": 131,
+      "percent": 9.2
+    },
+    "R1.3-01M": {
+      "unit": "dataset",
+      "evidence": "a metadata standard identified (intent)",
+      "n": 15,
+      "of": 131,
+      "percent": 11.5
+    }
+  },
+  "load_errors": {
+    "dataset.distribution.data_access [missing]": 469,
+    "dataset.distribution.title [missing]": 445,
+    "dataset.distribution.host.title [missing]": 95,
+    "dataset.distribution.host.url [missing]": 59,
+    "cost.title [missing]": 42,
+    "dataset.metadata.language [missing]": 25,
+    "dataset.personal_data [missing]": 24,
+    "dataset.sensitive_data [missing]": 24,
+    "contributor.role [missing]": 23,
+    "dataset.metadata.metadata_standard_id [missing]": 17,
+    "dataset.distribution.available_until [date_from_datetime_parsing]": 4,
+    "dataset.metadata.metadata_standard_id [value_error]": 1,
+    "project.start [date_from_datetime_parsing]": 1,
+    "project.end [date_from_datetime_parsing]": 1,
+    "dataset.dataset_id.identifier [missing]": 1,
+    "dataset.dataset_id [value_error]": 1
+  }
+}

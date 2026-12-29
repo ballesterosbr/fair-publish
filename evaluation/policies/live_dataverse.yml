@@ -1,0 +1,31 @@
+# Live deposit run — the I1 rules, targeting Dataverse.
+#
+# Identical to I1_permissive.yml except for the target. It exists so that the
+# end-to-end run against a live Dataverse installation uses a policy that is
+# already part of the comparison, rather than one written for the occasion.
+#
+# Used against demo.dataverse.org, which is the installation the Dataverse
+# project operates for testing. Records deposited there are real records
+# created through the Native API, on an installation whose contents are
+# periodically cleared.
+
+version: "1.0"
+admission: atomic
+
+organization:
+  affiliation: "Example Research Organisation"
+
+rules:
+  - name: Title length
+    severity: error
+  - name: Description length
+    severity: error
+    config:
+      min_chars: 50
+  - name: License present
+    severity: error
+  - name: Access rights stated
+    severity: warning
+
+targets:
+  - dataverse

@@ -1,0 +1,22 @@
+  [draft created] PsPM-AOB: Eye tracker (including pupillometry) measurements from auditory oddball tasks → id=663206 doi=10.5281/zenodo.663206 policy=1.0
+  [draft created] PsPM-CogSF: SCR, ECG and respiration measurements during mental arithmetic, attention, and rest → id=663210 doi=10.5281/zenodo.663210 policy=1.0
+  [draft created] PsPM-DoxMem1: SCR, ECG and respiration measurements in an RCT using doxycycline/placebo during delay fear conditioning and retention. → id=663212 doi=10.5281/zenodo.663212 policy=1.0
+  [draft created] PsPM-DoxMemP: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US. → id=663214 doi=10.5281/zenodo.663214 policy=1.0
+  [draft created] PsPM-EWO: Eye tracker (including pupillometry) measurements from emotional-words tasks → id=663216 doi=10.5281/zenodo.663216 policy=1.0
+  [draft created] PsPM-FR: SCR, ECG and respiration measurements in a delay fear conditioning task with visual CS and electrical US. → id=663218 doi=10.5281/zenodo.663218 policy=1.0
+  [draft created] PsPM-FSS6B: SCR and PSR measurements in a delay fear conditioning task with somatosensory CS and electrical US → id=663220 doi=10.5281/zenodo.663220 policy=1.0
+  [draft created] PsPM-FSS7B: Inhibiting human aversive memory by transcranial theta-burst stimulation to primary sensory cortex → id=663222 doi=10.5281/zenodo.663222 policy=1.0
+  [draft created] PsPM-LI: SCR, ECG,  PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US. → id=663224 doi=10.5281/zenodo.663224 policy=1.0
+  [draft created] PsPM-LSOA: Pupil size response, SCR, EMG, ECG and respiration measurement from a classical (Pavlovian) discriminant delay fear conditioning task → id=663226 doi=10.5281/zenodo.663226 policy=1.0
+  [draft created] PsPM-PubFe: Pupil size response in a delay fear conditioning procedure with auditory CS and electrical US. → id=663228 doi=10.5281/zenodo.663228 policy=1.0
+  [draft created] PsPM-RRM1-2: SCR, ECG, respiration and eye tracker measurements in response to electric stimulation or visual targets → id=663230 doi=10.5281/zenodo.663230 policy=1.0
+  [draft created] PsPM-RRM3: SCR, ECG and respiration measurement in response to aversive/arousing IAPS pictures, and neutral/aversive sounds → id=663232 doi=10.5281/zenodo.663232 policy=1.0
+  [draft created] PsPM-SC2F: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS, performed during MRI scanning → id=663234 doi=10.5281/zenodo.663234 policy=1.0
+  [draft created] PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US → id=663236 doi=10.5281/zenodo.663236 policy=1.0
+  [draft created] PsPM-SCB2D: Skin conductance response from a delay fear conditioning task with auditory CS (monophones/triads) → id=663238 doi=10.5281/zenodo.663238 policy=1.0
+  [draft created] PsPM-SF: SCR, ECG, PPU and respiration measurements from a delay fear conditioning task with auditory CS (monophones/triads), performed during MRI scanning → id=663240 doi=10.5281/zenodo.663240 policy=1.0
+  [draft created] PsPM-SMD: SCR, EMG, ECG, and respiration measurement in response to auditory startle probes → id=663242 doi=10.5281/zenodo.663242 policy=1.0
+  [draft created] PsPM-SSNA_1-2: Sudomotor Nerve Activity and Skin Conductance Response to 1: Aversive Sounds and 2: Auditory Oddballs → id=663244 doi=10.5281/zenodo.663244 policy=1.0
+  [draft created] PsPM-TC: SCR, ECG, EMG and respiration measurements in a discriminant trace fear conditioning task with visual CS and electrical US. → id=663246 doi=10.5281/zenodo.663246 policy=1.0
+  [draft created] PsPM-VC1F: SCR, ECG, PPU, respiration and pupil measurements delay from a fear conditioning task with visual CS, performed during MRI scanning → id=663248 doi=10.5281/zenodo.663248 policy=1.0
+  [draft created] PsPM-VC7B: SCR and PSR measurements in a delay fear conditioning task with visual CS and electrical US. → id=663250 doi=10.5281/zenodo.663250 policy=1.0
