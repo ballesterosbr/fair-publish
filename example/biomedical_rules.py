@@ -7,7 +7,7 @@ SNOMED CT / MeSH terminology enforcement and patient-data sensitivity annotation
 Usage in .github/policies/fair-policy.yml:
 
     extra_rules:
-      - module: biomedical_rules.py     # path relative to the repository root
+      - module: biomedical_rules.py     # beside the policy file
         class: SnomedCtKeyword
         severity: error
       - module: biomedical_rules.py

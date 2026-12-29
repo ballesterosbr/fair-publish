@@ -142,6 +142,28 @@ def test_an_external_rule_is_loaded_relative_to_the_policy_file(tmp_path):
     assert cfg.rules[0].severity == "error"
 
 
+def test_a_rule_module_beside_the_policy_wins_over_one_in_the_project(tmp_path,
+                                                                     monkeypatch):
+    """A project cannot replace a rule module its organization keeps with the
+    policy by adding a file of the same name where the command runs."""
+    org, project = tmp_path / "org", tmp_path / "project"
+    org.mkdir()
+    project.mkdir()
+    rule = ("class MyRule:\n"
+            "    name = {name!r}\n    severity = 'warning'\n    indicators = ('R1-01M',)\n"
+            "    level = 'dataset'\n"
+            "    def __call__(self, dmp, dataset): ...\n")
+    (org / "mod.py").write_text(rule.format(name="The organization's"))
+    (project / "mod.py").write_text(rule.format(name="The project's"))
+    monkeypatch.chdir(project)
+    cfg = load(write(org, """
+        extra_rules:
+          - module: mod.py
+            class: MyRule
+        """))
+    assert cfg.rules[0].name == "The organization's"
+
+
 # ── what an organization's own rule must declare ────────────────────────────
 #
 # The report prints each verdict's level and indicators. A rule that leaves them

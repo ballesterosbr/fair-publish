@@ -38,6 +38,28 @@ def _plan(tmp_path, mutate=None):
 
 
 # ---------------------------------------------------------------------------
+# --policy
+# ---------------------------------------------------------------------------
+
+@pytest.mark.parametrize("command", ["validate", "report", "deposit", "publish"])
+def test_a_policy_file_that_does_not_exist_is_refused(runner, tmp_path, command):
+    """A mistyped path is an error, not a policy-free run under the default rules."""
+    result = runner.invoke(cli, [command, _plan(tmp_path),
+                                 "--policy", str(tmp_path / "no-such-policy.yml")])
+    assert result.exit_code == 2
+    assert "no-such-policy.yml" in result.output
+
+
+def test_without_a_policy_the_default_rules_apply_and_the_command_says_so(
+        runner, tmp_path, monkeypatch):
+    plan = _plan(tmp_path)
+    monkeypatch.chdir(tmp_path)
+    result = runner.invoke(cli, ["validate", plan])
+    assert "No --policy given and no policy.yml here: the default rules apply." \
+        in result.output
+
+
+# ---------------------------------------------------------------------------
 # schema-check
 # ---------------------------------------------------------------------------
 

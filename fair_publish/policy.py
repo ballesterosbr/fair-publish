@@ -103,12 +103,12 @@ def _configure(rule: Rule, config: dict | None) -> None:
 
 def _load_external(module_path: str, class_name: str, severity: str, config: dict,
                    base_dir: Path | None = None) -> Rule:
-    # Support both dotted module names and file paths. A file path is resolved
-    # relative to CWD first, then relative to the policy file's directory, so an
-    # example policy that ships its rule module alongside itself works unchanged.
-    candidates = [Path(module_path)]
-    if base_dir is not None:
-        candidates.append(base_dir / module_path)
+    # Support both dotted module names and file paths. A file path is looked for
+    # beside the policy file first, then relative to the current folder, so a
+    # project cannot replace a rule module its organization keeps with the
+    # policy by adding a file of the same name.
+    candidates = [base_dir / module_path] if base_dir is not None else []
+    candidates.append(Path(module_path))
     file_path = next((p for p in candidates if p.exists()), None)
     try:
         if file_path is not None:

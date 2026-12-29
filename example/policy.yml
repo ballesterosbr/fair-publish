@@ -51,7 +51,7 @@ rules:
 # Domain-specific rules (optional). Uncomment and point to your own module.
 #
 # extra_rules:
-#   - module: biomedical_rules.py     # path relative to the repository root
+#   - module: biomedical_rules.py     # beside this policy file
 #     class: SnomedCtKeyword
 #     severity: error
 #   - module: biomedical_rules.py

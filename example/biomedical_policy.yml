@@ -33,7 +33,7 @@ rules:
 
 # Biomedical domain extensions.
 extra_rules:
-  - module: biomedical_rules.py   # path relative to repository root
+  - module: biomedical_rules.py   # beside this policy file
     class: SnomedCtKeyword
     severity: error
 

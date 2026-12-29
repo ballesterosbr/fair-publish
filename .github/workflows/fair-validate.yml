@@ -6,8 +6,10 @@
 # straight to deployment, trusting that this gate already passed.
 #
 # Institutions host this file alongside fair-deposit.yml in their
-# org-level .github repository:
+# org-level .github repository, with the policy:
 #   MY-ORG/.github  →  .github/workflows/fair-validate.yml
+#                      .github/policies/fair-policy.yml
+# The policy is read from there, never from the project.
 #
 # Project repositories call it:
 #
@@ -30,8 +32,21 @@ on:
         description: "Path to the maDMP JSON file."
         required: true
         type: string
+      policy_repository:
+        description: >
+          Repository that holds the policy, as owner/name. Left unset, the
+          organization's .github repository. The policy is never read from the
+          project.
+        required: false
+        type: string
+        default: ""
+      policy_ref:
+        description: "Branch, tag or commit of that repository. Left unset, its default branch."
+        required: false
+        type: string
+        default: ""
       policy_path:
-        description: "Institution policy YAML. Falls back to built-in defaults if absent."
+        description: "Path of the policy file in that repository."
         required: false
         type: string
         default: ".github/policies/fair-policy.yml"
@@ -48,6 +63,10 @@ on:
         required: false
         type: string
         default: ""
+    secrets:
+      policy_token:
+        description: "A token that can read the policy repository, needed only if it is private."
+        required: false
     outputs:
       passed:
         description: "True if all error-level rules passed."
@@ -77,6 +96,43 @@ jobs:
           # One requirement: fair-publish, pinned when a version is given.
           pip install $EXTRA "fair-publish${VER:+==$VER}"
 
+      # The policy belongs to the organization, so it is read from the
+      # organization's .github repository, or from the one policy_repository
+      # names, and never from the project. Without it the job stops: the default
+      # rules are not the institution's.
+      - name: Fetch the policy
+        id: policy
+        env:
+          REPO: ${{ inputs.policy_repository }}
+          OWNER: ${{ github.repository_owner }}
+          REF: ${{ inputs.policy_ref }}
+          FILE: ${{ inputs.policy_path }}
+          SERVER: ${{ github.server_url }}
+          TOKEN: ${{ secrets.policy_token }}
+        run: |
+          REPO="${REPO:-$OWNER/.github}"
+          WHERE="$REPO${REF:+ at $REF}"
+          DIR="$RUNNER_TEMP/fair-policy"
+          git init --quiet "$DIR"
+          if [ -n "$TOKEN" ]; then
+            BASIC=$(printf 'x-access-token:%s' "$TOKEN" | base64 | tr -d '\n')
+            echo "::add-mask::$BASIC"
+            git -C "$DIR" config http.extraHeader "Authorization: Basic $BASIC"
+          fi
+          if ! git -C "$DIR" fetch --quiet --depth 1 "$SERVER/$REPO.git" "${REF:-HEAD}"; then
+            echo "::error::Could not read the policy repository $WHERE. If it is private, pass a token that can read it as the policy_token secret."
+            exit 1
+          fi
+          git -C "$DIR" checkout --quiet FETCH_HEAD
+          if [ ! -f "$DIR/$FILE" ]; then
+            echo "::error::No policy at $FILE in $WHERE. The job stops instead of applying the default rules."
+            exit 1
+          fi
+          COMMIT=$(git -C "$DIR" rev-parse --short=12 HEAD)
+          echo "Policy: $FILE in $REPO at $COMMIT"
+          echo "Policy: \`$FILE\` in \`$REPO\` at \`$COMMIT\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "path=$DIR/$FILE" >> "$GITHUB_OUTPUT"
+
       # Structural conformance first, and as its own step, so that a document
       # that is not a maDMP at all fails with that as the reason rather than as
       # a policy rule reading an element the document never had.
@@ -86,9 +142,7 @@ jobs:
       - name: Validate
         id: validate
         run: |
-          POLICY=""
-          [ -f "${{ inputs.policy_path }}" ] && POLICY="--policy ${{ inputs.policy_path }}"
-          if fair-publish validate "${{ inputs.dmp_path }}" $POLICY; then
+          if fair-publish validate "${{ inputs.dmp_path }}" --policy "${{ steps.policy.outputs.path }}"; then
             echo "passed=true"  >> "$GITHUB_OUTPUT"
           else
             echo "passed=false" >> "$GITHUB_OUTPUT"
@@ -96,12 +150,10 @@ jobs:
           fi
 
       - name: Write step summary
-        if: always()
+        if: ${{ always() && steps.policy.outcome == 'success' }}
         run: |
-          POLICY=""
-          [ -f "${{ inputs.policy_path }}" ] && POLICY="--policy ${{ inputs.policy_path }}"
           echo "## FAIR Validation Report" >> "$GITHUB_STEP_SUMMARY"
-          fair-publish report "${{ inputs.dmp_path }}" $POLICY --format json \
+          fair-publish report "${{ inputs.dmp_path }}" --policy "${{ steps.policy.outputs.path }}" --format json \
           | python3 -c "
           import json, sys
           r = json.load(sys.stdin)

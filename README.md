@@ -45,6 +45,15 @@ In your organization's `ORG/.github` repository:
     fair-policy.yml       ← copy and edit example/policy.yml
 ```
 
+The three workflows read the policy from this repository, at its default
+branch, whichever project calls them. They never read it from the project, and
+if it is not there the job stops instead of applying the default rules. A
+project can pin a version of the policy with `policy_ref` (a branch, tag or
+commit), or read it from another repository with `policy_repository`. The
+publish workflow reads the policy again, so a change made to it after a deposit
+applies before anything becomes public. If the `.github` repository is private,
+pass a token that can read it as the `policy_token` secret.
+
 Store the Zenodo personal access token as an organization secret named
 `ZENODO_TOKEN`.
 
@@ -72,6 +81,8 @@ jobs:
 on:
   release:
     types: [published]
+permissions:
+  contents: write
 jobs:
   deposit:
     uses: MY-ORG/.github/.github/workflows/fair-deposit.yml@v1
@@ -90,6 +101,8 @@ on:
       release_tag:
         description: "Release whose drafts to publish, e.g. v1.2.0"
         required: true
+permissions:
+  contents: write
 jobs:
   publish:
     uses: MY-ORG/.github/.github/workflows/fair-publish.yml@v1
@@ -99,6 +112,10 @@ jobs:
     secrets:
       zenodo_token: ${{ secrets.ZENODO_TOKEN }}
 ```
+
+The deposit and publish workflows push a branch and tags to the project, so
+their callers grant `contents: write`. A workflow that another one calls cannot
+have more permissions than its caller.
 
 Commit `dmp.json` (your RDA maDMP) to the repository root. The first release
 creates `zenodo_state.json`, which records the record each dataset received, so
@@ -270,7 +287,7 @@ rule" error.
 ### What the loader checks about each rule
 
 When a policy is read, every rule it selects, built-in or your own, is run on
-six *probe plans* built from the standard ([fair_publish/probes.py](fair_publish/probes.py)):
+six *probe plans* built from the standard ([fair_publish/probes.py](https://github.com/ballesterosbr/fair-publish/blob/main/fair_publish/probes.py)):
 two plans, one with only the required elements and one with an identified
 contact and a funded project, each with an empty, a good and a bad dataset. The
 loader warns when a rule
@@ -288,7 +305,7 @@ and the warning names the element it read so you can tell. Rules that read a
 declared document besides the plan are not probed.
 
 It then checks, for each target the policy names, whether what a rule checks
-reaches the record ([fair_publish/delivery.py](fair_publish/delivery.py)). Each
+reaches the record ([fair_publish/delivery.py](https://github.com/ballesterosbr/fair-publish/blob/main/fair_publish/delivery.py)). Each
 element of the plan is varied on its own: a rule *reads* the element if its
 verdict changes, and a target *writes* it if the metadata its adapter would send
 changes. A rule that reads an element its target does not write can pass while
@@ -406,12 +423,12 @@ that none is missing.
 
 ## The paper's evaluation
 
-[evaluation/](evaluation/) holds the scripts, inputs and results behind the
+[evaluation/](https://github.com/ballesterosbr/fair-publish/tree/main/evaluation) holds the scripts, inputs and results behind the
 paper *FAIR metadata as code: enforcing institutional policy from data management
 plans before deposit*:
 the capability analysis of Table 4, the corpus counts of Table 5, the policy
 replay of Table 6, the three plans it replays, and the evidence of the live
-deposits. Its [README](evaluation/README.md) says which script gives each
+deposits. Its [README](https://github.com/ballesterosbr/fair-publish/blob/main/evaluation/README.md) says which script gives each
 result, and how to fetch the third-party corpus, which is not distributed here,
 by record identifier. The folder is part of this repository and of its archived
 releases, but not of the package published on PyPI.
@@ -446,7 +463,7 @@ FAIR Data Maturity Model does not define. The `result` helper copies the rule's
 name, severity, level and indicators into each verdict:
 
 ```python
-# myorg_rules/biomedical.py
+# biomedical_rules.py, beside the policy file
 from fair_publish.rules import RuleResult, result
 
 class SnomedCtKeyword:
@@ -462,13 +479,18 @@ class SnomedCtKeyword:
                       "No SNOMED CT keyword found.")
 ```
 
-[example/biomedical_rules.py](example/biomedical_rules.py) has a fuller version,
+[example/biomedical_rules.py](https://github.com/ballesterosbr/fair-publish/blob/main/example/biomedical_rules.py) has a fuller version,
 which also accepts MeSH terms.
 
 ```yaml
-# policy.yml
+# fair-policy.yml
 extra_rules:
-  - module: myorg_rules.biomedical
+  - module: biomedical_rules.py
     class: SnomedCtKeyword
     severity: error
 ```
+
+A module given as a file is looked for beside the policy file first, so a
+project cannot replace it with a file of the same name. A dotted name, such as
+`myorg_rules.biomedical`, is imported instead, and must be installed where the
+command runs.

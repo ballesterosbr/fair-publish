@@ -17,6 +17,27 @@ def _fail(message: str) -> None:
     sys.exit(2)
 
 
+def _policy_option(command):
+    """--policy, which must name a file that exists: click refuses one that does
+    not, so a mistyped path cannot pass for the absence of a policy."""
+    return click.option(
+        "--policy", type=click.Path(exists=True, dir_okay=False, path_type=Path),
+        help="Policy file. Left out, policy.yml in the current folder, or the "
+             "default rules if there is none, which the command says.")(command)
+
+
+def _policy(given: Path | None) -> Path:
+    """The policy to apply: the file given, or else policy.yml here. Without
+    either the default rules apply, and the command says so."""
+    if given is not None:
+        return given
+    default = Path("policy.yml")
+    if not default.exists():
+        click.echo("No --policy given and no policy.yml here: the default rules apply.",
+                   err=True)
+    return default
+
+
 @click.group()
 def cli():
     """Policy-enforced FAIR metadata validation and deposit to Zenodo and Dataverse."""
@@ -44,12 +65,12 @@ def schema_check(dmp: Path):
 
 @cli.command()
 @click.argument("dmp", type=click.Path(exists=True, path_type=Path))
-@click.option("--policy", default="policy.yml", show_default=True,
-              type=click.Path(path_type=Path))
+@_policy_option
 @click.option("--skip-schema", is_flag=True, default=False,
               help="Skip RDA schema check (use when schema-check ran as a prior step).")
-def validate(dmp: Path, policy: Path, skip_schema: bool):
+def validate(dmp: Path, policy: Path | None, skip_schema: bool):
     """Validate maDMP against institutional policy. Exit 1 if any error-level rule fails."""
+    policy = _policy(policy)
     try:
         report = validate_file(dmp, policy, skip_schema=skip_schema)
     except ValueError as exc:
@@ -62,14 +83,14 @@ def validate(dmp: Path, policy: Path, skip_schema: bool):
 
 @cli.command()
 @click.argument("dmp", type=click.Path(exists=True, path_type=Path))
-@click.option("--policy", default="policy.yml", show_default=True,
-              type=click.Path(path_type=Path))
+@_policy_option
 @click.option("--format", "fmt", default="text",
               type=click.Choice(["text", "json"]), show_default=True)
 @click.option("--skip-schema", is_flag=True, default=False,
               help="Skip RDA schema check (use when schema-check ran as a prior step).")
-def report(dmp: Path, policy: Path, fmt: str, skip_schema: bool):
+def report(dmp: Path, policy: Path | None, fmt: str, skip_schema: bool):
     """Print validation report without depositing anything."""
+    policy = _policy(policy)
     try:
         r = validate_file(dmp, policy, skip_schema=skip_schema)
     except ValueError as exc:
@@ -108,8 +129,7 @@ def _hold_back_refused(dmp_obj, adapters: dict, admitted: set[str] | None,
 
 @cli.command()
 @click.argument("dmp", type=click.Path(exists=True, path_type=Path))
-@click.option("--policy", default="policy.yml", show_default=True,
-              type=click.Path(path_type=Path))
+@_policy_option
 @click.option("--state", "state_path", default="zenodo_state.json", show_default=True,
               type=click.Path(path_type=Path),
               help="State file of the Zenodo target. Other targets use "
@@ -124,13 +144,14 @@ def _hold_back_refused(dmp_obj, adapters: dict, admitted: set[str] | None,
                    "nothing. Needs no API token.")
 @click.option("--format", "fmt", default="text",
               type=click.Choice(["text", "json"]), show_default=True)
-def deposit(dmp: Path, policy: Path, state_path: Path,
+def deposit(dmp: Path, policy: Path | None, state_path: Path,
             release_tag: str, sandbox: bool, dry_run: bool, fmt: str):
     """Validate, then deposit each admitted dataset as a draft on every target.
 
     Nothing is public until `publish` publishes it. With --dry-run the command
     prints what each target would receive, deposits nothing and needs no token.
     """
+    policy = _policy(policy)
     # --- Validate first ---
     try:
         policy_cfg = load_policy(policy)
@@ -267,8 +288,7 @@ _HELD_BECAUSE = {
 
 @cli.command()
 @click.argument("dmp", type=click.Path(exists=True, path_type=Path))
-@click.option("--policy", default="policy.yml", show_default=True,
-              type=click.Path(path_type=Path))
+@_policy_option
 @click.option("--state", "state_path", default="zenodo_state.json", show_default=True,
               type=click.Path(path_type=Path),
               help="Zenodo state file written by deposit.")
@@ -278,7 +298,7 @@ _HELD_BECAUSE = {
 @click.option("--sandbox", is_flag=True, default=False)
 @click.option("--format", "fmt", default="text",
               type=click.Choice(["text", "json"]), show_default=True)
-def publish(dmp: Path, policy: Path, state_path: Path,
+def publish(dmp: Path, policy: Path | None, state_path: Path,
             release_tag: str, sandbox: bool, fmt: str):
     """Publish the drafts a release deposited, each only if it is unchanged.
 
@@ -287,6 +307,7 @@ def publish(dmp: Path, policy: Path, state_path: Path,
     dataset held on one target is held on all, and under atomic admission
     nothing is published while any draft is held. Publishing cannot be undone.
     """
+    policy = _policy(policy)
     try:
         policy_cfg = load_policy(policy)
         report_obj = validate_file(dmp, policy)

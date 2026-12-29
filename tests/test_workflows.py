@@ -2,8 +2,9 @@
 
 What can go wrong in them is mostly shell and git, so each ``run:`` step runs
 with bash in a clone checked out on a tag, as actions/checkout leaves a
-release, against a bare repository standing in for GitHub. ``uses:`` steps are
-skipped, ``pip`` installs nothing, ``fair-publish`` is the real command line
+release, against a bare repository standing in for GitHub. The policy is in
+another bare repository, the organization's .github repository. ``uses:`` steps
+are skipped, ``pip`` installs nothing, ``fair-publish`` is the real command line
 with a target that keeps its drafts in memory, and ``python3`` is the version
 the workflow sets up.
 """
@@ -110,6 +111,19 @@ FAKE_PIP = '''#!/bin/sh
 echo "$*" >> "$FAKE_PIP_LOG"
 '''
 
+EXAMPLE_POLICY = (ROOT / "example" / "policy.yml").read_text()
+
+#: The example policy with a version, which each state entry records.
+def versioned(version: str) -> str:
+    return f'version: "{version}"\n' + EXAMPLE_POLICY
+
+#: The example policy with funding raised from a warning to an error. The
+#: example plan declares no awarded funding, so it fails this policy.
+STRICT_POLICY = EXAMPLE_POLICY.replace(
+    "  - name: Funding/grant present\n    severity: warning",
+    "  - name: Funding/grant present\n    severity: error")
+assert STRICT_POLICY != EXAMPLE_POLICY
+
 
 def _quiet_git_env(home: Path) -> dict[str, str]:
     """Git with no user or system configuration, and its messages in English."""
@@ -118,8 +132,9 @@ def _quiet_git_env(home: Path) -> dict[str, str]:
 
 
 class Project:
-    """A bare repository standing in for GitHub, holding the example plan and
-    policy on main, and a working clone to make releases from."""
+    """A bare repository standing in for GitHub, holding the example plan on
+    main, and a working clone to make releases from. The policy is in another
+    one, the organization's .github repository, as the README sets it up."""
 
     def __init__(self, tmp: Path):
         self.tmp = tmp
@@ -130,13 +145,19 @@ class Project:
         self.git("init", "--quiet", "--bare", "-b", "main", str(self.origin))
         self.git("init", "--quiet", "-b", "main", str(self.seed))
         shutil.copy(ROOT / "example" / "dmp.json", self.seed / "dmp.json")
-        (self.seed / ".github" / "policies").mkdir(parents=True)
-        shutil.copy(ROOT / "example" / "policy.yml",
-                    self.seed / ".github" / "policies" / "fair-policy.yml")
         self.git("-C", self.seed, "add", "-A")
-        self.commit("The plan and the policy")
+        self.commit("The plan")
         self.git("-C", self.seed, "remote", "add", "origin", str(self.origin))
         self.git("-C", self.seed, "push", "--quiet", "origin", "main")
+        # The folder stands in for https://github.com, where the organization's
+        # .github repository holds the policy.
+        self.server = tmp / "github"
+        self.policy_origin = self.server / "example-org" / ".github.git"
+        self.policy_seed = tmp / "policy-seed"
+        self.git("init", "--quiet", "--bare", "-b", "main", str(self.policy_origin))
+        self.git("init", "--quiet", "-b", "main", str(self.policy_seed))
+        self.git("-C", self.policy_seed, "remote", "add", "origin", str(self.policy_origin))
+        self.set_policy(EXAMPLE_POLICY)
         self.jobs = 0
 
     def git(self, *args, check=True) -> str:
@@ -151,6 +172,22 @@ class Project:
 
     def commit(self, message: str) -> None:
         self.git("-C", self.seed, "commit", "--quiet", "--allow-empty", "-m", message)
+
+    def set_policy(self, text: str | None) -> None:
+        """Commit the organization's policy, or remove it with None, and push."""
+        path = self.policy_seed / ".github" / "policies" / "fair-policy.yml"
+        if text is None:
+            path.unlink()
+        else:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text)
+        self.git("-C", self.policy_seed, "add", "-A")
+        self.git("-C", self.policy_seed, "commit", "--quiet", "-m", "Change the policy")
+        self.git("-C", self.policy_seed, "push", "--quiet", "origin", "main")
+
+    def tag_policy(self, tag: str) -> None:
+        self.git("-C", self.policy_seed, "tag", tag)
+        self.git("-C", self.policy_seed, "push", "--quiet", "origin", tag)
 
     def change_plan(self, change) -> None:
         """Edit dmp.json on main and push it, as an author would."""
@@ -187,10 +224,11 @@ class Project:
         return int(self.git("-C", self.origin, "rev-list", "--count", branch))
 
     def run(self, workflow: str, *, ref: str, inputs: dict, ref_name: str | None = None,
-            env: dict | None = None) -> "Job":
+            env: dict | None = None, secrets: dict | None = None) -> "Job":
         self.jobs += 1
         job = Job(workflow, self, self.tmp / f"job{self.jobs}", ref=ref,
-                  ref_name=ref_name or ref, inputs=inputs, env=env or {})
+                  ref_name=ref_name or ref, inputs=inputs, env=env or {},
+                  secrets=secrets or {})
         job.run()
         return job
 
@@ -201,7 +239,7 @@ class Job:
     EXPRESSION = re.compile(r"\$\{\{\s*(.*?)\s*\}\}")
 
     def __init__(self, workflow: str, project: Project, tmp: Path, *, ref: str,
-                 ref_name: str, inputs: dict, env: dict):
+                 ref_name: str, inputs: dict, env: dict, secrets: dict):
         doc = yaml.safe_load((WORKFLOWS / workflow).read_text())
         on = doc.get("on", doc.get(True))      # YAML 1.1 reads the key `on` as True
         declared = on["workflow_call"]["inputs"]
@@ -214,8 +252,10 @@ class Job:
         assert not missing, f"{workflow} requires {missing}"
         (_, self.job), = doc["jobs"].items()
         self.github = {"ref_name": ref_name, "repository": "example-org/project",
-                       "server_url": "https://github.com", "run_id": "1"}
-        self.secrets = {"zenodo_token": "not-a-token", "GITHUB_TOKEN": "not-a-token"}
+                       "repository_owner": "example-org",
+                       "server_url": project.server.as_uri(), "run_id": "1"}
+        self.secrets = {"zenodo_token": "not-a-token", "GITHUB_TOKEN": "not-a-token",
+                        **secrets}
         self.outputs: dict[str, dict[str, str]] = {}
         self.outcomes: dict[str, str] = {}
         self.steps: list[tuple[str, int, str, str]] = []
@@ -351,9 +391,10 @@ def project(tmp_path) -> Project:
     return project
 
 
-def deposit(project: Project, tag: str, env: dict | None = None, **inputs) -> Job:
+def deposit(project: Project, tag: str, env: dict | None = None,
+            secrets: dict | None = None, **inputs) -> Job:
     return project.run("fair-deposit.yml", ref=tag,
-                       inputs={"dmp_path": "dmp.json", **inputs}, env=env)
+                       inputs={"dmp_path": "dmp.json", **inputs}, env=env, secrets=secrets)
 
 
 # ---------------------------------------------------------------------------
@@ -415,6 +456,69 @@ def test_a_pinned_version_is_one_requirement(project):
 
 
 # ---------------------------------------------------------------------------
+# The policy, read from the organization's .github repository
+# ---------------------------------------------------------------------------
+
+def test_the_policy_comes_from_the_organization_even_if_the_project_has_one(project):
+    """A project cannot replace its organization's policy with a file of its own."""
+    project.set_policy(versioned("organization"))
+    own = project.seed / ".github" / "policies" / "fair-policy.yml"
+    own.parent.mkdir(parents=True)
+    own.write_text(versioned("project"))
+    project.git("-C", project.seed, "add", "-A")
+    project.release("v1.1.0")
+    job = deposit(project, "v1.1.0")
+    assert job.succeeded, job.report()
+    assert {e["policy_version"] for e in project.state().values()} == {"organization"}
+
+
+def test_without_the_policy_the_job_stops_and_deposits_nothing(project):
+    """The default rules are not the institution's, so they never stand in for
+    a policy that is missing."""
+    project.set_policy(None)
+    job = deposit(project, "v1.0.0")
+    assert not job.succeeded
+    assert not job.ran("Deposit datasets as drafts")
+    assert ("No policy at .github/policies/fair-policy.yml in example-org/.github"
+            in job.report())
+    assert job.events() == []
+
+
+def test_a_policy_repository_that_cannot_be_read_stops_the_job(project):
+    job = deposit(project, "v1.0.0", policy_repository="example-org/policies")
+    assert not job.succeeded
+    assert "Could not read the policy repository example-org/policies" in job.report()
+    assert job.events() == []
+
+
+def test_policy_ref_pins_the_version_of_the_policy(project):
+    """Left unset, the default branch: the policy as the organization has it now."""
+    project.set_policy(versioned("2026-a"))
+    project.tag_policy("policy-2026-a")
+    project.set_policy(versioned("2026-b"))
+    assert deposit(project, "v1.0.0", policy_ref="policy-2026-a").succeeded
+    assert {e["policy_version"] for e in project.state().values()} == {"2026-a"}
+    project.release("v1.1.0")
+    assert deposit(project, "v1.1.0").succeeded
+    assert {e["policy_version"] for e in project.state().values()} == {"2026-b"}
+
+
+def test_the_summary_names_the_policy_and_its_commit(project):
+    job = deposit(project, "v1.0.0")
+    commit = project.git("-C", project.policy_origin, "rev-parse", "--short=12",
+                         "main").strip()
+    assert (f"Policy: `.github/policies/fair-policy.yml` in `example-org/.github` "
+            f"at `{commit}`") in job.summary.read_text()
+
+
+def test_a_token_for_the_policy_repository_stays_out_of_the_log(project):
+    """A private .github repository is read with policy_token, which is never printed."""
+    job = deposit(project, "v1.0.0", secrets={"policy_token": "secret-token-1234"})
+    assert job.succeeded, job.report()
+    assert "secret-token-1234" not in job.report()
+
+
+# ---------------------------------------------------------------------------
 # fair-publish.yml
 # ---------------------------------------------------------------------------
 
@@ -464,6 +568,17 @@ def test_an_earlier_release_finds_its_drafts_replaced(project):
     assert "no draft of it was deposited from this release" in job.summary.read_text()
 
 
+def test_a_policy_tightened_after_the_deposit_applies_before_publication(project):
+    """Publication reads the policy as it is now, so a rule the organization
+    raised to an error since the deposit stops the drafts from becoming public."""
+    assert deposit(project, "v1.0.0").succeeded
+    project.set_policy(STRICT_POLICY)
+    job = publish(project, "v1.0.0")
+    assert not job.succeeded
+    assert not [e for e in job.events() if "published" in e]
+    assert "Funding/grant present" in job.report()
+
+
 def test_publishing_before_any_deposit_says_there_is_nothing_to_publish(project):
     job = publish(project, "v1.0.0")
     assert not job.succeeded
@@ -485,6 +600,15 @@ def test_a_plan_that_passes_the_policy_passes_the_gate(project):
     assert job.succeeded, job.report()
     assert job.outputs["validate"]["passed"] == "true"
     assert "✅ **PASSED**" in job.summary.read_text()
+
+
+def test_the_gate_applies_the_policy_of_the_organization(project):
+    """A rule the organization raises to an error stops a plan that passed before."""
+    assert validate(project).succeeded
+    project.set_policy(STRICT_POLICY)
+    job = validate(project)
+    assert not job.succeeded
+    assert "Funding/grant present" in job.summary.read_text()
 
 
 def test_a_plan_that_fails_the_policy_is_stopped_and_the_summary_says_why(project):
