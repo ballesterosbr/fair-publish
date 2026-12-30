@@ -2,11 +2,12 @@
 
 What can go wrong in them is mostly shell and git, so each ``run:`` step runs
 with bash in a clone checked out on a tag, as actions/checkout leaves a
-release, against a bare repository standing in for GitHub. The policy is in
-another bare repository, the organization's .github repository. ``uses:`` steps
-are skipped, ``pip`` installs nothing, ``fair-publish`` is the real command line
-with a target that keeps its drafts in memory, and ``python3`` is the version
-the workflow sets up.
+release, against a bare repository standing in for GitHub. Like GitHub, it
+refuses the job's token a ref on a commit whose workflow files differ from
+main's. The policy is in another bare repository, the organization's .github
+repository. ``uses:`` steps are skipped, ``pip`` installs nothing,
+``fair-publish`` is the real command line with a target that keeps its drafts
+in memory, and ``python3`` is the version the workflow sets up.
 """
 
 from __future__ import annotations
@@ -67,6 +68,12 @@ def log(**event):
         f.write(json.dumps(event) + "\\n")
 
 
+def public():
+    """The records published so far, by any job of the project."""
+    path = os.environ["FAKE_PUBLIC"]
+    return set(open(path).read().split()) if os.path.exists(path) else set()
+
+
 class Target:
     def refusals(self, dmp, *, only_datasets=None):
         return {}
@@ -90,6 +97,8 @@ class Target:
             entry = state.get(key) or {}
             if entry.get("plan_version") != version_tag:
                 checks.append(DraftCheck(key, "", "missing", []))
+            elif entry["record_id"] in public():
+                checks.append(DraftCheck(key, entry["record_id"], "published"))
             elif key in HELD:
                 checks.append(DraftCheck(key, entry["record_id"], "differs", [
                     "license: deposited 'cc-by-4.0', the draft has 'cc0-1.0'"]))
@@ -99,6 +108,8 @@ class Target:
 
     def publish_draft(self, record):
         log(published=record)
+        with open(os.environ["FAKE_PUBLIC"], "a") as f:
+            f.write(record + "\\n")
         return "10.5072/zenodo." + record
 
 
@@ -124,6 +135,43 @@ STRICT_POLICY = EXAMPLE_POLICY.replace(
     "  - name: Funding/grant present\n    severity: error")
 assert STRICT_POLICY != EXAMPLE_POLICY
 
+#: The project's own workflow, which calls fair-deposit.yml as the README shows.
+CALLER = """\
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  deposit:
+    uses: example-org/.github/.github/workflows/fair-deposit.yml@v1
+    with:
+      dmp_path: dmp.json
+      fair_publish_version: "0.1.0"
+    secrets:
+      zenodo_token: ${{ secrets.ZENODO_TOKEN }}
+"""
+
+#: What GitHub does with a push made with a workflow's token, which cannot have
+#: the `workflows` permission: it refuses a ref on a commit whose workflow files
+#: are new or changed with respect to the default branch. Seen in the
+#: end-to-end test on GitHub on 30 Dec 2026, where a tag on the release commit
+#: was refused once main had changed a workflow, and a new branch whose only
+#: file is the state was accepted. The job's steps run with GITHUB_ACTIONS=true,
+#: as on a runner. The pushes that set up the project do not.
+GITHUB_WORKFLOW_RULE = r"""#!/bin/sh
+[ "$GITHUB_ACTIONS" = true ] || exit 0
+refused=0
+while read -r old new ref; do
+  commit=$(git rev-parse --verify --quiet "$new^{commit}") || continue
+  for file in $(git diff --name-only --no-renames --diff-filter=AM main "$commit" -- .github/workflows); do
+    echo "refusing to allow a GitHub App to create or update workflow \`$file\` without \`workflows\` permission" >&2
+    refused=1
+  done
+done
+exit $refused
+"""
+
 
 def _quiet_git_env(home: Path) -> dict[str, str]:
     """Git with no user or system configuration, and its messages in English."""
@@ -143,8 +191,14 @@ class Project:
         self.origin = tmp / "origin.git"
         self.seed = tmp / "seed"
         self.git("init", "--quiet", "--bare", "-b", "main", str(self.origin))
+        hook = self.origin / "hooks" / "pre-receive"
+        hook.write_text(GITHUB_WORKFLOW_RULE)
+        hook.chmod(0o755)
         self.git("init", "--quiet", "-b", "main", str(self.seed))
         shutil.copy(ROOT / "example" / "dmp.json", self.seed / "dmp.json")
+        caller = self.seed / ".github" / "workflows" / "deposit.yml"
+        caller.parent.mkdir(parents=True)
+        caller.write_text(CALLER)
         self.git("-C", self.seed, "add", "-A")
         self.commit("The plan")
         self.git("-C", self.seed, "remote", "add", "origin", str(self.origin))
@@ -198,6 +252,15 @@ class Project:
         self.git("-C", self.seed, "commit", "--quiet", "-am", "Edit the plan")
         self.git("-C", self.seed, "push", "--quiet", "origin", "main")
 
+    def change_workflows(self) -> None:
+        """Change the project's workflow on main and push it, as the end-to-end
+        test did on 30 Dec 2026 when it moved to a newer fair-publish after
+        its release."""
+        path = self.seed / ".github" / "workflows" / "deposit.yml"
+        path.write_text(path.read_text().replace('"0.1.0"', '"0.1.1"'))
+        self.git("-C", self.seed, "commit", "--quiet", "-am", "Install fair-publish 0.1.1")
+        self.git("-C", self.seed, "push", "--quiet", "origin", "main")
+
     def release(self, tag: str) -> None:
         """What a PI does: tag main and push the tag. A first release needs no commit."""
         if tag != "v1.0.0":
@@ -212,6 +275,9 @@ class Project:
 
     def tags(self) -> list[str]:
         return self.git("-C", self.origin, "tag").split()
+
+    def tag_message(self, tag: str) -> str:
+        return self.git("-C", self.origin, "tag", "-l", "--format=%(contents)", tag)
 
     def files_on(self, branch: str) -> list[str]:
         return self.git("-C", self.origin, "ls-tree", "-r", "--name-only", branch).split()
@@ -288,10 +354,12 @@ class Job:
 
         self.env = {**_quiet_git_env(project.home),
                     "PATH": f"{bin_dir}{os.pathsep}{os.environ['PATH']}",
+                    "GITHUB_ACTIONS": "true",
                     "RUNNER_TEMP": str(tmp / "runner"),
                     "GITHUB_WORKSPACE": str(self.work),
                     "GITHUB_STEP_SUMMARY": str(self.summary),
                     "FAKE_LOG": str(self.log), "FAKE_PIP_LOG": str(self.pip_log),
+                    "FAKE_PUBLIC": str(project.tmp / "public.txt"),
                     **env}
 
     def _setup_python(self) -> str:
@@ -449,6 +517,25 @@ def test_the_summary_lists_the_drafts(project):
     assert f"State files: branch `{STATE_BRANCH}`" in summary
 
 
+def test_the_status_tag_is_on_the_state_commit_and_names_the_release(project):
+    """Not on the release commit, which GitHub may refuse to tag (next test)."""
+    job = deposit(project, "v1.0.0")
+    assert job.succeeded, job.report()
+    assert project.rev("deposited/v1.0.0^{commit}") == project.rev(STATE_BRANCH)
+    assert (f"Release commit: {project.rev('v1.0.0^{commit}')}"
+            in project.tag_message("deposited/v1.0.0"))
+
+
+def test_a_release_behind_a_changed_workflow_is_marked_deposited(project):
+    """The release commit keeps the workflow files main has changed since, and
+    GitHub refuses the job's token a tag on it: "refusing to allow a GitHub App
+    to create or update workflow ... without `workflows` permission"."""
+    project.change_workflows()
+    job = deposit(project, "v1.0.0")
+    assert job.succeeded, job.report()
+    assert "deposited/v1.0.0" in project.tags()
+
+
 def test_a_pinned_version_is_one_requirement(project):
     """`fair-publish==0.1.0 0.1.0` would make pip look for a package named 0.1.0."""
     job = deposit(project, "v1.0.0", fair_publish_version="0.1.0")
@@ -541,6 +628,33 @@ def test_drafts_that_still_match_are_published_and_the_release_tagged(project):
     assert f"| zenodo | {key} | 10.5072/zenodo.100 |" in job.summary.read_text()
 
 
+def test_publication_after_main_changed_a_workflow_tags_the_release(project):
+    """The end-to-end test on GitHub on 30 Dec 2026: main moved to a newer
+    fair-publish after the release, the drafts were published, and the tag on
+    the release commit was refused."""
+    assert deposit(project, "v1.0.0").succeeded
+    project.change_workflows()
+    job = publish(project, "v1.0.0")
+    assert job.succeeded, job.report()
+    assert project.rev("published/v1.0.0^{commit}") == project.rev(STATE_BRANCH)
+    assert (f"Release commit: {project.rev('v1.0.0^{commit}')}"
+            in project.tag_message("published/v1.0.0"))
+
+
+def test_publishing_again_once_every_draft_is_public_tags_the_release(project):
+    """Run again after a run that published the drafts but did not tag the
+    release, the job publishes nothing, says the records are public, and tags it."""
+    assert deposit(project, "v1.0.0").succeeded
+    key = next(iter(project.state()))
+    assert publish(project, "v1.0.0").succeeded
+    project.git("-C", project.origin, "tag", "-d", "published/v1.0.0")
+    again = publish(project, "v1.0.0")
+    assert again.succeeded, again.report()
+    assert again.events() == [], "nothing is published twice"
+    assert f"| zenodo | {key} | already public, record 100 |" in again.summary.read_text()
+    assert "published/v1.0.0" in project.tags()
+
+
 def test_a_changed_draft_is_held_and_the_summary_says_what_changed(project):
     """An edit made on the repository would reach the public record without
     passing the policy, so the job fails and names the change."""
@@ -577,6 +691,7 @@ def test_a_policy_tightened_after_the_deposit_applies_before_publication(project
     assert not job.succeeded
     assert not [e for e in job.events() if "published" in e]
     assert "Funding/grant present" in job.report()
+    assert "fair-publish stopped before writing its result." in job.summary.read_text()
 
 
 def test_publishing_before_any_deposit_says_there_is_nothing_to_publish(project):

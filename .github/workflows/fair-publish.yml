@@ -15,6 +15,8 @@
 # change made to the policy since the deposit applies before anything is
 # public. Once every admitted dataset of the release is public it tags
 #   published/<release-tag>          e.g. published/v1.2.0
+# on the commit of the state branch it read, with the release commit in the
+# message. fair-deposit.yml places its tag the same way, and says why.
 #
 # Institutions host this file in their org-level .github repository.
 # Project repositories call it from a workflow they run by hand
@@ -205,6 +207,7 @@ jobs:
           echo "path=$DIR/$FILE" >> "$GITHUB_OUTPUT"
 
       - name: Fetch the state files
+        id: state
         run: |
           BRANCH="${{ inputs.state_branch }}"
           FOUND=0
@@ -217,6 +220,7 @@ jobs:
           git fetch --quiet origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
           # Every file of the branch, at its own path: it holds only state.
           git checkout "origin/$BRANCH" -- .
+          echo "commit=$(git rev-parse "refs/remotes/origin/$BRANCH")" >> "$GITHUB_OUTPUT"
 
       # The command exits non-zero while a draft is held or a publication
       # failed. The steps after this one still report what happened, and the
@@ -239,8 +243,8 @@ jobs:
             --format json > "$RUNNER_TEMP/publish.json" || STATUS=$?
           cat "$RUNNER_TEMP/publish.json"
           echo "exit_code=$STATUS" >> "$GITHUB_OUTPUT"
-          # Stopped before reading any draft (a plan that no longer passes, for
-          # instance), the command writes no JSON and has published nothing.
+          # The command writes its JSON at the end. Stopped before that, by a
+          # plan that no longer passes for instance, it writes none.
           PUBLISHED=$(python3 - "$RUNNER_TEMP/publish.json" <<'PY'
           import json, sys
           text = open(sys.argv[1]).read()
@@ -259,12 +263,15 @@ jobs:
           print(f"## Publication of release `{os.environ['RELEASE']}`")
           text = open(sys.argv[1]).read()
           if not text.strip():
-              print("fair-publish stopped before reading any draft, and published "
-                    "nothing. The job log says why.")
+              print("fair-publish stopped before writing its result. The job log says why.")
               sys.exit()
           result = json.loads(text)
           rows = [(target, key, public) for target, records in result["published"].items()
                   for key, public in records.items()]
+          # Public before this run, published by an earlier one or by hand.
+          rows += [(target, check["key"], "already public, record " + check["record"])
+                   for target, checks in result["checks"].items() for check in checks
+                   if check["status"] == "published"]
           if rows:
               print("| Target | Dataset ID | Public record |")
               print("|--------|------------|---------------|")
@@ -291,6 +298,8 @@ jobs:
       - name: Create publication status tag
         id: tag
         if: steps.publish.outputs.exit_code == '0'
+        env:
+          STATE_COMMIT: ${{ steps.state.outputs.commit }}
         run: |
           STATUS_TAG="published/${{ inputs.release_tag }}"
           echo "status_tag=$STATUS_TAG" >> "$GITHUB_OUTPUT"
@@ -300,7 +309,10 @@ jobs:
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git tag -a "$STATUS_TAG" -m "Published the drafts of ${{ inputs.release_tag }}"
+          # On the state commit read above, not on the release commit, which
+          # GitHub may refuse to tag (fair-deposit.yml says why).
+          git tag -a "$STATUS_TAG" "$STATE_COMMIT" -m "Published the drafts of ${{ inputs.release_tag }}
+          Release commit: $(git rev-parse HEAD)"
           git push --quiet origin "$STATUS_TAG"
 
       - name: Notify by email

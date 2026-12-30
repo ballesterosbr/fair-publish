@@ -123,6 +123,11 @@ that later releases update it rather than create another. The pipeline keeps it
 on a branch of its own, `fair-publish-state`, which holds nothing else: a
 release runs on a tag, not on a branch, and `main` is protected (step 3).
 
+The tags `deposited/<tag>` and `published/<tag>` are on that branch's commits,
+and their message names the release commit. GitHub does not let a workflow tag
+a commit whose workflow files differ from those on `main`, as a release's do
+once `main` has changed one of them.
+
 **Step 3 — Configure branch protection (required)**
 
 > **This step is essential.** Without it, a PI can create a release from a

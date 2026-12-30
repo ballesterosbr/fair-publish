@@ -20,7 +20,12 @@
 #   - Creates an annotated git tag that marks the release as deposited:
 #       deposited/<release-tag>          e.g. deposited/v1.2.0
 #     This makes the deposit history visible in the git log and queryable
-#     via the GitHub API without asking the repositories.
+#     via the GitHub API without asking the repositories. The tag is on the
+#     commit of the state branch that records the deposit, and its message
+#     names the release commit. GitHub refuses a workflow's token a tag on a
+#     commit whose workflow files differ from those of the default branch, as
+#     the release commit's do once the default branch has changed one of
+#     them, and the state branch holds no workflow file.
 #
 # Institutions host this file in their org-level .github repository, with
 # the policy (.github/policies/fair-policy.yml), which is read from there and
@@ -249,6 +254,7 @@ jobs:
       # Also after a deposit that failed part-way, whose state file lists the
       # records made before the failure; never when no deposit was attempted.
       - name: Save the state files
+        id: state
         if: ${{ !cancelled() && (steps.deposit.outcome == 'success' || steps.deposit.outcome == 'failure') }}
         run: |
           BRANCH="${{ inputs.state_branch }}"
@@ -271,7 +277,9 @@ jobs:
           git -C "$STATE" diff --cached --quiet || \
             git -C "$STATE" commit --quiet -m "State after depositing ${{ github.ref_name }}"
           if git -C "$STATE" rev-parse --verify --quiet HEAD > /dev/null; then
-            git push --quiet origin "$(git -C "$STATE" rev-parse HEAD):refs/heads/$BRANCH"
+            COMMIT=$(git -C "$STATE" rev-parse HEAD)
+            git push --quiet origin "$COMMIT:refs/heads/$BRANCH"
+            echo "commit=$COMMIT" >> "$GITHUB_OUTPUT"
           fi
 
       # ── Deposit status tag ────────────────────────────────────────────────
@@ -279,11 +287,14 @@ jobs:
       # visible in the git log and queryable via the GitHub API
       # (GET /repos/{owner}/{repo}/git/refs/tags/deposited/). The records are
       # drafts: none is public until it is published.
-      # The tag message carries the draft record entries for quick inspection.
+      # The tag is on the state commit saved above, not on the release commit,
+      # which GitHub may refuse to tag (see the top of this file). Its message
+      # names the release commit and carries the draft record entries.
       - name: Create deposit status tag
         id: tag
         env:
           DRAFTS: ${{ steps.deposit.outputs.draft_records }}
+          STATE_COMMIT: ${{ steps.state.outputs.commit }}
         run: |
           STATUS_TAG="deposited/${{ github.ref_name }}"
           echo "status_tag=$STATUS_TAG" >> "$GITHUB_OUTPUT"
@@ -295,7 +306,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git tag -a "$STATUS_TAG" -m "Deposited ${{ github.ref_name }} as draft records
+          git tag -a "$STATUS_TAG" "$STATE_COMMIT" -m "Deposited ${{ github.ref_name }} as draft records
+          Release commit: $(git rev-parse HEAD)
           Records: $DRAFTS"
           git push --quiet origin "$STATUS_TAG"
 
