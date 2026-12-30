@@ -1,0 +1,36 @@
+# The policy the fair-publish workflows apply to every repository of this
+# account that calls them. It is the example policy of fair-publish, with a
+# version, and serves an end-to-end test of the workflows.
+version: "e2e-dv-1"
+
+rules:
+  # Blocking: identity, access, license consistency, retrievability
+  - name: Creator ORCID present
+    severity: error
+  - name: Access rights stated
+    severity: error
+  - name: Open access has license
+    severity: error
+  - name: Distribution present
+    severity: error
+
+  # Advisory
+  - name: License present
+    severity: warning
+  - name: License recognized (SPDX)
+    severity: warning
+  - name: At least one subject keyword
+    severity: warning
+  - name: Description length
+    severity: warning
+    config:
+      min_chars: 150
+  - name: Title length
+    severity: warning
+  - name: Funding/grant present
+    severity: warning
+  - name: Non-proprietary file formats
+    severity: warning
+
+targets:
+  - dataverse

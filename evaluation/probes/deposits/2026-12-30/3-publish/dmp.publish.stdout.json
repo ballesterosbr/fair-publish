@@ -1,0 +1,28 @@
+{
+  "release": "v1.0.0",
+  "stopped": false,
+  "published": {
+    "dataverse": {
+      "synthetic-sensor-readings-a": "doi:10.70122/FK2/QIAJC4",
+      "synthetic-sensor-readings-b": "doi:10.70122/FK2/CYER5F"
+    }
+  },
+  "held": {},
+  "failed": {},
+  "checks": {
+    "dataverse": [
+      {
+        "key": "synthetic-sensor-readings-a",
+        "record": "doi:10.70122/FK2/QIAJC4",
+        "status": "matches",
+        "differences": []
+      },
+      {
+        "key": "synthetic-sensor-readings-b",
+        "record": "doi:10.70122/FK2/CYER5F",
+        "status": "matches",
+        "differences": []
+      }
+    ]
+  }
+}

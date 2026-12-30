@@ -17,6 +17,7 @@ import io
 import os
 import re
 import sys
+import time
 from typing import Any
 
 import requests
@@ -498,11 +499,21 @@ class DataverseAdapter:
             checks.append(DraftCheck(key, pid, "differs" if found else "matches", found))
         return checks
 
+    #: How many times, and how many seconds apart, publish_draft reads a dataset
+    #: whose publication Dataverse finishes in the background: two minutes.
+    publish_reads = 60
+    publish_poll = 2.0
+
     def publish_draft(self, record: str) -> str:
         """Publish one draft as a major version and return its persistent id.
 
         This cannot be undone. A dataset in a collection that is itself
         unpublished cannot be published, and the server says so.
+
+        An installation that runs a workflow before publishing answers 202 and
+        finishes in the background, as demo.dataverse.org (6.13.1) does. The
+        dataset then counts as published only once its latest version reads as
+        released.
         """
         try:
             resp = self.session.post(
@@ -512,7 +523,32 @@ class DataverseAdapter:
             resp.raise_for_status()
         except RequestException as exc:
             raise PublishError(f"Dataverse did not publish draft {record}: {exc}", {}) from exc
+        if resp.status_code == 202:
+            self._wait_until_released(record)
         return record
+
+    def _wait_until_released(self, record: str) -> None:
+        seen = ""
+        for attempt in range(self.publish_reads):
+            if attempt:
+                time.sleep(self.publish_poll)
+            try:
+                resp = self.session.get(
+                    self._url("/datasets/:persistentId/versions/:latest"),
+                    params={"persistentId": record}, headers=self._headers(), timeout=30)
+                resp.raise_for_status()
+                state = resp.json()["data"]["versionState"]
+            except (RequestException, ValueError, KeyError, TypeError) as exc:
+                seen = f"it could not be read ({exc})"
+                continue
+            if state == "RELEASED":
+                return
+            seen = f"its latest version is still {state}"
+        waited = self.publish_reads * self.publish_poll
+        raise PublishError(
+            f"Dataverse accepted the publication of {record} and finishes it in the "
+            f"background, but after {waited:.0f} s {seen}. Run publish again later: "
+            f"a dataset published by then is reported as already public.", {})
 
     def refusals(self, dmp: Any, *, only_datasets: set[str] | None = None) -> dict[str, str]:
         """The datasets this installation could receive only degraded, with the reason.

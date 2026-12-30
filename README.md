@@ -260,6 +260,13 @@ replaces the metadata of a draft that is not public yet. The command exits
 non-zero while anything is held, and `--format json` gives the same result for a
 script to read.
 
+Some Dataverse installations finish a publication in the background, as
+demo.dataverse.org does. The server accepts the request and releases the dataset
+a few seconds later. `publish` reads such a dataset back until it is released,
+for up to two minutes, and only then reports it as published. A dataset still
+unreleased by then is reported as not published, with the reason, and running
+the command again later reports it as already public once it is.
+
 ## The rule catalog
 
 A policy selects rules **by name** from this catalog; the names below are what

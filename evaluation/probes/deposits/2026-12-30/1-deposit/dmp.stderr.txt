@@ -1,0 +1,2 @@
+  [draft created] Synthetic sensor readings, test series A → pid=doi:10.70122/FK2/QIAJC4 policy=e2e-dv-1
+  [draft created] Synthetic sensor readings, test series B → pid=doi:10.70122/FK2/CYER5F policy=e2e-dv-1

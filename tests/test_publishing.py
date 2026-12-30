@@ -336,3 +336,51 @@ def test_publishing_a_dataverse_draft_makes_a_major_version():
     [call] = session.calls
     assert call.url.endswith("/api/v1/datasets/:persistentId/actions/:publish")
     assert call.params == {"persistentId": PID, "type": "major"}
+    assert not session.reads, "a publication answered with 200 is already done"
+
+
+# demo.dataverse.org (6.13.1) answered the publication of the two datasets of
+# 30 December 2026 this way, and released each about 8 s later.
+IN_PROGRESS = FakeResponse({"status": "WORKFLOW_IN_PROGRESS",
+                            "data": {"persistentUrl": "https://doi.org/10.5072/FK2/ABC",
+                                     "locks": []}}, status=202)
+
+
+def version_state(state: str) -> FakeResponse:
+    return FakeResponse({"status": "OK", "data": {"versionState": state}})
+
+
+@pytest.fixture
+def naps(monkeypatch) -> list[float]:
+    """The waits between reads, recorded instead of slept."""
+    taken: list[float] = []
+    monkeypatch.setattr("time.sleep", taken.append)
+    return taken
+
+
+def test_a_publication_finished_in_the_background_counts_once_released(naps):
+    session = FakeSession(IN_PROGRESS)
+    session.pages["/versions/:latest"] = [version_state("DRAFT"), version_state("DRAFT"),
+                                          version_state("RELEASED")]
+    assert dataverse(session).publish_draft(PID) == PID
+    assert len(session.reads) == 3
+    assert naps == [2.0, 2.0]
+
+
+def test_a_publication_still_unfinished_is_not_reported_as_done(naps):
+    session = FakeSession(IN_PROGRESS)
+    session.pages["/versions/:latest"] = [version_state("DRAFT")]
+    adapter = dataverse(session)
+    adapter.publish_reads = 3
+    with pytest.raises(PublishError, match=r"after 6 s its latest version is still DRAFT\. "
+                                           r"Run publish again later"):
+        adapter.publish_draft(PID)
+    assert len(session.reads) == 3
+
+
+def test_a_read_that_fails_while_waiting_is_made_again(naps):
+    session = FakeSession(IN_PROGRESS)
+    session.pages["/versions/:latest"] = [RequestsConnectionError("reset"),
+                                          version_state("RELEASED")]
+    assert dataverse(session).publish_draft(PID) == PID
+    assert naps == [2.0]

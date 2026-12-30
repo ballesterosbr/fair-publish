@@ -1,0 +1,14 @@
+[
+ {
+  "dataset_id": "synthetic-sensor-readings-a",
+  "record": "doi:10.70122/FK2/QIAJC4",
+  "status": "published",
+  "differences": []
+ },
+ {
+  "dataset_id": "synthetic-sensor-readings-b",
+  "record": "doi:10.70122/FK2/CYER5F",
+  "status": "published",
+  "differences": []
+ }
+]

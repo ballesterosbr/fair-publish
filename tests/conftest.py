@@ -152,7 +152,8 @@ class FakeSession:
         self.calls: list[Bag] = []   # writes, in order: what a deposit does
         self.reads: list[str] = []   # read-only lookups, kept out of the sequence
         #: Drafts read back before publishing, by the end of their URL. An
-        #: exception stands for a read that fails.
+        #: exception stands for a read that fails, and a list for successive
+        #: answers, the last one repeated.
         self.pages: dict[str, object] = {}
 
     def _next(self, method: str, url: str, **kw):
@@ -187,6 +188,8 @@ class FakeSession:
         self.reads.append(url)
         for suffix, page in self.pages.items():
             if url.endswith(suffix):
+                if isinstance(page, list):
+                    page = page.pop(0) if len(page) > 1 else page[0]
                 if isinstance(page, Exception):
                     raise page
                 return page

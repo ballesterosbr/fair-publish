@@ -1,0 +1,12 @@
+{
+  "synthetic-sensor-readings-a": {
+    "persistent_id": "doi:10.70122/FK2/QIAJC4",
+    "policy_version": "e2e-dv-1",
+    "plan_version": "v1.0.0"
+  },
+  "synthetic-sensor-readings-b": {
+    "persistent_id": "doi:10.70122/FK2/CYER5F",
+    "policy_version": "e2e-dv-1",
+    "plan_version": "v1.0.0"
+  }
+}

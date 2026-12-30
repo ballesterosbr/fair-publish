@@ -34,6 +34,11 @@ deposited and compares it with what the deposit sent, as `fair-publish publish`
 does before publishing, and records the reads and the verdicts. It publishes
 nothing.
 
+With --publish it runs `fair-publish publish`, the command of the publication
+workflow, and records it in the same way, in <plan>.publish.*. The command reads
+back each draft the release deposited and publishes those that still match.
+Publishing cannot be undone.
+
 The state files of the deposits of 16 December 2026 are kept only in
 probes/deposits/2026-12-16/, not in plans/: a deposit made from plans/ with
 another account would otherwise try to update drafts that belong to the
@@ -136,10 +141,11 @@ def recording(log: list[dict], pause: float = 0.0):
         requests.sessions.Session.request = original
 
 
-def run_deposit(plan: Path, args) -> tuple[int, str, str, list[dict]]:
+def run_command(command: str, plan: Path, args) -> tuple[int, str, str, list[dict]]:
+    """`fair-publish deposit` or `publish` on one plan, with every exchange."""
     from fair_publish.cli import cli
 
-    argv = ["deposit", str(plan), "--policy", str(args.policy),
+    argv = [command, str(plan), "--policy", str(args.policy),
             "--release-tag", args.release_tag, "--format", "json"]
     if args.sandbox:
         argv.append("--sandbox")
@@ -187,8 +193,12 @@ def main() -> int:
     ap.add_argument("--sandbox", action="store_true")
     ap.add_argument("--token-file", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
-    ap.add_argument("--check", action="store_true",
-                    help="deposit nothing: read back and compare this release's drafts")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true",
+                      help="deposit nothing: read back and compare this release's drafts")
+    mode.add_argument("--publish", action="store_true",
+                      help="publish this release's drafts that still match, which "
+                           "cannot be undone")
     ap.add_argument("--pause", type=float, default=0.7,
                     help="seconds before each request (default 0.7, under 90 a minute)")
     args = ap.parse_args()
@@ -213,18 +223,20 @@ def main() -> int:
                 counts[v["status"]] = counts.get(v["status"], 0) + 1
             print(f"{plan.stem}: {counts}, {len(log)} requests", file=sys.stderr)
         return 0
+    command = "publish" if args.publish else "deposit"
     failed = 0
     for plan in args.plans:
-        code, stdout, stderr, log = run_deposit(plan, args)
-        stem = plan.stem
+        code, stdout, stderr, log = run_command(command, plan, args)
+        stem = plan.stem + (".publish" if args.publish else "")
         (args.out / f"{stem}.http.json").write_text(
             json.dumps(log, indent=1, ensure_ascii=False) + "\n")
         (args.out / f"{stem}.stdout.json").write_text(stdout)
         (args.out / f"{stem}.stderr.txt").write_text(stderr)
         print(f"{stem}: exit {code}, {len(log)} requests", file=sys.stderr)
         failed += code != 0
+        # Publishing leaves the state file as the deposit wrote it.
         state = plan.parent / f"{target}_state.json"
-        if state.exists():
+        if state.exists() and not args.publish:
             shutil.copy(state, args.out / state.name)
     return 1 if failed else 0
 

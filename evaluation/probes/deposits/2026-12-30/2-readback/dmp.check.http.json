@@ -1,0 +1,434 @@
+[
+ {
+  "time": "2026-12-30T12:25:37+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/licenses",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": [
+    {
+     "id": 1,
+     "name": "CC0 1.0",
+     "shortDescription": "Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+     "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+     "iconUrl": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+     "active": true,
+     "isDefault": true,
+     "sortOrder": 0,
+     "rightsIdentifier": "CC0-1.0",
+     "rightsIdentifierScheme": "SPDX",
+     "schemeUri": "https://spdx.org/licenses/",
+     "languageCode": "en"
+    },
+    {
+     "id": 13,
+     "name": "CC BY 4.0",
+     "shortDescription": "Creative Commons Attribution 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 1
+    },
+    {
+     "id": 11,
+     "name": "CC BY-NC 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 2
+    },
+    {
+     "id": 14,
+     "name": "CC BY-NC-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 3
+    },
+    {
+     "id": 18,
+     "name": "CC BY-NC-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 4
+    },
+    {
+     "id": 12,
+     "name": "CC BY-ND 4.0",
+     "shortDescription": "Creative Commons Attribution-NoDerivatives 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-nd/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-nd/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 5
+    },
+    {
+     "id": 9,
+     "name": "CC BY-SA 4.0",
+     "shortDescription": "Creative Commons Attribution-ShareAlike 4.0 International License.",
+     "uri": "http://creativecommons.org/licenses/by-sa/4.0",
+     "iconUrl": "https://licensebuttons.net/l/by-sa/4.0/88x31.png",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 6
+    },
+    {
+     "id": 15,
+     "name": "PDDL-1.0",
+     "shortDescription": "Open Data Commons Public Domain Dedication and License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/pddl",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 7
+    },
+    {
+     "id": 17,
+     "name": "ODC-By 1.0",
+     "shortDescription": "Open Data Commons Attribution License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/by/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 8
+    },
+    {
+     "id": 16,
+     "name": "ODbL 1.0",
+     "shortDescription": "Open Data Commons Open Database License v1.0.",
+     "uri": "https://opendatacommons.org/licenses/odbl/1-0",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 9
+    },
+    {
+     "id": 10,
+     "name": "OGL UK 3.0",
+     "shortDescription": "Open Government License v3.0.",
+     "uri": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+     "active": true,
+     "isDefault": false,
+     "sortOrder": 10
+    }
+   ]
+  }
+ },
+ {
+  "time": "2026-12-30T12:25:38+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest?persistentId=doi%3A10.70122%2FFK2%2FQIAJC4",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366979,
+    "datasetId": 2756357,
+    "datasetPersistentId": "doi:10.70122/FK2/QIAJC4",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/QIAJC4",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-30T11:25:21Z",
+    "createTime": "2026-12-30T11:25:21Z",
+    "citationYear": "2026",
+    "siteUrl": "https://demo.dataverse.org",
+    "license": {
+     "name": "CC BY 4.0",
+     "uri": "http://creativecommons.org/licenses/by/4.0",
+     "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Synthetic sensor readings, test series A"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Carberry, Josiah"
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Brown University"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-1825-0097"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Carberry, Josiah"
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "josiah.carberry@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Invented hourly temperature and relative humidity readings from ten imaginary sensors over thirty days. The values were generated for a software test, describe no real place or event, and must not be used as data."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "synthetic data"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "sensor readings"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "software test"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ },
+ {
+  "time": "2026-12-30T12:25:39+0100",
+  "method": "GET",
+  "url": "https://demo.dataverse.org/api/v1/datasets/:persistentId/versions/:latest?persistentId=doi%3A10.70122%2FFK2%2FCYER5F",
+  "status": 200,
+  "sent": null,
+  "received": {
+   "status": "OK",
+   "data": {
+    "id": 366980,
+    "datasetId": 2756358,
+    "datasetPersistentId": "doi:10.70122/FK2/CYER5F",
+    "datasetType": "dataset",
+    "storageIdentifier": "s3dir://10.70122/FK2/CYER5F",
+    "internalVersionNumber": 1,
+    "versionState": "DRAFT",
+    "latestVersionPublishingState": "DRAFT",
+    "lastUpdateTime": "2026-12-30T11:25:23Z",
+    "createTime": "2026-12-30T11:25:23Z",
+    "citationYear": "2026",
+    "siteUrl": "https://demo.dataverse.org",
+    "license": {
+     "name": "CC0 1.0",
+     "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+     "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+     "rightsIdentifier": "CC0-1.0",
+     "rightsIdentifierScheme": "SPDX",
+     "schemeUri": "https://spdx.org/licenses/",
+     "languageCode": "en"
+    },
+    "fileAccessRequest": true,
+    "metadataBlocks": {
+     "citation": {
+      "displayName": "Citation Metadata",
+      "name": "citation",
+      "fields": [
+       {
+        "typeName": "title",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "Synthetic sensor readings, test series B"
+       },
+       {
+        "typeName": "author",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "authorName": {
+           "typeName": "authorName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Carberry, Josiah"
+          },
+          "authorAffiliation": {
+           "typeName": "authorAffiliation",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Brown University"
+          },
+          "authorIdentifierScheme": {
+           "typeName": "authorIdentifierScheme",
+           "multiple": false,
+           "typeClass": "controlledVocabulary",
+           "value": "ORCID"
+          },
+          "authorIdentifier": {
+           "typeName": "authorIdentifier",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "0000-0002-1825-0097"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "datasetContact",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "datasetContactName": {
+           "typeName": "datasetContactName",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "Carberry, Josiah"
+          },
+          "datasetContactEmail": {
+           "typeName": "datasetContactEmail",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "josiah.carberry@example.org"
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "dsDescription",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "dsDescriptionValue": {
+           "typeName": "dsDescriptionValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "A second series of invented hourly temperature and relative humidity readings, from the same ten imaginary sensors over the following thirty days. Generated for a software test, it describes nothing real."
+          }
+         }
+        ]
+       },
+       {
+        "typeName": "subject",
+        "multiple": true,
+        "typeClass": "controlledVocabulary",
+        "value": [
+         "Other"
+        ]
+       },
+       {
+        "typeName": "keyword",
+        "multiple": true,
+        "typeClass": "compound",
+        "value": [
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "synthetic data"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "sensor readings"
+          }
+         },
+         {
+          "keywordValue": {
+           "typeName": "keywordValue",
+           "multiple": false,
+           "typeClass": "primitive",
+           "value": "software test"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "files": []
+   }
+  }
+ }
+]
