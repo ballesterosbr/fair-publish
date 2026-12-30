@@ -56,6 +56,35 @@ _CC_URL_TO_SPDX = {
 _ACCESS_MAP = {"open": "open", "restricted": "restricted", "shared": "restricted",
                "closed": "closed"}
 
+#: Zenodo keeps a license under its SPDX id, but the legacy deposit API, which
+#: this adapter uses, returns some of them under an older name: CC0-1.0 comes
+#: back as cc-zero and MIT as mit-license. Each older name, with the id it
+#: stands for, as Zenodo's rdm_to_legacy produces them (zenodo-rdm,
+#: legacy/zenodo_legacy/licenses.py and data/legacy_to_rdm_map.json).
+_LEGACY_LICENSE_NAMES = {
+    "apache": "apache-1.0", "apache2.0": "apache-2.0", "apgl-v3": "agpl-3.0-only",
+    "apl1.0": "apl-1.0", "artistic-license-2.0": "artistic-2.0", "attribution": "aal",
+    "bsd-2-clause-netbsd": "bsd-2-clause", "bsd-license": "bsd-1-clause",
+    "bsl1.0": "bsl-1.0", "ca-tosl1.1": "catosl-1.1", "canada-crown": "ogl-canada-2.0",
+    "cc-by": "cc-by-1.0", "cc-by-sa": "cc-by-sa-1.0", "cc-nc": "cc-by-nc-2.0",
+    "cc-zero": "cc0-1.0", "cddl1": "cddl-1.0", "cpal_1.0": "cpal-1.0",
+    "cuaoffice": "cua-opl-1.0", "ecl2": "ecl-2.0", "eclipse-1.0": "epl-1.0",
+    "eiffel": "efl-1.0", "fal": "lal-1.2", "frameworx": "frameworx-1.0",
+    "gfdl": "gfdl-1.1-only", "gpl-2.0": "gpl-2.0-only", "gpl-3.0": "gpl-3.0-only",
+    "ibmpl": "ipl-1.0", "intel-osl": "intel", "ipafont": "ipa", "isc-license": "isc",
+    "lgpl-2.1": "lgpl-2.1-only", "lgpl-3.0": "lgpl-3.0-only", "lucent1.02": "lpl-1.02",
+    "mit-license": "mit", "mozilla": "mpl-1.0", "mozilla1.1": "mpl-1.1",
+    "nasa1.3": "nasa-1.3", "nethack": "ngpl", "nosl3.0": "nposl-3.0",
+    "ntp-license": "ntp", "oclc2": "oclc-2.0", "odc-by": "odc-by-1.0",
+    "odc-odbl": "odbl-1.0", "odc-pddl": "pddl-1.0", "openfont": "ofl-1.0",
+    "opengroup": "ogtsl", "php": "php-3.0", "pythonpl": "python-2.0",
+    "pythonsoftfoundation": "psf-2.0", "real": "rpsl-1.0", "ricohpl": "rscpl",
+    "rpl1.5": "rpl-1.5", "standardml-nj": "smlnj", "sun-issl": "sissl",
+    "sunpublic": "spl-1.0", "sybase": "watcom-1.0", "uk-ogl": "ogl-uk-1.0",
+    "uoi-ncsa": "ncsa", "ver2_eiffel": "efl-2.0", "vovidapl": "vsl-1.0",
+    "zlib-license": "zlib", "zpl": "zpl-1.1",
+}
+
 
 # ---------------------------------------------------------------------------
 # Metadata mapping
@@ -356,14 +385,16 @@ def _dataset_to_zenodo_metadata(dmp: Any, dataset: Any, version_tag: str,
 def _normalised(metadata: dict) -> dict:
     """Metadata in the form Zenodo stores it, so a stored draft compares equal.
 
-    Zenodo lower-cases the license id (CC-BY-4.0 becomes cc-by-4.0) and drops
-    the resolver of a DOI related identifier (https://doi.org/10.1371/x becomes
+    Zenodo lower-cases the license id (CC-BY-4.0 becomes cc-by-4.0), returns
+    some licenses under an older name (CC0-1.0 as cc-zero), and drops the
+    resolver of a DOI related identifier (https://doi.org/10.1371/x becomes
     10.1371/x).
     """
     m = copy.deepcopy(metadata)
     if "license" in m:
         lic = m["license"]
-        m["license"] = str(lic.get("id", "") if isinstance(lic, dict) else lic).lower()
+        lic = str(lic.get("id", "") if isinstance(lic, dict) else lic).lower()
+        m["license"] = _LEGACY_LICENSE_NAMES.get(lic, lic)
     for rel in m.get("related_identifiers") or []:
         if str(rel.get("scheme", "")).lower() == "doi":
             rel["identifier"] = _DOI_PREFIX.sub("", str(rel.get("identifier", "")))

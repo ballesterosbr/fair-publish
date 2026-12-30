@@ -91,6 +91,59 @@ def test_a_field_zenodo_fills_in_counts_once_someone_changes_it():
         "publication_date: not deposited, the draft has '2020-01-01'"]
 
 
+#: What the deposit workflow sent, run on GitHub against the sandbox, for a
+#: dataset licensed CC0, and the draft as the legacy API returned it.
+E2E_SENT = {
+    "upload_type": "dataset",
+    "title": "Synthetic sensor readings, test series B",
+    "description": "A second series of invented hourly temperature and relative "
+                   "humidity readings, from the same ten imaginary sensors over the "
+                   "following thirty days. Generated for a software test, it "
+                   "describes nothing real.",
+    "creators": [{"name": "Carberry, Josiah", "orcid": "0000-0002-1825-0097",
+                  "affiliation": "Brown University"}],
+    "keywords": ["synthetic data", "sensor readings", "software test"],
+    "access_right": "open", "version": "v1.0.0", "license": "CC0-1.0",
+}
+
+E2E_STORED = {
+    "created": "2026-12-30T09:15:31.680068+00:00", "state": "unsubmitted",
+    "submitted": False,
+    "metadata": {
+        "title": E2E_SENT["title"], "publication_date": "2026-12-30",
+        "description": E2E_SENT["description"], "access_right": "open",
+        "creators": [{"name": "Carberry, Josiah", "affiliation": "Brown University",
+                      "orcid": "0000-0002-1825-0097"}],
+        "keywords": ["synthetic data", "sensor readings", "software test"],
+        "version": "v1.0.0", "license": "cc-zero", "imprint_publisher": "Zenodo",
+        "upload_type": "dataset",
+        "prereserve_doi": {"doi": "10.5281/zenodo.671942", "recid": 671942},
+    },
+}
+
+
+def test_a_cc0_draft_zenodo_returns_as_cc_zero_matches():
+    """The legacy API returns CC0-1.0 under its older name, cc-zero."""
+    assert differences(_normalised(E2E_SENT), _as_drafted(E2E_STORED)) == []
+
+
+@pytest.mark.parametrize("sent, returned", [
+    ("MIT", "mit-license"), ("Apache-2.0", "apache2.0"), ("ODbL-1.0", "odc-odbl"),
+    ("PDDL-1.0", "odc-pddl"), ("ODC-BY-1.0", "odc-by"), ("GPL-3.0-only", "gpl-3.0"),
+])
+def test_a_license_returned_under_an_older_name_matches(sent, returned):
+    stored = copy.deepcopy(E2E_STORED)
+    stored["metadata"]["license"] = returned
+    assert differences(_normalised(dict(E2E_SENT, license=sent)),
+                       _as_drafted(stored)) == []
+
+
+def test_a_license_changed_by_hand_to_cc0_is_still_reported():
+    assert differences(_normalised(dict(E2E_SENT, license="CC-BY-4.0")),
+                       _as_drafted(E2E_STORED)) == [
+        "license: deposited 'cc-by-4.0', the draft has 'cc0-1.0'"]
+
+
 # ---------------------------------------------------------------------------
 # Zenodo: reading the drafts of a release, and publishing one
 # ---------------------------------------------------------------------------
