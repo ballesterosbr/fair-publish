@@ -57,6 +57,25 @@ pass a token that can read it as the `policy_token` secret.
 Store the Zenodo personal access token as an organization secret named
 `ZENODO_TOKEN`.
 
+If the policy names `dataverse` as a target, store its API token and the
+address of the installation, such as `https://demo.dataverse.org`, as
+organization secrets too, and pass them to the deposit and publish workflows
+as `dataverse_token` and `dataverse_url`. The input `dataverse_alias` names the
+collection that receives the datasets, by its alias, and left unset it is the
+installation's root collection. For example, in both callers:
+
+```yaml
+    with:
+      dmp_path: dmp.json
+      dataverse_alias: my-lab
+    secrets:
+      dataverse_token: ${{ secrets.DATAVERSE_TOKEN }}
+      dataverse_url: ${{ secrets.DATAVERSE_URL }}
+```
+
+The command line reads the same three values from the environment, as
+`DATAVERSE_TOKEN`, `DATAVERSE_URL` and `DATAVERSE_ALIAS`.
+
 **Step 2 — Configure each project repository**
 
 Add three workflow files that call the reusable org workflows:
@@ -138,7 +157,9 @@ In each project repository go to **Settings → Branches → Branch protection
 rules** and add a rule for `main`:
 
 - ✅ Require status checks to pass before merging
-  - Add status check: `Validate maDMP` (the job name from `fair-validate.yml`)
+  - Add status check: `validate / Validate maDMP`. GitHub names the check
+    after the job in `validate.yml` above, `validate`, and the job it calls in
+    `fair-validate.yml`, `Validate maDMP`.
 - ✅ Require branches to be up to date before merging
 
 At organization level, you can enforce this automatically using a GitHub

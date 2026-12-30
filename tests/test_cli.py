@@ -419,6 +419,17 @@ def test_a_broken_policy_is_reported_without_a_traceback(runner, tmp_path, comma
     assert "admision" in result.output, "the message must name the offending key"
 
 
+@pytest.mark.parametrize("command", ["deposit", "publish"])
+def test_a_missing_token_is_reported_without_a_traceback(runner, tmp_path, monkeypatch,
+                                                         command):
+    """The workflows do not require zenodo_token, since a policy may name
+    Dataverse alone, so the command is where a missing one is reported."""
+    monkeypatch.delenv("ZENODO_TOKEN", raising=False)
+    result = runner.invoke(cli, [command, _plan(tmp_path), "--policy", POLICY, "--sandbox"])
+    assert result.exit_code == 2, result.exception
+    assert "ZENODO_TOKEN environment variable is not set." in result.output
+
+
 def test_dry_run_says_a_grant_is_checked_at_deposit(runner, tmp_path):
     """Previewing makes no request, so it cannot ask Zenodo's award vocabulary;
     it shows the grant and says it is checked, rather than promise it."""

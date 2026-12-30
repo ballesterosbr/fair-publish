@@ -101,6 +101,16 @@ def report(dmp: Path, policy: Path | None, fmt: str, skip_schema: bool):
 
 # ── deposit ───────────────────────────────────────────────────────────────
 
+def _adapters(targets: list[str], sandbox: bool) -> dict:
+    """An adapter for each target. A missing token, or a target that cannot run
+    as asked, is reported as a configuration error, before anything is sent."""
+    from .adapters import build_adapter
+    try:
+        return {target: build_adapter(target, sandbox=sandbox) for target in targets}
+    except ValueError as exc:
+        _fail(exc)
+
+
 def _hold_back_refused(dmp_obj, adapters: dict, admitted: set[str] | None,
                        admission: str, *, atomic_outcome: str) -> set[str] | None:
     """The admitted datasets less those a target refuses.
@@ -169,7 +179,7 @@ def deposit(dmp: Path, policy: Path | None, state_path: Path,
 
     from .state import (load as load_state, save as save_state,
                         state_filename, dataset_key)
-    from .adapters import build_adapter, build_previewer, PublishError
+    from .adapters import build_previewer, PublishError
 
     repo_root = dmp.parent
     version_tag = release_tag
@@ -198,7 +208,7 @@ def deposit(dmp: Path, policy: Path | None, state_path: Path,
         return
 
     # --- Hold back what a target could only receive degraded ---
-    adapters = {target: build_adapter(target, sandbox=sandbox) for target in targets}
+    adapters = _adapters(targets, sandbox)
     admitted = _hold_back_refused(dmp_obj, adapters, admitted, policy_cfg.admission,
                                   atomic_outcome="nothing is deposited")
 
@@ -323,14 +333,14 @@ def publish(dmp: Path, policy: Path | None, state_path: Path,
     dmp_obj = _load_dmp(dmp, skip_schema=True)
 
     from .state import load as load_state, state_filename
-    from .adapters import build_adapter, PublishError
+    from .adapters import PublishError
 
     repo_root = dmp.parent
     version_tag = release_tag
     targets = policy_cfg.targets or ["zenodo"]
     admitted = ({d.dataset_id for d in report_obj.publishable_datasets()}
                 if policy_cfg.admission == "per-dataset" else None)
-    adapters = {target: build_adapter(target, sandbox=sandbox) for target in targets}
+    adapters = _adapters(targets, sandbox)
     admitted = _hold_back_refused(dmp_obj, adapters, admitted, policy_cfg.admission,
                                   atomic_outcome="nothing was deposited, so "
                                                  "nothing is published")

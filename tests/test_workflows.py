@@ -79,7 +79,8 @@ class Target:
         return {}
 
     def deposit_dmp(self, dmp, state, version_tag, policy_version="unversioned", **kw):
-        log(deposit=version_tag, state_seen=state)
+        log(deposit=version_tag, state_seen=state,
+            dataverse_alias=os.environ.get("DATAVERSE_ALIAS"))
         out = dict(state)
         for i, dataset in enumerate(dmp.dataset):
             key = dataset_key(dataset)
@@ -91,6 +92,8 @@ class Target:
         return out
 
     def check_drafts(self, dmp, state, version_tag, **kw):
+        if "DATAVERSE_ALIAS" in os.environ:
+            log(checked_in=os.environ["DATAVERSE_ALIAS"])
         checks = []
         for dataset in dmp.dataset:
             key = dataset_key(dataset)
@@ -534,6 +537,23 @@ def test_a_release_behind_a_changed_workflow_is_marked_deposited(project):
     job = deposit(project, "v1.0.0")
     assert job.succeeded, job.report()
     assert "deposited/v1.0.0" in project.tags()
+
+
+def test_the_dataverse_collection_reaches_the_command(project):
+    """Without it, every dataset would go into the installation's root collection."""
+    job = deposit(project, "v1.0.0", dataverse_alias="my-lab")
+    assert job.succeeded, job.report()
+    assert job.events()[0]["dataverse_alias"] == "my-lab"
+    publication = publish(project, "v1.0.0", dataverse_alias="my-lab")
+    assert publication.succeeded, publication.report()
+    assert {"checked_in": "my-lab"} in publication.events()
+
+
+def test_left_unset_the_collection_is_the_adapters_default(project):
+    """An empty DATAVERSE_ALIAS would name no collection at all."""
+    job = deposit(project, "v1.0.0")
+    assert job.succeeded, job.report()
+    assert job.events()[0]["dataverse_alias"] is None
 
 
 def test_a_pinned_version_is_one_requirement(project):
